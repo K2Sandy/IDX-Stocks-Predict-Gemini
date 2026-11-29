@@ -1,0 +1,307 @@
+{
+  "tanggal": "2026-11-29",
+  "dibuat_pada": "2026-11-29 23:42 WIB",
+  "jumlah_artikel": 50,
+  "saham_disebut": {
+    "TAPG": [
+      "Energi (rating 4/7)"
+    ],
+    "MTEL": [
+      "Energi (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Otoritas pasar modal Indonesia mengambil langkah signifikan untuk meningkatkan transparansi, stabilitas pasar, dan perlindungan investor melalui peluncuran portal baru, perpanjangan larangan short selling, dan penindakan investasi ilegal.",
+      "alasan": "Kebijakan BEI meniadakan short selling bertujuan menstabilkan pasar di tengah volatilitas, sementara peluncuran portal transparansi oleh OJK dan BEI dengan dukungan ADB akan meningkatkan kepercayaan investor. Tindakan Satgas PASTI terhadap penipuan investasi juga memperkuat integritas pasar, secara kolektif menciptakan sentimen positif dan kondusif bagi sektor keuangan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Kebutuhan kecerdasan buatan (AI) global melonjak tinggi dan menjadi tema investasi utama di pasar saham Indonesia, mendorong fokus pada potensi keuntungan dan produktivitas sektor teknologi.",
+      "alasan": "Berita menunjukkan tingginya permintaan infrastruktur AI secara global serta semakin matangnya pandangan investor terhadap AI sebagai pendorong produktivitas dan keuntungan. Sentimen positif ini diharapkan mendorong minat investor pada emiten teknologi yang terkait AI atau mendapatkan manfaat dari adopsi AI.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini mencakup kebijakan pasar modal umum, dividen anak usaha di sektor perkebunan, MESOP di sektor telekomunikasi, investasi manufaktur, dan dampak AI, namun tidak ada yang secara spesifik membahas sektor Energi.",
+      "alasan": "Tidak ada satupun berita yang secara langsung berhubungan dengan sektor Energi, baik itu mengenai harga komoditas, kebijakan energi, proyek-proyek, maupun kinerja perusahaan di sektor tersebut. Oleh karena itu, sentimen terhadap sektor Energi secara keseluruhan dianggap netral berdasarkan informasi yang tersedia.",
+      "analisis_saham": "Berita menyebutkan TAPG (PT Triputra Agro Persada Tbk.) dan MTEL (PT Dayamitra Telekomunikasi Tbk.). Anak usaha TAPG membagikan dividen interim sebesar Rp1,337 triliun, di mana TAPG mengantongi sebagian besar, yang merupakan sentimen positif bagi perusahaan dan pemegang sahamnya. Untuk MTEL, program MESOP jilid III berakhir dengan nihil penyerapan opsi saham, yang bisa diinterpretasikan sebagai sentimen netral hingga sedikit negatif, menunjukkan kurangnya minat dari manajemen/karyawan untuk mengeksekusi opsi saham mereka."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Peningkatan kebutuhan infrastruktur kecerdasan buatan (AI) global memberikan sentimen positif yang kuat bagi pertumbuhan sektor infrastruktur digital.",
+      "alasan": "Permintaan yang tinggi untuk daya komputasi dan infrastruktur AI menunjukkan potensi pertumbuhan besar bagi perusahaan-perusahaan di sub-sektor infrastruktur digital Indonesia. Hal ini diharapkan dapat mendorong investasi dan pendapatan di sektor telekomunikasi, pusat data, dan teknologi pendukungnya.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Sentimen politik yang solid dari koalisi pemerintahan dan komitmen terhadap pemilihan yang bersih memberikan stabilitas, meskipun ada sorotan terhadap isu sosial dan lingkungan lokal.",
+      "alasan": "Berita politik yang menunjukkan soliditas koalisi dan komitmen Presiden terhadap integritas pemilihan wakil presiden cenderung menciptakan sentimen positif terhadap stabilitas domestik. Stabilitas politik umumnya dianggap baik untuk kepercayaan investor dan pasar saham secara keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Rating Maarten Paes di Laga Klasik Feyenoord Vs Ajax, Selamatkan Penalti!",
+      "url": "https://bola.kompas.com/read/2026/11/29/23343538/rating-maarten-paes-di-laga-klasik-feyenoord-vs-ajax-selamatkan-penalti",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Anak Usaha Bagi Dividen Interim Rp1,337 Triliun, TAPG Kantongi 94,93%",
+      "url": "https://emitennews.com/news/anak-usaha-bagi-dividen-interim-rp1337-triliun-tapg-kantongi-9493",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Dua Bulan Berturut, Short Selling Kembali Ditiadakan BEI di Desember",
+      "url": "https://emitennews.com/news/dua-bulan-berturut-short-selling-kembali-ditiadakan-bei-di-desember",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Diduga Penipuan Investasi Puyuh, Satgas Setop Aktivitas Usaha SQI dkk",
+      "url": "https://emitennews.com/news/diduga-penipuan-investasi-puyuh-satgas-setop-aktivitas-usaha-sqi-dkk",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Gaet ADB, OJK–BEI Luncurkan Portal Baru Transparansi Pasar Modal",
+      "url": "https://emitennews.com/news/gaet-adb-ojkbei-luncurkan-portal-baru-transparansi-pasar-modal",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Investasi Manufaktur Tembus Rp246,9 Triliun Hingga Kuartal III",
+      "url": "https://emitennews.com/news/investasi-manufaktur-tembus-rp2469-triliun-hingga-kuartal-iii",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kebutuhan AI Melonjak, Google Berminat Tambah Daya Komputasi SpaceX",
+      "url": "https://emitennews.com/news/kebutuhan-ai-melonjak-google-berminat-tambah-daya-komputasi-spacex",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Memetakan Dampak AI di Pasar Saham Indonesia",
+      "url": "https://emitennews.com/news/memetakan-dampak-ai-di-pasar-saham-indonesia-2",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "MESOP Jilid III Usai, 26,67 Juta Saham Mitratel (MTEL) Nihil Terserap",
+      "url": "https://emitennews.com/news/mesop-jilid-iii-usai-2667-juta-saham-mitratel-mtel-nihil-terserap",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rating Jay Idzes di Laga Sassuolo vs Napoli, Hadirkan Clean Sheet Perdana Musim Ini!",
+      "url": "https://bola.kompas.com/read/2026/11/29/23052578/rating-jay-idzes-di-laga-sassuolo-vs-napoli-hadirkan-clean-sheet-perdana-musim",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Rating Justin Hubner dan Mees Hilgers Usai Skor Fortuna Sittard Vs Hereenveen 1-2",
+      "url": "https://bola.kompas.com/read/2026/11/29/23035248/rating-justin-hubner-dan-mees-hilgers-usai-skor-fortuna-sittard-vs-hereenveen-1",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "PGN (PGAS) dan PetroChina Sepakati Revisi Kontrak Jual–Beli Gas Jabung",
+      "url": "https://emitennews.com/news/pgn-pgas-dan-petrochina-sepakati-revisi-kontrak-jualbeli-gas-jabung",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Proyeksi Kebutuhan Batu Bara Pembangkit 2027 Capai 174 Juta Ton",
+      "url": "https://emitennews.com/news/proyeksi-kebutuhan-batu-bara-pembangkit-2027-capai-174-juta-ton",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rawan Sengketa, BPK Minta Aturan Saham BUMN di Danantara Diperjelas",
+      "url": "https://emitennews.com/news/rawan-sengketa-bpk-minta-aturan-saham-bumn-di-danantara-diperjelas",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rugi Bersih WICO Menyusut Drastis 90,45%, Tapi Pendapatan Anjlok",
+      "url": "https://emitennews.com/news/rugi-bersih-wico-menyusut-drastis-9045-tapi-pendapatan-anjlok",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Restrukturisasi Kelar, WSKT Selangkah Lagi untuk Buka Suspensi Saham",
+      "url": "https://emitennews.com/news/restrukturisasi-kelar-wskt-selangkah-lagi-untuk-buka-suspensi-saham",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Saham HSC Ini Terima Dividen dari ROTI dan Raup Laba dari Indomaret",
+      "url": "https://emitennews.com/news/saham-hsc-ini-terima-dividen-dari-roti-dan-raup-laba-dari-indomaret",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Sektor Logam dan Makanan Dominasi Ekspor Industri RI",
+      "url": "https://emitennews.com/news/sektor-logam-dan-makanan-dominasi-ekspor-industri-ri",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "SiCepat Ekspres Perluas Sinergi Bisnis Bersama Shopee",
+      "url": "https://emitennews.com/news/sicepat-ekspres-perluas-sinergi-bisnis-bersama-shopee",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Suku Bunga Acuan BI Naik, Mengapa Rupiah Justru Lunglai?",
+      "url": "https://emitennews.com/news/suku-bunga-acuan-bi-naik-mengapa-rupiah-justru-lunglai",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kenali 3 Bahan Aktif yang Membantu Menjaga Kesehatan Kulit Kepala, Ada Niacinamide",
+      "url": "https://health.kompas.com/read/26K29224940968/kenali-3-bahan-aktif-yang-membantu-menjaga-kesehatan-kulit-kepala-ada-niacinamide",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tekan Berobat ke Luar Negeri, Prabowo Pacu Faskes Lokal",
+      "url": "https://emitennews.com/news/tekan-berobat-ke-luar-negeri-prabowo-pacu-faskes-lokal",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tiga Hari Berturut, Direktur Utama Terpantau Cicil Beli Saham ARKO",
+      "url": "https://emitennews.com/news/tiga-hari-berturut-direktur-utama-terpantau-cicil-beli-saham-arko",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "TOBA Gandeng Anak Usaha PLN Bentuk JV EBT, Porsi Kepemilikan 65 Persen",
+      "url": "https://emitennews.com/news/toba-gandeng-anak-usaha-pln-bentuk-jv-ebt-porsi-kepemilikan-65-persen",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Yakinkan Investor Global, OJK Rilis Portal Transparansi Pasar Modal",
+      "url": "https://emitennews.com/news/yakinkan-investor-global-ojk-rilis-portal-transparansi-pasar-modal",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Prabowo Kaget Listyo Sigit dkk Rencanakan Makar Sejak Sebelum Pelantikan Presiden",
+      "url": "https://nasional.kompas.com/read/2026/11/29/22261191/prabowo-kaget-listyo-sigit-dkk-rencanakan-makar-sejak-sebelum-pelantikan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Kapolres Malang AKBP Rulian Syauri Dimutasi ke Yanma Polri untuk Pemeriksaan",
+      "url": "https://nasional.kompas.com/read/2026/11/29/22095741/kapolres-malang-akbp-rulian-syauri-dimutasi-ke-yanma-polri-untuk-pemeriksaan",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bahlil Targetkan Kursi Golkar Bertambah pada Pemilu 2029",
+      "url": "https://nasional.kompas.com/read/2026/11/29/22380131/bahlil-targetkan-kursi-golkar-bertambah-pada-pemilu-2029",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Prabowo Peringatkan Amran-Sugiono: Jangan Gontok-gontokan, Jangan Main Uang",
+      "url": "https://nasional.kompas.com/read/2026/11/29/22401421/prabowo-peringatkan-amran-sugiono-jangan-gontok-gontokan-jangan-main-uang",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pemilihan Wapres, Bahlil: Pilihan Prabowo, Pilihan Golkar",
+      "url": "https://nasional.kompas.com/read/2026/11/29/23012221/pemilihan-wapres-bahlil-pilihan-prabowo-pilihan-golkar",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Mengapa Book Cafe Makin Dilirik? Ada Peluang Bisnis dari Kebiasaan Baru Anak Muda",
+      "url": "https://megapolitan.kompas.com/read/2026/11/29/22234261/mengapa-book-cafe-makin-dilirik-ada-peluang-bisnis-dari-kebiasaan-baru",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Dokter Ungkap Penyebab Muncul Banyak Ketombe Setelah Melahirkan",
+      "url": "https://lifestyle.kompas.com/read/2026/11/29/223000020/dokter-ungkap-penyebab-muncul-banyak-ketombe-setelah-melahirkan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Eksfoliasi Kulit Kepala Sedang Jadi Tren, Dokter Ingatkan Risiko Iritasi jika Berlebihan",
+      "url": "https://lifestyle.kompas.com/read/2026/11/29/230300020/eksfoliasi-kulit-kepala-sedang-jadi-tren-dokter-ingatkan-risiko-iritasi",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Transparansi dan Tata Kelola Jadi Fondasi Kepercayaan Bank Sinarmas",
+      "url": "https://money.kompas.com/read/2026/11/29/222200326/transparansi-dan-tata-kelola-jadi-fondasi-kepercayaan-bank-sinarmas",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Polisi Tangkap Pembuang Bayi di Solo, Terungkap Pelaku Melahirkan Sendirian di Indekos",
+      "url": "https://regional.kompas.com/read/2026/11/29/225655378/polisi-tangkap-pembuang-bayi-di-solo-terungkap-pelaku-melahirkan-sendirian",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Polda Sulteng Tertibkan Lokasi Pengolahan Emas Diduga Ilegal di Palu, Amankan 15 Orang",
+      "url": "https://regional.kompas.com/read/2026/11/29/230922778/polda-sulteng-tertibkan-lokasi-pengolahan-emas-diduga-ilegal-di-palu",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Tumpahan Minyak Goreng dan Solar Bikin Jalan Sitinjau Lauik Padang Licin, Truk Tak Kuat Menanjak",
+      "url": "https://regional.kompas.com/read/2026/11/29/224500878/tumpahan-minyak-goreng-dan-solar-bikin-jalan-sitinjau-lauik-padang-licin",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Muara Sungai Ciputrapinggan Tertutup Pasir, Sawah di Dusun Kamurang Pangandaran Kebanjiran",
+      "url": "https://regional.kompas.com/read/2026/11/29/222629178/muara-sungai-ciputrapinggan-tertutup-pasir-sawah-di-dusun-kamurang",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kabur ke Hutan Usai Tikam Warga di Mamasa, Pelaku Ancam Polisi Saat Hendak Diamankan",
+      "url": "https://regional.kompas.com/read/2026/11/29/233241578/kabur-ke-hutan-usai-tikam-warga-di-mamasa-pelaku-ancam-polisi-saat-hendak",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Korban KM Virgo asal Tulungagung Teridentifikasi Setelah 2 Bulan, Jenazah Diserahkan ke Keluarga",
+      "url": "https://surabaya.kompas.com/read/2026/11/29/223346078/korban-km-virgo-asal-tulungagung-teridentifikasi-setelah-2-bulan-jenazah",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Prabowo: 80 Persen Energi Dunia Lewati Selat di Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261129212248-85-1433004/prabowo-80-persen-energi-dunia-lewati-selat-di-indonesia",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Prabowo Sebut Banyak Rakyat Susah Wudu dan Tidak Punya Sabun",
+      "url": "https://www.cnnindonesia.com/nasional/20261129214540-20-1433007/prabowo-sebut-banyak-rakyat-susah-wudu-dan-tidak-punya-sabun",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Prabowo Blak-blakan Listyo Sigit Diduga Ingin Bunuh Dirinya",
+      "url": "https://www.cnnindonesia.com/nasional/20261129214505-32-1433006/prabowo-blak-blakan-listyo-sigit-diduga-ingin-bunuh-dirinya",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Prabowo Buka Fitnah Dirinya: Ingin Bunuh Pak Harto, Habibie, Gus Dur",
+      "url": "https://www.cnnindonesia.com/nasional/20261129221230-32-1433009/prabowo-buka-fitnah-dirinya-ingin-bunuh-pak-harto-habibie-gus-dur",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Prabowo Bongkar Listyo Sigit: Ingin Bunuh Dirinya-Jatuhkan Pemerintah",
+      "url": "https://www.cnnindonesia.com/nasional/20261129223953-32-1433011/prabowo-bongkar-listyo-sigit-ingin-bunuh-dirinya-jatuhkan-pemerintah",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Klasemen Akhir MotoGP 2026: Terakhir Kali Melihat Marquez di Puncak",
+      "url": "https://www.cnnindonesia.com/olahraga/20261129214736-156-1433008/klasemen-akhir-motogp-2026-terakhir-kali-melihat-marquez-di-puncak",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Hasil Liga Belanda: Hubner Bikin Gol, Paes Gagalkan Tendangan Penalti",
+      "url": "https://www.cnnindonesia.com/olahraga/20261129223857-142-1433010/hasil-liga-belanda-hubner-bikin-gol-paes-gagalkan-tendangan-penalti",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Hasil Liga Italia: Sassuolo Seri, Jay Idzes dkk Putus Tren Buruk",
+      "url": "https://www.cnnindonesia.com/olahraga/20261129225714-142-1433012/hasil-liga-italia-sassuolo-seri-jay-idzes-dkk-putus-tren-buruk",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kadar Vitamin Ini Pengaruhi Kualitas Tidurmu, Penuhi Sekarang",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261129190356-255-1432987/kadar-vitamin-ini-pengaruhi-kualitas-tidurmu-penuhi-sekarang",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Desa-desa Tua di China Disulap Jadi Pusat Talenta AI",
+      "url": "https://www.cnnindonesia.com/teknologi/20261129100400-192-1432835/desa-desa-tua-di-china-disulap-jadi-pusat-talenta-ai",
+      "sektor": "Keuangan, Teknologi"
+    }
+  ]
+}
