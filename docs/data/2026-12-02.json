@@ -1,0 +1,328 @@
+{
+  "tanggal": "2026-12-02",
+  "dibuat_pada": "2026-12-02 12:20 WIB",
+  "jumlah_artikel": 54,
+  "saham_disebut": {
+    "BBRI": [
+      "Keuangan (rating 6/7)"
+    ],
+    "TLKM": [
+      "Teknologi (rating 6/7)",
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Pelunasan obligasi BRI dan guyuran belanja negara Rp600 triliun memberikan sentimen positif bagi likuiditas dan sektor keuangan.",
+      "alasan": "Pelunasan Obligasi Berkelanjutan II oleh BBRI menunjukkan fundamental likuiditas yang sangat sehat, sementara rencana pemerintah mengguyur belanja negara sebesar Rp600 triliun pada Desember 2026 akan mendongkrak likuiditas makroekonomi secara masif. Kondisi ini sangat mendukung kinerja perbankan dan sektor keuangan secara keseluruhan menjelang akhir tahun.",
+      "analisis_saham": "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) menyelesaikan pelunasan Obligasi Berkelanjutan II Tahap I Tahun 2016 Seri E senilai Rp2,35 triliun, yang mencerminkan kemampuan likuiditas yang kuat dan berdampak positif pada penurunan risiko utang perusahaan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Penguatan saham teknologi global yang didorong oleh sentimen kecerdasan buatan (AI) turut memberikan katalis positif bagi pasar, serta kesiapan infrastruktur telekomunikasi Telkomsel menghadapi Nataru.",
+      "alasan": "Sentimen positif dari bursa global terkait saham sektor teknologi yang fokus pada kecerdasan buatan (AI) berhasil meredakan tekanan jual sebelumnya. Selain itu, kesiapan operasional emiten telekomunikasi di bawah naungan BUMN memberikan keyakinan stabilitas fundamental bagi sektor teknologi dan telekomunikasi domestik.",
+      "analisis_saham": "Telkomsel, sebagai anak usaha PT Telkom Indonesia (Persero) Tbk (TLKM), memastikan kesiapan jaringan yang andal untuk menyambut Natal dan Tahun Baru 2027. Kesiapan operasional ini berpotensi menjaga kualitas layanan dan pendapatan data, yang menjadi sentimen positif jangka pendek bagi pergerakan saham TLKM."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini tidak memuat informasi spesifik terkait sektor energi atau komoditas energi primer seperti minyak, gas, dan batu bara.",
+      "alasan": "Karena tidak ada satupun berita dalam daftar yang membahas fundamental, kebijakan, atau pergerakan harga komoditas yang berkaitan dengan sektor energi, tidak terdapat sentimen penggerak yang dapat mengubah arah indeks sektor energi secara makro.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Kesiapan jaringan telekomunikasi Telkomsel menghadapi Natal 2026 dan Tahun Baru 2027 serta suntikan likuiditas belanja negara.",
+      "alasan": "Percepatan belanja negara Rp600 triliun pada Desember 2026 serta persiapan infrastruktur telekomunikasi yang andal untuk libur Nataru memberikan katalis positif bagi likuiditas dan operasional emiten di sektor infrastruktur dan telekomunikasi.",
+      "analisis_saham": "Telkomsel sebagai anak usaha PT Telkom Indonesia (Persero) Tbk (TLKM) memastikan kesiapan jaringan yang andal untuk momen Nataru, yang berpotensi mendongkrak trafik data dan pendapatan layanan seluler pada kuartal akhir tahun. Sentimen ini memberikan pandangan yang cenderung positif bagi performa saham TLKM secara operasional."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Ragam berita umum mencakup isu sosial, cuaca ekstrem, dan penyesuaian jadwal transportasi komuter tanpa adanya kebijakan makroekonomi yang signifikan secara nasional.",
+      "alasan": "Berita yang mendominasi bersifat sosial, kriminal, edukasi, dan insiden lokal seperti cuaca ekstrem di Situbondo serta penyesuaian jadwal KRL oleh KAI Commuter. Isu-isu tersebut tidak memiliki daya dorong yang kuat untuk mengubah arah indeks makroekonomi secara agregat di Bursa Efek Indonesia.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Kevin Diks Soroti Kegagalan Moenchengladbach Usai Disingkirkan Darmstadt",
+      "url": "https://bola.kompas.com/read/2026/12/02/12054928/kevin-diks-soroti-kegagalan-moenchengladbach-usai-disingkirkan-darmstadt",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "The Cong-Viettel Vs Persib, Igor Tolic Sebut Cuaca Dingin Hanoi Menguntungkan",
+      "url": "https://bola.kompas.com/read/2026/12/02/12010018/the-cong-viettel-vs-persib-igor-tolic-sebut-cuaca-dingin-hanoi-menguntungkan",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "BRI Lunasi Obligasi Rp2,35 Triliun, Pefindo Tarik Peringkat",
+      "url": "https://emitennews.com/news/bri-lunasi-obligasi-rp235-triliun-pefindo-tarik-peringkat",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Belanja Negara Rp600 Triliun Bakal Guyur Desember 2026",
+      "url": "https://emitennews.com/news/belanja-negara-rp600-triliun-bakal-guyur-desember-2026",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "BLES Tebar Dividen Interim Total Rp89,79 Miliar, Ini Jadwalnya",
+      "url": "https://emitennews.com/news/bles-tebar-dividen-interim-total-rp8979-miliar-ini-jadwalnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Awali Hari, IHSG Dibuka Terkoreksi Tipis 0,18% ke 5.466",
+      "url": "https://emitennews.com/news/awali-hari-ihsg-dibuka-terkoreksi-tipis-018-ke-5466",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Buffett Wafat, Ini Isi Dompet Sahamnya",
+      "url": "https://emitennews.com/news/buffett-wafat-ini-isi-dompet-sahamnya",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Ekspansi Luar Jawa Dongkrak Peringkat Kredit Alfamart (AMRT)",
+      "url": "https://emitennews.com/news/ekspansi-luar-jawa-dongkrak-peringkat-kredit-alfamart-amrt",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Grup Astra Hentikan Buyback Rp400 Miliar, Telisik Sebabnya",
+      "url": "https://emitennews.com/news/grup-astra-hentikan-buyback-rp400-miliar-telisik-sebabnya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "GJTL Tambah Dua Lini Bisnis Baru, Pergudangan & Konsultasi Manajemen",
+      "url": "https://emitennews.com/news/gjtl-tambah-dua-lini-bisnis-baru-pergudangan-konsultasi-manajemen",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harga Emas Global Melemah Tiga Sesi Beruntun, Antam Ikut Turun",
+      "url": "https://emitennews.com/news/harga-emas-global-melemah-tiga-sesi-beruntun-antam-ikut-turun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "IHSG Kian Perkasa, Serok Saham BBRI, ASII, dan ANTM",
+      "url": "https://emitennews.com/news/ihsg-kian-perkasa-serok-saham-bbri-asii-dan-antm",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "IHSG Lanjut Menguat, Simak Peluang ke Area 5.500",
+      "url": "https://emitennews.com/news/ihsg-lanjut-menguat-simak-peluang-ke-area-5500",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Sesi I (2/12) Ditutup Lesu, Melemah 0,24% ke Level 5.462",
+      "url": "https://emitennews.com/news/ihsg-sesi-i-212-ditutup-lesu-melemah-024-ke-level-5462",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Lanjut Buyback Rp500 Miliar, Saham Emiten Prajogo Langsung Menggeliat",
+      "url": "https://emitennews.com/news/lanjut-buyback-rp500-miliar-saham-emiten-prajogo-langsung-menggeliat",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Ingat Lagi 5 Jurus Investasi ala Warren Buffett, Anti Boncos!",
+      "url": "https://emitennews.com/news/ingat-lagi-5-jurus-investasi-ala-warren-buffett-anti-boncos",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Investor Senior Warren Buffett Tutup Usia",
+      "url": "https://emitennews.com/news/investor-senior-warren-buffet-tutup-usia",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Likuiditas MNC Bank Pulih, Pefindo Tahan Rating BCAP Milik Hary Tanoe",
+      "url": "https://emitennews.com/news/likuiditas-mnc-bank-pulih-pefindo-tahan-rating-bcap-milik-hary-tanoe",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Lima Emiten Prajogo Realisasikan Buyback Saham Senilai Rp2 Triliun",
+      "url": "https://emitennews.com/news/lima-emiten-prajogo-realisasikan-buyback-saham-senilai-rp2-triliun",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Manulife Syariah Indonesia Wakaf Air di NTT",
+      "url": "https://emitennews.com/news/manulife-syariah-indonesia-wakaf-air-di-ntt",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Saham Drop, Bank Jago Geber MESOP dengan Harga Premium",
+      "url": "https://emitennews.com/news/saham-drop-bank-jago-geber-mesop-dengan-harga-premium",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Nasib Window Dressing IHSG Usai Puluhan Saham Didepak MSCI",
+      "url": "https://emitennews.com/news/nasib-window-dressing-ihsg-usai-puluhan-saham-didepak-msci",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Natal dan Tahun Baru, Telkomsel Siaga Hadirkan Jaringan Andal",
+      "url": "https://emitennews.com/news/natal-dan-tahun-baru-telkomsel-siaga-hadirkan-jaringan-andal",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Serangan Tanker Picu Kecemasan, Minyak Brent Tahan di Atas USD94",
+      "url": "https://emitennews.com/news/serangan-tanker-picu-kecemasan-minyak-brent-tahan-di-atas-usd94",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Saham Sinarmas Ini Capai 22 Kali ARB di Era 7%, BEI Jatuhi Suspensi!",
+      "url": "https://emitennews.com/news/saham-sinarmas-ini-capai-22-kali-arb-di-era-7-bei-jatuhi-suspensi",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Mengenalkan Menstruasi ke Anak Perempuan, Mulai dari Mana?",
+      "url": "https://lifestyle.kompas.com/read/2026/12/02/120300920/mengenalkan-menstruasi-ke-anak-perempuan-mulai-dari-mana-",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Status Syariah Tetap Berlaku Meski Keluar Indeks Saham Syariah BEI?",
+      "url": "https://emitennews.com/news/status-syariah-tetap-berlaku-meski-keluar-indeks-saham-syariah-bei-2",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "KAI Commuter Minta Maaf Penumpang Menumpuk Saat Jadwal KRL Berubah",
+      "url": "https://megapolitan.kompas.com/read/2026/12/02/12111401/kai-commuter-minta-maaf-penumpang-menumpuk-saat-jadwal-krl-berubah",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Airlangga Minta Kenaikan UMP Bali dan Jawa Barat 2027 Dievaluasi, Ini Alasannya",
+      "url": "https://money.kompas.com/read/2026/12/02/120415426/airlangga-minta-kenaikan-ump-bali-dan-jawa-barat-2027-dievaluasi-ini-alasannya",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "CPNS Kemendikdasmen 2026 Dibuka, Ada 1.154 Formasi Guru, Ini Syaratnya",
+      "url": "https://money.kompas.com/read/2026/12/02/120251226/cpns-kemendikdasmen-2026-dibuka-ada-1154-formasi-guru-ini-syaratnya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pemerintah Pastikan Regulasi Turunan Ojol jadi UMKM Terbit Sebelum Akhir 2026",
+      "url": "https://money.kompas.com/read/2026/12/02/121400826/pemerintah-pastikan-regulasi-turunan-ojol-jadi-umkm-terbit-sebelum-akhir-2026",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Cegah Kerugian Negara Rp 1,19 Miliar, Bea Cukai Musnahkan 1,44 Juta Batang Rokok dan Ratusan Liter MMEA",
+      "url": "https://money.kompas.com/read/2026/12/02/120704426/cegah-kerugian-negara-rp-119-miliar-bea-cukai-musnahkan-144-juta-batang-rokok",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Tembaga Dongkrak Ekspor, IHX Kuartal III 2026 Naik 5,37%",
+      "url": "https://emitennews.com/news/tembaga-dongkrak-ekspor-ihx-kuartal-iii-2026-naik-537",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Prabowo: Tak Ada Gunanya Punya Pabrik Jika Pangannya Tidak Aman",
+      "url": "https://nasional.kompas.com/read/2026/12/02/12102841/prabowo-tak-ada-gunanya-punya-pabrik-jika-pangannya-tidak-aman",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Krisis Kekerasan Anak dan Celah Hukum Perlindungan Korban",
+      "url": "https://nasional.kompas.com/read/2026/12/02/12110791/krisis-kekerasan-anak-dan-celah-hukum-perlindungan-korban",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Didampingi Suyudi, Prabowo Tinjau Lahan Panen Raya Bawang Putih di NTB",
+      "url": "https://nasional.kompas.com/read/2026/12/02/12140211/didampingi-suyudi-prabowo-tinjau-lahan-panen-raya-bawang-putih-di-ntb",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Window Dressing IHSG: Menguat di Desember, Melemah di Januari",
+      "url": "https://emitennews.com/news/window-dressing-ihsg-menguat-di-desember-melemah-di-januari",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Yield Obligasi AS Tembus 5%, Kenaikan Suku Bunga Fed Mengintai",
+      "url": "https://emitennews.com/news/yield-obligasi-as-tembus-5-kenaikan-suku-bunga-fed-mengintai",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "JAFF Market 2026 Jogja Ingatkan tentang Riset",
+      "url": "https://regional.kompas.com/read/2026/12/02/120348278/jaff-market-2026-jogja-ingatkan-tentang-riset",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis untuk Gaji",
+      "url": "https://regional.kompas.com/read/2026/12/02/120536278/dana-desa-sisa-rp-300-juta-kades-di-batang-curhat-habis-untuk-gaji",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Kericuhan di Kendari: 1 Orang Meninggal dan Puluhan Terluka, 72 Mahasiswa Papua Dievakuasi",
+      "url": "https://regional.kompas.com/read/2026/12/02/121132678/kericuhan-di-kendari-1-orang-meninggal-dan-puluhan-terluka-72-mahasiswa",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jenazah Satu Keluarga Penjual Mie Ayam yang Terbakar di Jayapura akan Diidentifikasi",
+      "url": "https://regional.kompas.com/read/2026/12/02/121243978/jenazah-satu-keluarga-penjual-mie-ayam-yang-terbakar-di-jayapura-akan",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Daftar Harga Motor Sport per Desember 2026, Honda Gold Wing Naik",
+      "url": "https://otomotif.kompas.com/read/2026/12/02/120200515/daftar-harga-motor-sport-per-desember-2026-honda-gold-wing-naik",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Contra Flow dan One Way Bisa Berlaku saat Nataru, Ini Jadwalnya",
+      "url": "https://otomotif.kompas.com/read/2026/12/02/121200715/contra-flow-dan-one-way-bisa-berlaku-saat-nataru-ini-jadwalnya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Cuaca Ekstrem Landa Situbondo, 18 Rumah Warga di 3 Desa Rusak",
+      "url": "https://surabaya.kompas.com/read/2026/12/02/121400278/cuaca-ekstrem-landa-situbondo-18-rumah-warga-di-3-desa-rusak",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bukan Cuma Jadi Chatbot, AI Diprediksi Bakal Segera Ikut \"Kerja\" di Pabrik dan Gudang",
+      "url": "https://tekno.kompas.com/read/2026/12/02/12030047/bukan-cuma-jadi-chatbot-ai-diprediksi-bakal-segera-ikut-kerja-di-pabrik-dan",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Kapan Mulai Libur Sekolah Desember 2026? Ini Jadwalnya",
+      "url": "https://travel.kompas.com/read/2026/12/02/121123427/kapan-mulai-libur-sekolah-desember-2026-ini-jadwalnya",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Prabowo Sebut Dunia Kaget RI Tak Lagi Impor Beras dan Kini Ekspor",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261202114517-532-1434029/prabowo-sebut-dunia-kaget-ri-tak-lagi-impor-beras-dan-kini-ekspor",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Kawanan Monyet Liar Kuasai Taj Mahal, Sejumlah Turis Asing Digigit",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261202083835-269-1433995/kawanan-monyet-liar-kuasai-taj-mahal-sejumlah-turis-asing-digigit",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Pramono: Konser MCR & Guns N' Roses Bawa Dampak Ekonomi Rp422 Miliar",
+      "url": "https://www.cnnindonesia.com/hiburan/20261202094220-227-1433988/pramono-konser-mcr-guns-n-roses-bawa-dampak-ekonomi-rp422-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Marak Perundungan, Pemerintah Buat Kurikulum HAM Paud hingga Madrasah",
+      "url": "https://www.cnnindonesia.com/nasional/20261202095828-12-1433993/marak-perundungan-pemerintah-buat-kurikulum-ham-paud-hingga-madrasah",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Arteta Marah, Beber Data Klub Paling Diuntungkan VAR di Liga Inggris",
+      "url": "https://www.cnnindonesia.com/olahraga/20261202090058-142-1433966/arteta-marah-beber-data-klub-paling-diuntungkan-var-di-liga-inggris",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Panen Raya Bawang, Prabowo Sindir Kekayaan Hanya Berkumpul di Atas",
+      "url": "https://www.cnnindonesia.com/nasional/20261202114059-32-1434026/panen-raya-bawang-prabowo-sindir-kekayaan-hanya-berkumpul-di-atas",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Mabes Polri Respons Upaya Pembunuhan Prabowo oleh Listyo Sigit",
+      "url": "https://www.cnnindonesia.com/nasional/20261202114607-12-1434030/mabes-polri-respons-upaya-pembunuhan-prabowo-oleh-listyo-sigit",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
