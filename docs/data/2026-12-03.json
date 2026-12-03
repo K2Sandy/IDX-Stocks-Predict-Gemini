@@ -1,0 +1,322 @@
+{
+  "tanggal": "2026-12-03",
+  "dibuat_pada": "2026-12-03 16:44 WIB",
+  "jumlah_artikel": 53,
+  "saham_disebut": {
+    "MGLV": [
+      "Teknologi (rating 4/7)"
+    ],
+    "WSKT": [
+      "Infrastruktur (rating 3/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Kebijakan pengetatan ambang batas konsentrasi saham (HSC) oleh BEI dan rencana FTSE mendepak 14 saham HSC Indonesia memicu tekanan jual dan volatilitas di pasar.",
+      "alasan": "Sentimen negatif terkait aturan ketat High Shareholding Concentration (HSC) serta rencana dikeluarkannya sejumlah saham HSC oleh FTSE Russell menciptakan ketidakpastian di pasar keuangan, yang dapat menekan likuiditas dan memicu pelemahan indeks secara umum. Selain itu, pergerakan IHSG yang melemah tipis menunjukkan adanya tekanan sentimen makro dan regulasi.",
+      "analisis_saham": "Tidak ada saham spesifik dengan kode emiten sektor keuangan yang disebutkan secara rinci dalam berita, meskipun wacana aturan HSC dan eliminasi oleh FTSE berdampak langsung pada saham-saham berkonsentrasi tinggi di bursa."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Regulasi baru BEI terkait ambang batas konsentrasi saham (HSC) dan pengawasan OJK terhadap influencer saham memberikan sentimen campuran bagi integritas pasar.",
+      "alasan": "Kebijakan terkait transparansi pasar seperti aturan *Free Float*, pengawasan *influencer* oleh OJK, serta aturan baru konsentrasi saham (HSC) berdampak secara makro terhadap iklim investasi dan kepatuhan emiten teknologi. Di sisi lain, pergerakan korporasi spesifik seperti restrukturisasi audit internal di MGLV dan ekspansi digital MoraRepublic memberikan dinamika fundamental yang beragam tanpa menciptakan tren makro sektor yang searah.",
+      "analisis_saham": "PT NexAI Digital Infrastruktur Tbk (MGLV) menunjuk Piter Kasman sebagai Kepala Unit Audit Internal baru per 2 Desember 2026. Penunjukan ini diharapkan dapat memperkuat tata kelola perusahaan (*good corporate governance*), meski dampaknya terhadap pergerakan harga saham dalam jangka pendek cenderung netral sambil menunggu efektivitas kinerja operasional lanjutan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "BPK mengungkapkan ribuan IUP tambang belum melaporkan reklamasi dan menyoroti pengawasan hilirisasi minerba di Kementerian ESDM.",
+      "alasan": "Temuan BPK mengenai ribuan Izin Usaha Pertambangan (IUP) yang belum melaporkan reklamasi berpotensi meningkatkan risiko regulasi, pengetatan kepatuhan (compliance), serta potensi sanksi administratif bagi emiten di sektor pertambangan dan energi. Hal ini menciptakan sentimen negatif yang cenderung menekan kinerja saham-saham energi dan minerba dalam jangka pendek akibat kekhawatiran terganggunya operasional.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Sejumlah saham berstatus High Shareholding Concentration (HSC) termasuk dari Indonesia didepak oleh FTSE Russell, sementara restrukturisasi BUMN infrastruktur terus berjalan di bawah Danantara.",
+      "alasan": "Sentimen negatif mendominasi sektor infrastruktur dan pasar secara keseluruhan akibat dikeluarkannya 14 saham HSC Indonesia dari indeks global FTSE Russell serta pengetatan aturan konsentrasi kepemilikan. Meskipun ada aksi korporasi positif seperti restrukturisasi Waskita Karya, tekanan likuiditas dan penyesuaian portofolio asing memberikan beban jangka pendek pada pergerakan saham infrastruktur.",
+      "analisis_saham": "PT Waskita Karya (Persero) Tbk (WSKT) mendapatkan sentimen positif secara fundamental melalui pembubaran anak usaha yang tidak aktif atas arahan Danantara yang menghasilkan tambahan kas Rp4,27 miliar, meski secara makro sektor ini tertekan oleh isu pendepakan saham HSC oleh FTSE."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kemenperin meminta wacana pelarangan total rokok elektronik atau vape dikaji ulang di tengah investasi sektor yang mencapai Rp 31,8 triliun.",
+      "alasan": "Berita makro hari ini didominasi oleh isu sosial, hukum, dan kasus kriminal yang tidak memiliki korelasi langsung atau dampak material terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) secara sektoral. Meskipun terdapat isu usulan regulasi vape oleh Kemenperin, dampaknya bersifat sektoral spesifik (barang konsumsi/tembakau) dan belum cukup kuat untuk menggerakkan makroekonomi secara keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "14 Saham HSC Ini Bakal Didepak FTSE, Begini Geraknya di Sesi I",
+      "url": "https://emitennews.com/news/14-saham-hsc-ini-bakal-didepak-ftse-begini-geraknya-di-sesi-i",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Batas Konsentrasi Saham HSC 92,5%, BEI: Dibebaskan Jika Turun ke 85%",
+      "url": "https://emitennews.com/news/batas-konsentrasi-saham-hsc-925-bei-dibebaskan-jika-turun-ke-85",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Atas Arahan Danantara, Waskita Bubarkan Bali Mandara, Kantongi Rp4,2M",
+      "url": "https://emitennews.com/news/atas-arahan-danantara-waskita-bubarkan-bali-mandara-kantongi-rp42m",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Berstatus Saham HSC, FTSE Depak 16 Konstituen 2 Negara Ini",
+      "url": "https://emitennews.com/news/berstatus-saham-hsc-ftse-depak-16-konstituen-2-negara-ini",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Pelni Gelar Kompetisi Jurnalistik 2026, Ajak Jurnalis Angkat Cerita Konektivitas Laut",
+      "url": "https://biz.kompas.com/read/2026/12/03/163728028/pelni-gelar-kompetisi-jurnalistik-2026-ajak-jurnalis-angkat-cerita-konektivitas",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Perkuat Kolaborasi dan Konektivitas Digital Indonesia, MoraRepublic Sukses Gelar Rocket100 Summit 2026",
+      "url": "https://biz.kompas.com/read/2026/12/03/163044328/perkuat-kolaborasi-dan-konektivitas-digital-indonesia-morarepublic-sukses-gelar",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Buka Suara soal Volatilitas Saham, BOLT Bantah Ada Aksi Korporasi",
+      "url": "https://emitennews.com/news/buka-suara-soal-volatilitas-saham-bolt-bantah-ada-aksi-korporasi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BUMN Sumbang Rp39 T dari Total Kerugian Negara Rp45,6 T",
+      "url": "https://emitennews.com/news/bumn-sumbang-rp39-t-dari-total-kerugian-negara-rp456-t",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "BPK Ungkap Ribuan IUP Tambang Belum Laporkan Reklamasi",
+      "url": "https://emitennews.com/news/bpk-ungkap-ribuan-iup-tambang-belum-laporkan-reklamasi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bursa Pagi Dibuka Sideways, IHSG Bertengger di Level 5.434",
+      "url": "https://emitennews.com/news/bursa-pagi-dibuka-sideways-ihsg-bertengger-di-level-5434",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Data Tenaga Kerja AS Melandai, Harga Emas Rebound USD52",
+      "url": "https://emitennews.com/news/data-tenaga-kerja-as-melandai-harga-emas-rebound-usd52",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dirut-Komisaris Paperocks Mundur, Begini Gerak Saham PPRI Siang Ini",
+      "url": "https://emitennews.com/news/dirut-komisaris-paperocks-mundur-begini-gerak-saham-ppri-siang-ini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Emas Global Melemah Jelang Data NFP AS, Antam Justru Melonjak",
+      "url": "https://emitennews.com/news/emas-global-melemah-jelang-data-nfp-as-antam-justru-melonjak",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Free Float 99 Saham HSC Sudah 15%, tapi Saham Publiknya Terkonsentrasi",
+      "url": "https://emitennews.com/news/free-float-99-saham-hsc-sudah-15-tapi-saham-publiknya-terkonsentrasi",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Google Gelontor USD17 Miliar Bangun Pusat Data Baru di Georgia",
+      "url": "https://emitennews.com/news/google-gelontor-usd17-miliar-bangun-pusat-data-baru-di-georgia",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Sesi I (3/12) Ditutup Flat, Sideways -0,08% ke 5.429",
+      "url": "https://emitennews.com/news/ihsg-sesi-i-312-ditutup-flat-sideways-008-ke-5429",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Turun Lagi ke 5.413, RANS Masuk Top Losers Usai Melesat ARA",
+      "url": "https://emitennews.com/news/ihsg-turun-lagi-ke-5413-rans-masuk-top-losers-usai-melesat-ara",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Influencer Saham Masuk Radar OJK, Diduga Ganggu Pembentukan Harga",
+      "url": "https://emitennews.com/news/influencer-saham-masuk-radar-ojk-diduga-ganggu-pembentukan-harga",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "MGLV Tunjuk Kepala Unit Audit Internal Baru, Efektif Sejak 2 Desember",
+      "url": "https://emitennews.com/news/mglv-tunjuk-kepala-unit-audit-internal-baru-efektif-sejak-2-desember",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "KAI (KAII) Bukukan Pendapatan Rp35,76 Triliun Sepanjang 2025",
+      "url": "https://emitennews.com/news/kai-kaii-bukukan-pendapatan-rp3576-triliun-sepanjang-2025",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "KB Bank (BBKP) Bidik Rasio CASA Tembus 33% pada 2027",
+      "url": "https://emitennews.com/news/kb-bank-bbkp-bidik-rasio-casa-tembus-33-pada-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kejar Free Float 15%, OJK Siapkan Kemudahan Aturan Private Placement",
+      "url": "https://emitennews.com/news/kejar-free-float-15-ojk-siapkan-kemudahan-aturan-private-placement",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Nilai Final Rp7,46 Triliun, BBTN Tuntaskan Transaksi Pengalihan Aset",
+      "url": "https://emitennews.com/news/nilai-final-rp746-triliun-bbtn-tuntaskan-transaksi-pengalihan-aset",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "OJK: Kasus DSSA Naik Jadi Prioritas Polri, Kerugian Ditaksir Rp16T!",
+      "url": "https://emitennews.com/news/ojk-kasus-dssa-naik-jadi-prioritas-polri-kerugian-ditaksir-rp16t",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Taylor Swift Tampil Anggun Pakai Gaun Pink dengan Kuku Berhias Daisy di Gala THR",
+      "url": "https://lifestyle.kompas.com/read/2026/12/03/163000320/taylor-swift-tampil-anggun-pakai-gaun-pink-dengan-kuku-berhias-daisy-di",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Trotoar di Jaksel Dicat Kuning Mirip Guiding Block, Kini Dihapus",
+      "url": "https://megapolitan.kompas.com/read/2026/12/03/16324521/trotoar-di-jaksel-dicat-kuning-mirip-guiding-block-kini-dihapus",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tercatat Desil 7, Data Kakak-Adik Penghuni Rumah Penuh Sampah di Jakbar Diperbarui Awal 2027",
+      "url": "https://megapolitan.kompas.com/read/2026/12/03/16343651/tercatat-desil-7-data-kakak-adik-penghuni-rumah-penuh-sampah-di-jakbar",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Satu Lagi Koperasi di Jateng Ditutup, OJK Cabut Izin LKM Mekar Arum",
+      "url": "https://emitennews.com/news/satu-lagi-koperasi-di-jateng-ditutup-ojk-cabut-izin-lkm-mekar-arum",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "OJK Larang BEI Listing di Bursa Luar Negeri, Akan IPO di Bursa Sendiri",
+      "url": "https://emitennews.com/news/ojk-larang-bei-listing-di-bursa-luar-negeri-akan-ipo-di-bursa-sendiri",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "\"Ini Melecehkan, Bukan Hakimnya Baper\", Hakim Tegur Pengacara Dokter Tifa yang Cecar Rektor UGM",
+      "url": "https://megapolitan.kompas.com/read/2026/12/03/16352361/ini-melecehkan-bukan-hakimnya-baper-hakim-tegur-pengacara-dokter-tifa",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Olah Bisnis Merchandise, Cinema XXI (CNMA) Rilis XXI Screen Journal",
+      "url": "https://emitennews.com/news/olah-bisnis-merchandise-cinema-xxi-cnma-rilis-xxi-screen-journal",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Tak Ada Saham Masuk atau Keluar di FTSE Frontier Index Series",
+      "url": "https://emitennews.com/news/tak-ada-saham-masuk-atau-keluar-di-ftse-frontier-index-series",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "8 Warga Binaan Lapas Pemuda Tangerang Positif Narkotika, BNN Turun Tangan",
+      "url": "https://megapolitan.kompas.com/read/2026/12/03/16382551/8-warga-binaan-lapas-pemuda-tangerang-positif-narkotika-bnn-turun-tangan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "KADIN Minta Penerapan Dana Cadangan Pesangon Bertahap agar Tak Bebani Dunia Usaha",
+      "url": "https://money.kompas.com/read/2026/12/03/164153026/kadin-minta-penerapan-dana-cadangan-pesangon-bertahap-agar-tak-bebani-dunia",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tekanan Global Berlanjut, Rupiah Dibuka Melemah Tipis",
+      "url": "https://emitennews.com/news/tekanan-global-berlanjut-rupiah-dibuka-melemah-tipis",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Perusahaannya Hilang, Bagaimana Nasib Karyawannya?",
+      "url": "https://money.kompas.com/read/2026/12/03/163000226/perusahaannya-hilang-bagaimana-nasib-karyawannya-",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Investasi Capai Rp 31,8 Triliun, Kemenperin Minta Produk Vape Tak Dilarang Total",
+      "url": "https://money.kompas.com/read/2026/12/03/163021826/investasi-capai-rp-318-triliun-kemenperin-minta-produk-vape-tak-dilarang-total",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kelurahan Cat Trotoar di Jaksel Mirip Guiding Block Tanpa Koordinasi Bina Marga",
+      "url": "https://megapolitan.kompas.com/read/2026/12/03/16423521/kelurahan-cat-trotoar-di-jaksel-mirip-guiding-block-tanpa-koordinasi-bina",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kadin Minta Perlindungan Pekerja Tak Mengorbankan Daya Saing Investasi",
+      "url": "https://money.kompas.com/read/2026/12/03/164213426/kadin-minta-perlindungan-pekerja-tak-mengorbankan-daya-saing-investasi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Beli Vespa Matik Bekas, Jangan Ketipu Tampang Mulus",
+      "url": "https://otomotif.kompas.com/read/2026/12/03/164100715/beli-vespa-matik-bekas-jangan-ketipu-tampang-mulus",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polda Kalbar Sayangkan Aksi Penyerangan Mapolres Bengkayang, Minta Warga Tak Terprovokasi",
+      "url": "https://regional.kompas.com/read/2026/12/03/163144078/polda-kalbar-sayangkan-aksi-penyerangan-mapolres-bengkayang-minta-warga-tak",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Geger Penemuan Mayat Pria di Bekas Musala Kebumen, Sudah Lebih dari 3 Hari Meninggal",
+      "url": "https://regional.kompas.com/read/2026/12/03/163233878/geger-penemuan-mayat-pria-di-bekas-musala-kebumen-sudah-lebih-dari-3-hari",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "KSOP Bakauheni Siapkan 4 Pelabuhan Penyeberangan untuk Nataru 2026",
+      "url": "https://regional.kompas.com/read/2026/12/03/163826278/ksop-bakauheni-siapkan-4-pelabuhan-penyeberangan-untuk-nataru-2026",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Di Usia Senja, Mat Hasan Rawat Tiga Cucu yang Ditinggal Ibu Bekerja ke Bali",
+      "url": "https://surabaya.kompas.com/read/2026/12/03/163847578/di-usia-senja-mat-hasan-rawat-tiga-cucu-yang-ditinggal-ibu-bekerja-ke-bali",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Korban Bentrokan di Kendari Bertambah, Mahasiswa UHO Meninggal akibat Pendarahan Otak",
+      "url": "https://regional.kompas.com/read/2026/12/03/164157978/korban-bentrokan-di-kendari-bertambah-mahasiswa-uho-meninggal-akibat",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Rupiah Ditutup Lunglai ke Rp18.433 per Dolar AS Sore Ini",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203161005-92-1434662/rupiah-ditutup-lunglai-ke-rp18433-per-dolar-as-sore-ini",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Lesu ke 5.413 Sore Ini, 333 Saham Merah",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203162749-92-1434671/ihsg-lesu-ke-5413-sore-ini-333-saham-merah",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "DPD Minta Pemerintah Tinjau UU Pemda, Usul Anggaran Dikelola Daerah",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203163114-532-1434674/dpd-minta-pemerintah-tinjau-uu-pemda-usul-anggaran-dikelola-daerah",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Muhammadiyah Dorong Dialog untuk Cari Solusi saat Konflik Sosial",
+      "url": "https://www.cnnindonesia.com/nasional/20261203155135-20-1434656/muhammadiyah-dorong-dialog-untuk-cari-solusi-saat-konflik-sosial",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Tangan Kanan Eks Bupati Gowa Husniah Jadi Tersangka Kasus Perizinan",
+      "url": "https://www.cnnindonesia.com/nasional/20261203160247-12-1434661/tangan-kanan-eks-bupati-gowa-husniah-jadi-tersangka-kasus-perizinan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Wakapolsek di Kediri Diduga Meninggal Tidak Wajar",
+      "url": "https://www.cnnindonesia.com/nasional/20261203160427-20-1434659/wakapolsek-di-kediri-diduga-meninggal-tidak-wajar",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Surat Dukungan Calon Ketua PSSI Mulai Masuk, Siapa yang Dicalonkan?",
+      "url": "https://www.cnnindonesia.com/olahraga/20261203135522-142-1434583/surat-dukungan-calon-ketua-pssi-mulai-masuk-siapa-yang-dicalonkan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Masuk Pot 3 Piala Asia U-20 2027, Indonesia Bisa Gabung Grup Neraka",
+      "url": "https://www.cnnindonesia.com/olahraga/20261203161145-142-1434664/masuk-pot-3-piala-asia-u-20-2027-indonesia-bisa-gabung-grup-neraka",
+      "sektor": "Energi"
+    }
+  ]
+}
