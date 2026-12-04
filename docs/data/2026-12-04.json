@@ -1,0 +1,325 @@
+{
+  "tanggal": "2026-12-04",
+  "dibuat_pada": "2026-12-04 23:38 WIB",
+  "jumlah_artikel": 53,
+  "saham_disebut": {
+    "BABP": [
+      "Keuangan (rating 3/7)"
+    ],
+    "GMFI": [
+      "Infrastruktur (rating 5/7)"
+    ],
+    "DGIK": [
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Pembatasan tarik tunai Bank MNC serta usulan pembubaran industri pinjol memberikan sentimen negatif terhadap kepercayaan sektor keuangan.",
+      "alasan": "Kebijakan restriksi likuiditas tarik tunai pada PT Bank MNC Internasional Tbk (BABP) mencerminkan potensi ketatnya likuiditas internal yang dapat memicu kekhawatiran investor perbankan. Selain itu, wacana politis untuk membubarkan industri pinjaman online menciptakan ketidakpastian regulasi pada sektor pembiayaan alternatif (fintech lending) secara keseluruhan.",
+      "analisis_saham": "PT Bank MNC Internasional Tbk (BABP) menghadapi sentimen negatif akibat kebijakan pembatasan penarikan tunai maksimal Rp2 juta per hari yang belum jelas kapan akan dicabut, berpotensi menurunkan kepercayaan nasabah dan menekan likuiditas perseroan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penghentian operasional pinjol yang diusulkan oleh pimpinan DPR menimbulkan sentimen beragam terhadap industri finansial digital dan teknologi keuangan.",
+      "alasan": "Sentimen terkait usulan pembubaran industri pinjaman online (pinjol) memberikan ketidakpastian regulasi pada ekosistem teknologi finansial secara umum. Namun, karena mayoritas berita hari ini didominasi oleh makroekonomi, perbankan, dan energi, dampak langsung terhadap indeks sektor teknologi murni (seperti perangkat lunak dan e-commerce) cenderung netral.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini tidak memuat informasi atau sentimen apa pun yang berkaitan dengan sektor energi, melainkan membahas topik olahraga, kesehatan, politik, dan perbankan.",
+      "alasan": "Karena tidak ada satupun berita yang masuk dalam kategori energi atau makroekonomi yang memengaruhi komoditas dan emiten energi, pergerakan indeks sektor energi tidak memiliki katalis spesifik dari pemberitaan hari ini. Pergerakan pasar kemungkinan besar akan didorong oleh sentimen teknikal atau pasar global secara umum.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pengalihan 65,77% saham GMFI ke Danantara memperkuat restrukturisasi aset BUMN di sektor aviasi dan infrastruktur pendukung penerbangan.",
+      "alasan": "Konsolidasi aset strategis BUMN penerbangan di bawah Danantara memberikan kepastian tata kelola yang lebih kuat bagi prospek jangka panjang sektor infrastruktur aviasi. Sentimen korporasi besar ini diimbangi oleh dinamika saham konstruksi seperti DGIK yang masuk dalam radar konsentrasi tinggi.",
+      "analisis_saham": "PT Garuda Maintenance Facility Aero Asia Tbk (GMFI) dan PT Nusa Konstruksi Enjiniring Tbk (DGIK) mengalami sentimen penting; GMFI berpindah kepemilikan mayoritas ke Danantara yang berpotensi merestrukturisasi fundamentalnya, sementara DGIK masuk dalam daftar saham *high shareholding concentration* (HSC) yang dapat meningkatkan volatilitas pergerakan harganya di pasar."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Stabilitas keamanan nasional dan sentimen pengembangan kawasan industri mendominasi berita umum di tengah dinamika sosial yang terkendali.",
+      "alasan": "Berita hari ini lebih banyak menyoroti isu sosial, penanganan keamanan regional di Papua/Kendari, serta dukungan MUI terhadap kawasan industri di Bangkalan. Faktor-faktor ini bersifat netral bagi pergerakan makroekonomi secara keseluruhan karena tidak berdampak langsung secara masif terhadap kebijakan moneter atau fiskal nasional dalam jangka pendek.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Klasemen Super League 2026-2027: Persija dan Dewa United Sama-sama Tersandung",
+      "url": "https://bola.kompas.com/read/2026/12/04/22264618/klasemen-super-league-2026-2027-persija-dan-dewa-united-sama-sama-tersandung",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "65,77% Saham GMFI Beralih ke Danantara, Kini Kendalikan 14 Emiten BUMN",
+      "url": "https://emitennews.com/news/6577-saham-gmfi-beralih-ke-danantara-kini-kendalikan-14-emiten-bumn",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "3 Saham HSC Baru Keluar dari IHSG! AUTO, DGIK dan NSSS",
+      "url": "https://emitennews.com/news/3-saham-hsc-baru-keluar-dari-ihsg-auto-dgik-dan-nsss",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "AirAsia Berlakukan Biaya Tambahan Karbon Penerbangan Internasional",
+      "url": "https://emitennews.com/news/airasia-berlakukan-biaya-tambahan-karbon-penerbangan-internasional",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Amankan Kontrak Jumbo Kemenkes, ini Ekspektasi EMMI",
+      "url": "https://emitennews.com/news/amankan-kontrak-jumbo-kemenkes-ini-ekspektasi-emmi",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Anggap Lebih Banyak Mudaratnya, Pimpinan DPR Ini Usul Bubarkan Pinjol",
+      "url": "https://emitennews.com/news/anggap-lebih-banyak-mudaratnya-pimpinan-dpr-ini-usul-bubarkan-pinjol",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bank MNC Masih Batasi Tarik Tunai Maksimal Rp2 Juta, Kapan Dicabut?",
+      "url": "https://emitennews.com/news/bank-mnc-masih-batasi-tarik-tunai-maksimal-rp2-juta-kapan-dicabut",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Asing Net Sell Kala IHSG Balik Arah, Jual & Borong Saham-Saham Ini",
+      "url": "https://emitennews.com/news/asing-net-sell-kala-ihsg-balik-arah-jual-borong-saham-saham-ini",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bos Bank Muamalat Masuk Jajaran Top 100 CEO, Ini Pertimbangannya",
+      "url": "https://emitennews.com/news/bos-bank-muamalat-masuk-jajaran-top-100-ceo-ini-pertimbangannya",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Atasi Kesulitan Air Bersih di Bali, Pemerintah Siapkan Program Berbasis Desa",
+      "url": "https://denpasar.kompas.com/read/2026/12/04/230324478/atasi-kesulitan-air-bersih-di-bali-pemerintah-siapkan-program-berbasis-desa",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Delapan Saham Hampir Bebas dari Daftar HSC",
+      "url": "https://emitennews.com/news/delapan-saham-hampir-bebas-dari-daftar-hsc",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Buronan Terakhir Pengeroyokan Maut di Bandung Ditangkap di Bali, Berperan Melindas Korban Pakai Motor",
+      "url": "https://bandung.kompas.com/read/2026/12/04/225943478/buronan-terakhir-pengeroyokan-maut-di-bandung-ditangkap-di-bali-berperan",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Dividen ADRO Naik 40%, Efek Dolar Dongkrak Potensi Yield 8,58 Persen",
+      "url": "https://emitennews.com/news/dividen-adro-naik-40-efek-dolar-dongkrak-potensi-yield-858-persen",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "DKFT Catat Laba Rp506,8M Kuartal III-2026, Penjualan Naik 17,27 Persen",
+      "url": "https://emitennews.com/news/dkft-catat-laba-rp5068m-kuartal-iii-2026-penjualan-naik-1727-persen",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Efek Rupiah Kacau, KFC (FAST) Akui Tertekan Royalti & Bahan Baku Impor",
+      "url": "https://emitennews.com/news/efek-rupiah-kacau-kfc-fast-akui-tertekan-royalti-bahan-baku-impor",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Emiten Prajogo (TPIA) Beber Capex 2027 Rp11T, Ini 3 Prioritas Utamanya",
+      "url": "https://emitennews.com/news/emiten-prajogo-tpia-beber-capex-2027-rp11t-ini-3-prioritas-utamanya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Garap Proyek Pengendali Banjir Sungai, Ini Tekad Waskita Karya (WSKT)",
+      "url": "https://emitennews.com/news/garap-proyek-pengendali-banjir-sungai-ini-tekad-waskita-karya-wskt",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Turun Tipis ke 5.410, Emiten Bakrie Jadi Penekan, RANS Makin Drop",
+      "url": "https://emitennews.com/news/ihsg-turun-tipis-ke-5410-emiten-bakrie-jadi-penekan-rans-makin-drop",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Balik Arah ke Bawah 5.400, Seluruh Sektor Merah di Sesi I (4/12)",
+      "url": "https://emitennews.com/news/ihsg-balik-arah-ke-bawah-5400-seluruh-sektor-merah-di-sesi-i-412",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Investasi Langsung, Direktur Ini Beli 87.700 Lembar Saham IDEA",
+      "url": "https://emitennews.com/news/investasi-langsung-direktur-ini-beli-87700-lembar-saham-idea",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Investor Korban Manipulasi Pasar Modal Berpeluang Terima Kompensasi",
+      "url": "https://emitennews.com/news/investor-korban-manipulasi-pasar-modal-berpeluang-terima-kompensasi",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Kilas Balik, Mengenang Cara BJ Habibie Selamatkan Rupiah",
+      "url": "https://emitennews.com/news/kilas-balik-mengenang-cara-bj-habibie-selamatkan-rupiah",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kuartal III 2026, Intan Baru Prana (IBFN) Bukukan Pendapatan Rp156,61M",
+      "url": "https://emitennews.com/news/kuartal-iii-2026-intan-baru-prana-ibfn-bukukan-pendapatan-rp15661m",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Kurangi Porsi, Graha Inti Guna Tetap Pemegang Saham Pengendali INPS",
+      "url": "https://emitennews.com/news/kurangi-porsi-graha-inti-guna-tetap-pemegang-saham-pengendali-inps",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Media China Beritakan Mobil Terbang Xpeng Incar 17.000 Pulau di RI",
+      "url": "https://emitennews.com/news/media-china-beritakan-mobil-terbang-xpeng-inar-17000-pulau-di-ri",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Meningkat Penjualan Parfum Pria Melalui Platform Digital, Capai 306%",
+      "url": "https://emitennews.com/news/meningkat-penjualan-parfum-pria-melalui-platform-digital-capai-306",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Perketat Pengaturan Konglomerasi Keuangan, OJK Ungkap Cakupannya",
+      "url": "https://emitennews.com/news/perketat-pengaturan-konglomerasi-keuangan-ojk-ungkap-cakupannya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pemprov Sumut Siapkan Bus dan Kereta untuk Mudik Nataru Gratis, Ini Rute dan Cara Daftarnya",
+      "url": "https://medan.kompas.com/read/2026/12/04/224156478/pemprov-sumut-siapkan-bus-dan-kereta-untuk-mudik-nataru-gratis-ini-rute-dan",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Korban Cat Calling Petugas SDA di Jakbar Tak Mau Pelaku Dipecat: Kasih Teguran Saja",
+      "url": "https://megapolitan.kompas.com/read/2026/12/04/23010601/korban-cat-calling-petugas-sda-di-jakbar-tak-mau-pelaku-dipecat-kasih",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Red Dragon Capital Jual 148 Juta Saham WMPP, Senilai Rp3,26 Miliar",
+      "url": "https://emitennews.com/news/red-dragon-capital-jual-148-juta-saham-wmpp-senilai-rp326-miliar",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Rupiah Menguat ke Rp18.420, Bagaimana Proyeksi Pekan Depan?",
+      "url": "https://emitennews.com/news/rupiah-menguat-ke-rp18420-bagaimana-proyeksi-pekan-depan",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Saham HSC Bertambah Lagi Jadi 386 Emiten, Bos BEI Tanggapi Begini",
+      "url": "https://emitennews.com/news/saham-hsc-makin-marak-menjerat-386-emiten-bos-bei-tanggapi-begini",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Digitalisasi Jadi Strategi Perusahaan Jasa Kelola Pekerja Lapangan",
+      "url": "https://money.kompas.com/read/2026/12/04/224719126/digitalisasi-jadi-strategi-perusahaan-jasa-kelola-pekerja-lapangan",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Elon Musk Prediksi Uang Konvensional Tak Lagi Relevan dalam 10 Tahun",
+      "url": "https://money.kompas.com/read/2026/12/04/225235526/elon-musk-prediksi-uang-konvensional-tak-lagi-relevan-dalam-10-tahun",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Jokowi Baru Tahu Ada Penyadapan dan Makar Usai Kasusnya Terungkap",
+      "url": "https://nasional.kompas.com/read/2026/12/04/23064401/jokowi-baru-tahu-ada-penyadapan-dan-makar-usai-kasusnya-terungkap",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Cak Imin: Kita Sedang Alami Krisis dalam Semua Dimensi",
+      "url": "https://nasional.kompas.com/read/2026/12/04/22244281/cak-imin-kita-sedang-alami-krisis-dalam-semua-dimensi",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "KPK Duga Fahd Arafiq Positif Narkoba Sejak Masuk Rutan",
+      "url": "https://nasional.kompas.com/read/2026/12/04/22445161/kpk-duga-fahd-arafiq-positif-narkoba-sejak-masuk-rutan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Sempat Macet Panjang Jumat Malam, Jalan Sudirman-Bundaran HI Kini Kembali Lancar",
+      "url": "https://megapolitan.kompas.com/read/2026/12/04/22274681/sempat-macet-panjang-jumat-malam-jalan-sudirman-bundaran-hi-kini-kembali",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Perkuat Ekonomi Syariah, Kemenkop Kembangkan Koperasi Masjid",
+      "url": "https://money.kompas.com/read/2026/12/04/222804026/perkuat-ekonomi-syariah-kemenkop-kembangkan-koperasi-masjid",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pria di Tangerang Cabuli 15 Bocah, Dilakukan di TPU hingga Gang",
+      "url": "https://megapolitan.kompas.com/read/2026/12/04/22302691/pria-di-tangerang-cabuli-15-bocah-dilakukan-di-tpu-hingga-gang",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Pemprov NTT Pastikan 500 Warga Papua Aman, Polisi Datangi Kampus dan Asrama",
+      "url": "https://regional.kompas.com/read/2026/12/04/224812678/pemprov-ntt-pastikan-500-warga-papua-aman-polisi-datangi-kampus-dan-asrama",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pulihkan Aceh Pascabanjir, Kementerian PU Kebut Perbaikan Sungai, Kantor Pemerintahan, dan Layanan Air Bersih",
+      "url": "https://regional.kompas.com/read/2026/12/04/233327478/pulihkan-aceh-pascabanjir-kementerian-pu-kebut-perbaikan-sungai-kantor",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "MUI Dukung Pembangunan Kawasan Industri di Bangkalan, tetapi Ingatkan soal Kearifan Lokal",
+      "url": "https://surabaya.kompas.com/read/2026/12/04/225131178/mui-dukung-pembangunan-kawasan-industri-di-bangkalan-tetapi-ingatkan-soal",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Cerita Kepala BGN Sudaryono Dijuluki Ustaz Kuliah Subuh karena Awasi Dapur MBG",
+      "url": "https://regional.kompas.com/read/2026/12/04/223000378/cerita-kepala-bgn-sudaryono-dijuluki-ustaz-kuliah-subuh-karena-awasi-dapur",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Aceh Timur Kirim 100 Barel Minyak Hasil Sumur Rakyat ke Pertamina",
+      "url": "https://regional.kompas.com/read/2026/12/04/224453378/aceh-timur-kirim-100-barel-minyak-hasil-sumur-rakyat-ke-pertamina",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pramono Resmikan 8 Water Station di Ruang Publik, Air Minum Gratis",
+      "url": "https://www.cnnindonesia.com/nasional/20261204160730-20-1435088/pramono-resmikan-8-water-station-di-ruang-publik-air-minum-gratis",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Polres Cianjur Bekuk Pasutri Live Konten Porno di Vila Puncak Cipanas",
+      "url": "https://www.cnnindonesia.com/nasional/20261204175829-12-1435128/polres-cianjur-bekuk-pasutri-live-konten-porno-di-vila-puncak-cipanas",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Anggota Komisi II DPR Usul Perpanjangan Masa Jabatan DPRD Hingga 2031",
+      "url": "https://www.cnnindonesia.com/nasional/20261204180801-32-1435129/anggota-komisi-ii-dpr-usul-perpanjangan-masa-jabatan-dprd-hingga-2031",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Daftar Pemenang Asian Academy Awards 2026, Ada Xu Kai hingga Namtan",
+      "url": "https://www.cnnindonesia.com/hiburan/20261204164657-220-1435098/daftar-pemenang-asian-academy-awards-2026-ada-xu-kai-hingga-namtan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Puan Minta Masyarakat Tahan Diri Soal Kerusuhan di Kendari dan Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261204153429-20-1435057/puan-minta-masyarakat-tahan-diri-soal-kerusuhan-di-kendari-dan-papua",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polisi Tetapkan 6 Tersangka Kasus Kerusuhan di Sorong Papua Barat Daya",
+      "url": "https://www.cnnindonesia.com/nasional/20261204231209-32-1435219/polisi-tetapkan-6-tersangka-kasus-kerusuhan-di-sorong-papua-barat-daya",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Klasemen Super League usai Persija Imbang: Rentan Digusur Persita",
+      "url": "https://www.cnnindonesia.com/olahraga/20261204221016-142-1435215/klasemen-super-league-usai-persija-imbang-rentan-digusur-persita",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kata-kata Pelatih KB Stars usai Boy Arnez dkk Bungkam Bluefangs 3-0",
+      "url": "https://www.cnnindonesia.com/olahraga/20261204222553-178-1435217/kata-kata-pelatih-kb-stars-usai-boy-arnez-dkk-bungkam-bluefangs-3-0",
+      "sektor": "Keuangan"
+    }
+  ]
+}
