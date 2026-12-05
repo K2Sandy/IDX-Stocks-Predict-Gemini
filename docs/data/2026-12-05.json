@@ -1,0 +1,220 @@
+{
+  "tanggal": "2026-12-05",
+  "dibuat_pada": "2026-12-05 23:48 WIB",
+  "jumlah_artikel": 32,
+  "saham_disebut": {
+    "CFIN": [
+      "Keuangan (rating 3/7)"
+    ],
+    "BNGA": [
+      "Keuangan (rating 3/7)"
+    ],
+    "ASLI": [
+      "Infrastruktur (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Tekanan daya beli masyarakat mulai membayangi kualitas kredit konsumer perbankan, khususnya KPR pada CIMB Niaga, sementara aksi korporasi seperti pembagian dividen Clipan Finance memberikan katalis positif terbatas.",
+      "alasan": "Sektor keuangan mendapat sentimen negatif dari kekhawatiran pelemahan daya beli masyarakat kelas menengah yang berpotensi meningkatkan risiko kredit bermasalah (NPL) pada segmen konsumer seperti KPR. Meskipun demikian, adanya aksi korporasi dari emiten pembiayaan sedikit meredam tekanan secara sektoral.",
+      "analisis_saham": "PT Clipan Finance Indonesia Tbk (CFIN): Lo Kheng Hong berpeluang mengantongi dividen Rp3,84 miliar dari kepemilikan 2,54% saham, yang menjadi katalis positif bagi pergerakan saham CFIN secara individual. PT Bank CIMB Niaga Tbk (BNGA): Petinggi bank mengonfirmasi adanya tekanan daya beli masyarakat yang membayangi kualitas kredit konsumer dan KPR, memberikan sentimen negatif terhadap prospek jangka pendek saham BNGA."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini didominasi oleh isu makro, perbankan, energi, dan finansial, tanpa adanya rilis informasi material yang secara langsung berkaitan dengan sektor teknologi.",
+      "alasan": "Tidak ada satupun berita dalam kumpulan hari ini yang membahas kinerja, regulasi, inovasi, atau sentimen pasar yang mempengaruhi emiten-emiten di sektor teknologi secara keseluruhan. Oleh karena itu, pergerakan sektor teknologi akan lebih banyak dipengaruhi oleh faktor teknikal pasar dan sentimen eksternal di luar berita hari ini.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penangkapan Dirut PT Pertamina Hulu Energi (PHE) oleh Polda Metro Jaya dan isu geopolitik Laut China Selatan sebagai jalur energi.",
+      "alasan": "Kasus hukum yang melibatkan petinggi PT Pertamina Hulu Energi (PHE) menimbulkan perhatian pasar terkait tata kelola perusahaan, namun di sisi lain isu stabilitas jalur energi Laut China Selatan memberikan dinamika makro yang berdampak netral secara keseluruhan terhadap indeks sektor energi karena kegiatan bisnis PHE dipastikan tetap berjalan normal.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "BEI menyoroti mayoritas pendapatan PT Asri Karya Lestari Tbk (ASLI) yang berasal dari proyek Kementerian Pertahanan dan tercatat sebagai tagihan bruto.",
+      "alasan": "Berita sektor infrastruktur hari ini relatif minim katalis makro yang berdampak luas, dengan fokus utama tertuju pada penyorotan kinerja kontraktual emiten tertentu oleh regulator. Hal ini membuat pergerakan sektor cenderung bergerak netral tanpa arah tren yang kuat.",
+      "analisis_saham": "PT Asri Karya Lestari Tbk (ASLI) mendapat sorotan dari BEI karena 82,06% atau Rp196,70 miliar dari total pendapatannya per kuartal III 2026 berasal dari proyek Kementerian Pertahanan RI dan tercatat sebagai tagihan bruto. Sentimen ini bersifat spesifik emiten dan menjadi perhatian pasar terkait kualitas pendapatan serta arus kas perusahaan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh informasi olahraga internasional dan krisis kemanusiaan di Gaza yang tidak memiliki kaitan langsung dengan kondisi makroekonomi domestik Indonesia atau pasar modal Bursa Efek Indonesia.",
+      "alasan": "Kumpulan berita yang ada lebih berfokus pada isu non-finansial seperti liga voli dan konflik geopolitik luar negeri, sehingga tidak memberikan dampak fundamental maupun sentimen berarti terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) secara keseluruhan. Pasar cenderung mengabaikan berita-berita ini dalam pengambilan keputusan investasi di BEI.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Dari Total 342 Saham Penghuni ISSI Hanya 1% Perusahaan Publik Syariah",
+      "url": "https://emitennews.com/news/dari-342-saham-penghuni-issi-hanya-1-perusahaan-publik-syariah",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "3 Hal yang Dibeberkan Pertamina Hulu Energi Pasca Penangkapan Dirut",
+      "url": "https://emitennews.com/news/3-hal-yang-dibeberkan-pertamina-hulu-energi-pasca-penangkapan-dirut",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Besok Operasi Pencarian Pesawat yang Hilang 12 Tahun Lalu Dimulai Lagi",
+      "url": "https://emitennews.com/news/besok-operasi-pencarian-pesawat-yang-hilang-12-tahun-lalu-dimulai-lagi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "CFIN Bagi Dividen, Lo Kheng Hong Berpeluang Kantongi Rp3,84M!",
+      "url": "https://emitennews.com/news/cfin-bagi-dividen-lo-kheng-hong-berpeluang-kantongi-rp384m",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "3 Saham HSC Masuk Top Losers Sepekan, Ini Daftarnya",
+      "url": "https://emitennews.com/news/3-saham-hsc-masuk-top-losers-sepekan-ini-daftarnya",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "BEI Soroti Pendapatan ASLI dari Proyek Kemhan",
+      "url": "https://emitennews.com/news/bei-soroti-pendapatan-asli-dari-proyek-kemhan",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Daya Beli Warga Melemah, Mari Cermati Data Petinggi CIMB Niaga Ini",
+      "url": "https://emitennews.com/news/daya-beli-warga-melemah-mari-cermati-data-petinggi-cimb-niaga-ini",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Demam AI di Balik Layar, Mengapa Saham Data Center Justru Lesu?",
+      "url": "https://emitennews.com/news/demam-ai-di-balik-layar-mengapa-saham-data-center-justru-lesu",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Laut China Selatan",
+      "url": "https://emitennews.com/news/laut-china-selatan",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Dongkrak Kompetensi, CIMB Niaga Geber Jurnalisme Inspiratif 2026",
+      "url": "https://emitennews.com/news/dongkrak-kompetensi-cimb-niaga-geber-jurnalisme-inspiratif-2026",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Go Private, IGAR Siapkan Dana Buyback Rp186,79M, Harga Rp1.200/Saham",
+      "url": "https://emitennews.com/news/go-private-igar-siapkan-dana-buyback-rp18679m-harga-rp1200saham",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Ketentuan Terbaru BSU 2026, Penerima Harus penuhi Tiga Syarat",
+      "url": "https://emitennews.com/news/ketentuan-terbaru-bsu-2026-penerima-harus-penuhi-tiga-syarat",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Libatkan Ribuan UMKM, Harbolnas 2026 Bidik Transaksi Rp40 Triliun",
+      "url": "https://emitennews.com/news/libatkan-ribuan-umkm-harbolnas-2026-bidik-transaksi-rp40-triliun",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Lo Kheng Hong Panen Cuan di Akhir 2026, Intip Portofolio Sahamnya",
+      "url": "https://emitennews.com/news/lo-kheng-hong-panen-cuan-di-akhir-2026-intip-portofolio-sahamnya",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
+      "url": "https://emitennews.com/news/mbma-gelar-pmthmetd-ii-25-dananya-untuk-modal-kerja-perseroan",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Metrodata (MTDL) Pacu Pertumbuhan Sales 2026, Andalkan Dua Bisnis Ini",
+      "url": "https://emitennews.com/news/metrodata-mtdl-pacu-pertumbuhan-sales-2026-andalkan-dua-bisnis-ini",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "OJK Sanksi ALMI, RLCO, PAMG hingga WINR, Total Denda Rp4,76 Miliar!",
+      "url": "https://emitennews.com/news/ojk-sanksi-almi-rlco-pamg-hingga-winr-total-denda-rp476-miliar",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Pemenuhan Vaksin Heksavalen, Perlindungan Anak atas 6 Penyakit Menular",
+      "url": "https://emitennews.com/news/pemenuhan-vaksin-heksavalen-perlindungan-anak-atas-6-penyakit-menular",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pemodal Global Berpeluang Tingkatkan Investasi, BEI Ungkap Kondisinya",
+      "url": "https://emitennews.com/news/pemodal-global-berpeluang-tingkatkan-investasi-bei-ungkap-syaratnya",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Pinjam Rp30 Miliar, Pool Advista Indonesia Jaminkan Saham POOL",
+      "url": "https://emitennews.com/news/pinjam-rp30-miliar-pool-advista-indonesia-jaminkan-saham-pool",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Putusan OJK, Asri Karya Lestari (ASLI) Lunasi Denda Administratif",
+      "url": "https://emitennews.com/news/putusan-ojk-asri-karya-lestari-asli-lunasi-denda-administratif",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Satu Portal OJK-SRO, Ujian Baru Transparansi Pasar Modal",
+      "url": "https://emitennews.com/news/satu-portal-ojk-sro-ujian-baru-transparansi-pasar-modal",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "SMCB Bakal Go Private, Siap Buyback di Atas Rata-rata Harga Tertinggi",
+      "url": "https://emitennews.com/news/smcb-bakal-go-private-siap-buyback-di-atas-rata-rata-harga-tertinggi",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Tangki R3 Kilang Balikpapan Terbakar, Pasokan BBM Dipastikan Aman",
+      "url": "https://emitennews.com/news/tangki-r3-kilang-balikpapan-terbakar-pasokan-bbm-dipastikan-aman",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "TEBE Ekspansi Pelabuhan di Kaltim, Manajemen Ungkap Fakta Ini",
+      "url": "https://emitennews.com/news/tebe-ekspansi-pelabuhan-di-kaltim-manajemen-ungkap-fakta-ini",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Top Gainers Sepekan Diisi RANS, BREN hingga KRAS",
+      "url": "https://emitennews.com/news/top-gainers-sepekan-diisi-rans-bren-hingga-kras",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Ujian Daya Serap Pasar Menjelang Tenggat Free Float",
+      "url": "https://emitennews.com/news/ujian-daya-serap-pasar-menjelang-tenggat-free-float",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Sinopsis Wicker, Kisah Nelayan Bersuamikan Anyaman Keranjang",
+      "url": "https://www.cnnindonesia.com/hiburan/20261205152145-220-1435349/sinopsis-wicker-kisah-nelayan-bersuamikan-anyaman-keranjang",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Sempat Tersandung Isu Signal, Trump Tunjuk Mike Waltz Jadi Juru Bicara",
+      "url": "https://www.cnnindonesia.com/internasional/20261205173225-134-1435373/sempat-tersandung-isu-signal-trump-tunjuk-mike-waltz-jadi-juru-bicara",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Bus Pemain Dicegat, Kickoff MU vs Coventry Resmi Ditunda",
+      "url": "https://www.cnnindonesia.com/olahraga/20261205220358-142-1435426/bus-pemain-dicegat-kickoff-mu-vs-coventry-resmi-ditunda",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Aturan Kuota Asia Liga Voli Korea: Hillstate Bisa Ganti Megawati?",
+      "url": "https://www.cnnindonesia.com/olahraga/20261205160018-178-1435357/aturan-kuota-asia-liga-voli-korea-hillstate-bisa-ganti-megawati",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hujan Deras Rendam 12 Kamp Gaza, Nasib 4.000 Pengungsi Kian Terjepit",
+      "url": "https://www.cnnindonesia.com/internasional/20261205225037-120-1435428/hujan-deras-rendam-12-kamp-gaza-nasib-4000-pengungsi-kian-terjepit",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
