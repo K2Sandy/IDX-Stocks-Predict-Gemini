@@ -1,0 +1,242 @@
+{
+  "tanggal": "2026-12-06",
+  "dibuat_pada": "2026-12-06 23:49 WIB",
+  "jumlah_artikel": 33,
+  "saham_disebut": {
+    "BBCA": [
+      "Keuangan (rating 4/7)"
+    ],
+    "BBNI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "BBRI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "BMRI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "TLKM": [
+      "Teknologi (rating 5/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "UNTR": [
+      "Energi (rating 5/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "META": [
+      "Infrastruktur (rating 5/7)"
+    ],
+    "SUPR": [
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kebijakan efisiensi anggaran negara oleh pemerintah melalui Badan Pengadaan Belanja Negara berpotensi menciptakan efisiensi fiskal, di tengah aksi aksi jual bersih investor asing pada saham-saham *blue chip* berkapitalisasi besar.",
+      "alasan": "Sektor keuangan mendapatkan sentimen yang bervariasi; di satu sisi rencana pembentukan badan baru untuk mengatasi kebocoran anggaran memberikan sentimen positif makroekonomi jangka panjang, namun di sisi lain aksi keluar investor asing pada saham-saham perbankan besar *big caps* menahan potensi penguatan indeks sektor keuangan.",
+      "analisis_saham": "Investor asing terpantau melepas sejumlah saham *blue chip* yang masuk dalam Indeks MSCI, termasuk di antaranya emiten perbankan besar seperti PT Bank Central Asia Tbk (BBCA), PT Bank Negara Indonesia (Persero) Tbk (BBNI), PT Bank Rakyat Indonesia (Persero) Tbk (BBRI), dan PT Bank Mandiri (Persero) Tbk (BMRI). Aksi jual oleh investor global ini dapat memberikan tekanan jangka pendek pada pergerakan harga saham-saham perbankan tersebut."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penguatan fondasi digital, infrastruktur konektivitas, data center, dan kecerdasan buatan (AI) oleh emiten telekomunikasi memperkuat daya saing sektor teknologi nasional di kancah global.",
+      "alasan": "Fokus strategis pada pembangunan infrastruktur digital seperti cloud, data center, dan AI memberikan katalis positif bagi pertumbuhan jangka panjang ekosistem teknologi di Indonesia. Dorongan ini memperkuat fundamental emiten di sektor telekomunikasi dan teknologi untuk merespons dinamika ekonomi digital global.",
+      "analisis_saham": "PT Telkom Indonesia (Persero) Tbk (TLKM) mendapatkan sentimen positif karena perannya yang krusial dalam menyiapkan fondasi digital nasional melalui penguatan konektivitas, data center, cloud, dan AI untuk bersaing di panggung global. Selain itu, aksi investor global yang memborong saham TLKM di tengah aksi lepas saham pada beberapa emiten MSCI menunjukkan kepercayaan pasar terhadap prospek bisnis telekomunikasi dan infrastruktur digital perseroan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Anak usaha PT United Tractors Tbk (UNTR), yaitu PT Energia Prima Nusantara (EPN), memperkuat portofolio energi terbarukan melalui penambahan modal senilai Rp83,7 miliar di PT Redelong Hydro Energy (RHE).",
+      "alasan": "Ekspansi korporasi di sektor energi hijau dan energi terbarukan (seperti pembangkit listrik tenaga air) memberikan sentimen positif terhadap transformasi jangka panjang sektor energi di BEI. Hal ini menunjukkan komitmen emiten besar dalam mendiversifikasi portofolio ke energi bersih yang sejalan dengan transisi energi nasional.",
+      "analisis_saham": "PT United Tractors Tbk (UNTR) menunjukkan langkah strategis yang agresif dalam memperluas lini bisnis energi terbarukan melalui anak usahanya, EPN, dengan menyuntikkan dana Rp83,7 miliar ke PT Redelong Hydro Energy (RHE). Langkah ini memperkuat fundamental jangka panjang UNTR di luar sektor batubara konvensional, yang direspons positif oleh pasar dalam upaya diversifikasi bisnis hijau."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penguatan fondasi digital global oleh TLKM serta aksi korporasi strategis sektor infrastruktur memberikan katalis positif di tengah tren delisting beberapa emiten HSC.",
+      "alasan": "Sektor infrastruktur mendapat sentimen positif dari komitmen penguatan konektivitas, data center, dan AI oleh PT Telkom Indonesia (TLKM) serta ekspansi di sektor energi terbarukan oleh grup UNTR melalui anak usahanya. Meskipun ada catatan terkait voluntary delisting beberapa emiten dengan konsentrasi saham tinggi (termasuk META dan SUPR), aksi korporasi dan prospek pertumbuhan digital secara keseluruhan memberikan dorongan yang cenderung konstruktif.",
+      "analisis_saham": "PT Telkom Indonesia (Persero) Tbk. (TLKM) mendapat sentimen positif setelah asing terpantau melakukan aksi beli (diborong) serta fokus perusahaan memperkuat fondasi digital global lewat infrastruktur konektivitas dan AI. PT Nusantara Infrastructure Tbk. (META) dan PT Solusi Tunas Pratama Tbk. (SUPR) masuk dalam daftar emiten High Shareholding Concentration (HSC) yang sedang memproses voluntary delisting, yang memerlukan perhatian khusus bagi investor terkait likuiditas saham tersebut. PT United Tractors Tbk. (UNTR) juga menunjukkan ekspansi positif melalui penambahan modal anak usahanya di sektor energi terbarukan (Redelong Hydro Energy)."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh prestasi atlet balap motor Indonesia di kancah internasional dan hasil pertandingan sepak bola Serie A Italia.",
+      "alasan": "Kumpulan berita tersebut berisi informasi seputar olahraga (Moto3 dan Liga Italia) yang tidak memiliki keterkaitan langsung dengan fundamental ekonomi makro Indonesia, indikator keuangan, maupun kebijakan moneter. Oleh karena itu, sentimen berita hari ini bersifat netral dan tidak memberikan dampak signifikan terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) maupun sektor makro secara keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "BEI Ungkap 8 dari 386 Emiten HSC Tempuh Voluntary Delisting",
+      "url": "https://emitennews.com/news/bei-ungkap-8-dari-386-emiten-hsc-tempuh-voluntary-delisting",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "ASLC Andalkan Bidwin Dongkrak Bisnis Non-Otomotif",
+      "url": "https://emitennews.com/news/aslc-andalkan-bidwin-dongkrak-bisnis-non-otomotif",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Atasi Anggaran Bocor Ratusan Triliun, Prabowo akan Bentuk Badan Baru",
+      "url": "https://emitennews.com/news/atasi-anggaran-bocor-ratusan-triliun-prabowo-akan-bentuk-badan-baru",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "10 Tahun Window Dressing LQ45, Tak Ada Saham Bank di Top 10",
+      "url": "https://emitennews.com/news/10-tahun-window-dressing-lq45-tak-ada-saham-bank-di-top-10",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Asing Lepas 94,1 Juta Saham di 7 Emiten MSCI Indonesia, TLKM Diborong",
+      "url": "https://emitennews.com/news/asing-lepas-941-juta-saham-di-7-emiten-msci-indonesia-tlkm-diborong",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Anak Usaha UNTR Tambah Modal Rp83,7 Miliar di Redelong Hydro Energy",
+      "url": "https://emitennews.com/news/anak-usaha-untr-tambah-modal-rp837-miliar-di-redelong-hydro-energy",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bersaing di Panggung Global, Telkom Siapkan Fondasi Digital Indonesia",
+      "url": "https://emitennews.com/news/bersaing-di-panggung-global-telkom-siapkan-fondasi-digital-indonesia",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Enam Saham Bersiap Cum Dividen, Kombo Yield Jumbo dari CFIN dan ADRO",
+      "url": "https://emitennews.com/news/enam-saham-bersiap-cum-dividen-kombo-yield-jumbo-dari-cfin-dan-adro",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Gondol Desa Wisata WIA 2026, ini Kata Astra",
+      "url": "https://emitennews.com/news/gondol-desa-wisata-wia-2026-ini-kata-astra",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Fenomena Tutup Usaha & PHK, Di Mana Kepastian Pemerintah untuk Bisnis?",
+      "url": "https://emitennews.com/news/fenomena-tutup-usaha-phk-di-mana-kepastian-pemerintah-untuk-bisnis",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Borong 55,01 Juta Saham DGNS, Mantan Dirut TLKM-BNGA Kini Genggam 5%",
+      "url": "https://emitennews.com/news/borong-5501-juta-saham-dgns-mantan-dirut-tlkm-bnga-kini-genggam-5",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jadwal RUPSLB Mundur jadi 11 Desember, Ini Alasan Emiten Haji Isam",
+      "url": "https://emitennews.com/news/jadwal-ipo-mundur-jadi-11-desember-ini-alasan-emiten-haji-isam-pack",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
+      "url": "https://emitennews.com/news/jadwal-molor-emiten-isam-pack-mau-rights-issue-rp819t-dilusi-jumbo",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Ketika Emiten Go Private, Bagaimana Investor Mitigasi Risiko?",
+      "url": "https://emitennews.com/news/ketika-emiten-go-private-bagaimana-investor-mitigasi-risiko",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Korban PHK Bertambah jadi 80.801 Orang, Terbesar dari Jabar",
+      "url": "https://emitennews.com/news/korban-phk-bertambah-jadi-80801-orang-terbesar-dari-jabar",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Menyongsong Peluang Investasi 2027, IHSG Berpeluang ke Level 6.500",
+      "url": "https://emitennews.com/news/menyongsong-peluang-investasi-2027-ihsg-berpeluang-ke-level-6500",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Pengendali Getol Cicil Beli 3,25 Juta Saham IMPC Rp2,38M Awal Desember",
+      "url": "https://emitennews.com/news/pengendali-getol-cicil-beli-325-juta-saham-impc-rp238m-awal-desember",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Perdana! META Pentaskan Makassar Hybrid Race 2026",
+      "url": "https://emitennews.com/news/perdana-meta-pentaskan-makassar-hybrid-race-2026",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Polda Tetapkan Pemilik Akun Medsos Olla Kambuay Tersangka Rusuh Papua",
+      "url": "https://emitennews.com/news/polda-tetapkan-pemilik-akun-medsos-olla-kambuay-tersangka-rusuh-papua",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Prabowonomics dan Independensi Bank Indonesia",
+      "url": "https://emitennews.com/news/prabowonomics-dan-independensi-bank-indonesia",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "BUMD ini Ambil Peran Penting Dorong Pertumbuhan Ekonomi dan UMKM",
+      "url": "https://emitennews.com/news/raih-award-kadin-2026-bank-jakarta-dorong-ekonomi-umkm-jakarta",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Sepakati Investasi Rp1.200T, Pengusaha China Jajaki Lagi Peluang Lain",
+      "url": "https://emitennews.com/news/sepakati-investasi-rp1200t-pengusaha-china-jajaki-lagi-peluang-lain",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Serok Porsi 2,2%, Pengendali UVCR Borong 43,3 Juta Saham Rp8,66 Miliar",
+      "url": "https://emitennews.com/news/serok-porsi-22-pengendali-uvcr-borong-433-juta-saham-rp866-miliar",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "SIG Perluas Rantai Pasok Kawasan New Asia",
+      "url": "https://emitennews.com/news/sig-perluas-rantai-pasok-kawasan-new-asia",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Steril HSC, BSBK Jadwal Dividen 87,25 Persen Laba",
+      "url": "https://emitennews.com/news/steril-hsc-bsbk-jadwal-dividen-8725-persen-laba",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tujuh Perusahaan Berproses IPO di Bursa, Satu Melantai di 9 Desember!",
+      "url": "https://emitennews.com/news/tujuh-perusahaan-berproses-ipo-di-bursa-satu-melantai-di-9-desember",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Usai POOL Gadaikan 32,7%, Saham POLA Justru Tersengat Naik",
+      "url": "https://emitennews.com/news/usai-pool-gadaikan-327-saham-pola-justru-tersengat-naik",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Koalisi Arab Saudi Klaim Cegat 6 Drone Houthi di Riyadh dan Selatan",
+      "url": "https://www.cnnindonesia.com/internasional/20261206204108-120-1435652/koalisi-arab-saudi-klaim-cegat-6-drone-houthi-di-riyadh-dan-selatan",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Iran Ajak Negara-Negara Teluk Bahas Kerja Sama Baru Keamanan Kawasan",
+      "url": "https://www.cnnindonesia.com/internasional/20261206162800-120-1435587/iran-ajak-negara-negara-teluk-bahas-kerja-sama-baru-keamanan-kawasan",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Sekjen Parpol Koalisi Indonesia Maju Kumpul Bahas Rusuh Papua-Kendari",
+      "url": "https://www.cnnindonesia.com/nasional/20261206222807-32-1435659/sekjen-parpol-koalisi-indonesia-maju-kumpul-bahas-rusuh-papua-kendari",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Hasil Liga Belanda: Maarten Paes Cleansheet, Ajax Gebuk Utrecht 4-0",
+      "url": "https://www.cnnindonesia.com/olahraga/20261206222309-142-1435656/hasil-liga-belanda-maarten-paes-cleansheet-ajax-gebuk-utrecht-4-0",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Veda Ega Pratama Dapat Ucapan Selamat dari Honda Racing Corporation",
+      "url": "https://www.cnnindonesia.com/olahraga/20261206223257-156-1435658/veda-ega-pratama-dapat-ucapan-selamat-dari-honda-racing-corporation",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hasil Liga Italia: Bermain 10 Orang, Lazio Diimbangi Atalanta",
+      "url": "https://www.cnnindonesia.com/olahraga/20261206225714-142-1435661/hasil-liga-italia-bermain-10-orang-lazio-diimbangi-atalanta",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
