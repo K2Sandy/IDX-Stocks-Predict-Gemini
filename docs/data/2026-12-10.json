@@ -1,0 +1,91 @@
+{
+  "tanggal": "2026-12-10",
+  "dibuat_pada": "2026-12-10 06:00 WIB",
+  "jumlah_artikel": 6,
+  "saham_disebut": {
+    "ADCP": [
+      "Keuangan (rating 3/7)"
+    ],
+    "GEMS": [
+      "Keuangan (rating 3/7)",
+      "Energi (rating 5/7)",
+      "Infrastruktur (rating 4/7)"
+    ],
+    "DSSA": [
+      "Keuangan (rating 3/7)",
+      "Energi (rating 5/7)",
+      "Infrastruktur (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Keputusan The Fed menaikkan suku bunga acuan 25 bps menekan pasar global dan domestik, di tengah sentimen positif pengesahan I-EU CEPA dan aksi korporasi emiten.",
+      "alasan": "Kenaikan suku bunga The Fed menjadi 4%-4,25% berpotensi memicu capital outflow dari pasar emerging market termasuk Indonesia, yang akan menekan likuiditas sektor keuangan dan perbankan domestik. Meskipun ada katalis positif domestik seperti I-EU CEPA dan pembagian dividen GEMS, tekanan makro global dari pengetatan moneter mendominasi sentimen negatif bagi pergerakan indeks sektor keuangan secara keseluruhan.",
+      "analisis_saham": "Pefindo menegaskan peringkat idCCC untuk PT Adhi Commuter Properti Tbk (ADCP) dengan status CreditWatch berimplikasi negatif akibat gagal bayar pokok Obligasi III seri A senilai Rp15,7 miliar, yang mencerminkan risiko likuiditas tinggi bagi emiten properti terafiliasi keuangan tersebut. Sementara itu, PT Golden Energy Mines Tbk (GEMS) dan PT Dian Swastatika Sentosa Tbk (DSSA) mendapat sentimen positif dari pembagian dividen interim jumbo senilai Rp312,46 per lembar dan penegasan peringkat idAA oleh Pefindo yang didukung arus kas kuat."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pengesahan I-EU CEPA membuka potensi investasi dan liberalisasi tarif perdagangan antara Indonesia dan Uni Eropa.",
+      "alasan": "Kumpulan berita hari ini lebih berfokus pada makroekonomi perdagangan internasional (I-EU CEPA) dan korporasi energi/konglomerasi (DSSA dan GEMS), sehingga tidak secara langsung menyentuh fundamental atau operasional emiten teknologi murni di BEI. Oleh karena itu, dampaknya terhadap pergerakan Indeks Sektor Teknologi cenderung netral karena minimnya katalis spesifik sektor.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pengesahan I-EU CEPA membuka potensi investasi dan GEMS dari Grup Sinar Mas membagikan dividen interim jumbo.",
+      "alasan": "Pengesahan I-EU CEPA memberikan kepastian ekspansi dan pelonggaran tarif ekspor yang mendukung industri energi dan pertambangan. Selain itu, aksi korporasi pembagian dividen jumbo dari emiten energi seperti GEMS menunjukkan fundamental sektor yang tetap atraktif bagi investor di tengah tekanan makroekonomi global.",
+      "analisis_saham": "PT Golden Energy Mines Tbk (GEMS) dan PT Dian Swastatika Sentosa Tbk (DSSA). GEMS mengumumkan pembagian dividen interim sebesar USD100 juta (Rp312,46 per lembar) yang memberikan katalis positif bagi daya tarik sahamnya. Sementara itu, DSSA mendapat penegasan peringkat idAA dari Pefindo yang ditopang oleh performa kuat investasinya di GEMS."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pefindo menegaskan peringkat idAA untuk PT Dian Swastatika Sentosa Tbk (DSSA) dengan didukung oleh kinerja solid PT Golden Energy Mines Tbk (GEMS).",
+      "alasan": "Berita ini bersifat spesifik korporasi (firm-specific) dan lebih berkaitan dengan sektor energi/pertambangan serta holding, sehingga tidak memberikan dampak langsung atau signifikan terhadap pergerakan indeks Sektor Infrastruktur di Bursa Efek Indonesia secara keseluruhan.",
+      "analisis_saham": "DSSA dan GEMS mendapatkan sentimen positif karena penegasan peringkat kredit idAA oleh Pefindo yang mencerminkan profil kredit sangat kuat dan kestabilan arus kas dari investasi utama. Hal ini dapat meningkatkan kepercayaan investor terhadap instrumen utang perusahaan tersebut di pasar."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "tidak_ada_data",
+      "prediksi": null
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "EU CEPA Diketok, Potensi Investasi ke RI Capai USD121,81 Juta",
+      "url": "https://emitennews.com/news/eu-cepa-diketok-potensi-investasi-ke-ri-capai-usd12181-juta",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Gagal Bayar Obligasi Rp15,7 Miliar, ADCP Bertahan idCCC",
+      "url": "https://emitennews.com/news/gagal-bayar-obligasi-rp157-miliar-adcp-bertahan-idccc",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Laba Tumbuh, Tambang Grup Sinarmas Guyur Dividen Rp312,46 per Lembar",
+      "url": "https://emitennews.com/news/laba-tumbuh-tambang-grup-sinarmas-guyur-dividen-rp31246-per-lembar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "The Fed Menaikkan Suku Bunga Lagi, 25 Basis Poin",
+      "url": "https://emitennews.com/news/the-fed-menaikkan-suku-bunga-lagi-25-basis-poin",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Yield Obligasi dan Bursa Tertekan Pasca The Fed Naikkan Suku Bunga",
+      "url": "https://emitennews.com/news/yield-obligasi-bursa-tertekan-pasca-the-fed-naikkan-suku-bunga",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "GEMS Topang Peringkat DSSA, Arus Kas Non Batu Bara Jadi Kunci",
+      "url": "https://emitennews.com/news/gems-topang-peringkat-dssa-arus-kas-non-batu-bara-jadi-kunci",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    }
+  ]
+}
