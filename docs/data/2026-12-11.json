@@ -1,0 +1,232 @@
+{
+  "tanggal": "2026-12-11",
+  "dibuat_pada": "2026-12-11 08:01 WIB",
+  "jumlah_artikel": 35,
+  "saham_disebut": {
+    "BBCA": [
+      "Keuangan (rating 5/7)"
+    ],
+    "MEDC": [
+      "Energi (rating 3/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Kepastian pengumuman Wakil Presiden RI berpotensi menjadi penopang sentimen dan meredam volatilitas pasar domestik di tengah aksi beli bersih pada saham *big caps*.",
+      "alasan": "Kepastian politik domestik melalui pengumuman Wapres memberikan angin segar untuk meredam volatilitas pasar dan menjaga kepercayaan investor. Hal ini didukung oleh aksi *net foreign buy* pada saham-saham *big caps* (yang didominasi oleh perbankan besar di sektor keuangan) yang menjadi fondasi stabilitas IHSG secara keseluruhan.",
+      "analisis_saham": "BBCA disebut mendapatkan aksi *net foreign buy* sebagai saham *big caps*, yang menunjukkan minat beli institusional asing yang kuat dan berpotensi menopang penguatan harga sahamnya. Sementara itu, saham lain yang disebut (seperti INDF, TLKM, MEDC, TKIM, NCKL, HUMI) berada di luar sektor keuangan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 1,
+      "key_sentiment": "Aksi jual masif saham teknologi global akibat kekhawatiran pendanaan AI dan pengetatan moneter menekan sentimen pasar.",
+      "alasan": "Koreksi tajam di Wall Street yang dipicu oleh kejatuhan saham-saham berbasis kecerdasan buatan (AI) dan kekhawatiran kenaikan suku bunga The Fed menciptakan efek limpahan negatif (spillover effect) bagi pasar saham domestik. Selain itu, sentimen penundaan proyek pusat data dan tekanan regulasi terkait royalti AI turut memperberat prospek jangka pendek emiten teknologi.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Harga minyak mentah dunia bergerak melemah mendekati USD81 per barel akibat prospek surplus pasokan dan tingginya volume ekspor dari kawasan Teluk.",
+      "alasan": "Penurunan harga minyak mentah global menekan margin keuntungan dan sentimen fundamental emiten-emiten energi serta komoditas di Bursa Efek Indonesia. Meskipun terdapat aksi *net foreign buy* pada saham energi seperti MEDC sebelumnya, tekanan dari pasar global yang melemah mendominasi arah gerak sektor.",
+      "analisis_saham": "PT Medco Energi Internasional Tbk (MEDC) mendapat catatan positif dari adanya *net foreign buy* oleh investor asing. Namun, pergerakan sahamnya secara individual tetap rentan terhadap tekanan koreksi seiring tren penurunan harga minyak mentah dunia mendekati level USD81 per barel."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "Kekhawatiran pendanaan proyek infrastruktur AI di AS serta potensi pengetatan moneter global memicu sentimen negatif pasar.",
+      "alasan": "Isu terkait penundaan proyek pusat data berskala besar akibat kendala pendanaan dan ambruknya Wall Street karena saham AI menekan sentimen risiko global. Hal ini berpotensi merembet ke sektor infrastruktur dan pendanaan proyek di dalam negeri.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Proses pemilihan Wakil Presiden pengganti di Kompleks Parlemen MPR/DPR RI berlangsung lancar dengan konsensus politik yang kuat antar-fraksi.",
+      "alasan": "Agenda politik tingkat tinggi seperti pemilihan wakil presiden umumnya berdampak netral terhadap pasar keuangan secara makro, karena transisi kepemimpinan ini terjadi di dalam kerangka konstitusional yang stabil dan telah diantisipasi oleh para pelaku pasar. Stabilitas politik domestik yang terjaga memberikan kepastian bagi iklim investasi tanpa memicu gjolak ekonomi yang berarti.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Manajer BUMD Tersangka Penyadapan Prabowo Disebut Anak Buah Kombes Iman, Ditugasi Tangkal Berita Negatif",
+      "url": "https://bandung.kompas.com/read/2026/12/11/073653678/manajer-bumd-tersangka-penyadapan-prabowo-disebut-anak-buah-kombes-iman",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Arah Gerak IHSG Sambut Pengumuman Wapres",
+      "url": "https://emitennews.com/news/arah-gerak-ihsg-sambut-pengumuman-wapres",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Efek Belanja Modal Besar, Peringkat OKI Pulp Bertahan di idA+",
+      "url": "https://emitennews.com/news/efek-belanja-modal-besar-peringkat-oki-pulp-bertahan-di-ida",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Efek Proyeksi Surplus, Harga Minyak Turun Dekati USD81",
+      "url": "https://emitennews.com/news/efek-proyeksi-surplus-harga-minyak-turun-dekati-usd81",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Aksi Jual Saham Teknologi dan Sinyal Ketat Fed Tekan Harga Tembaga",
+      "url": "https://emitennews.com/news/aksi-jual-saham-teknologi-dan-sinyal-ketat-fed-tekan-harga-tembaga",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "19.806 Investor Eksodus per Bulan, Emiten Raffi-Nagita Makin Nyungsep",
+      "url": "https://emitennews.com/news/19806-investor-eksodus-per-bulan-emiten-raffi-nagita-makin-nyungsep",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Grup Harita Jadwal Dividen Jumbo, Yield Menarik",
+      "url": "https://emitennews.com/news/grup-harita-jadwal-dividen-jumbo-yield-menarik",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jelang Pemilihan Wapres, Kendaraan RI 5 dan RI 7 Datangi Gedung DPR/MPR RI",
+      "url": "https://megapolitan.kompas.com/read/2026/12/11/07312281/jelang-pemilihan-wapres-kendaraan-ri-5-dan-ri-7-datangi-gedung-dpr-mpr-ri",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Amran Tinggalkan Rumah Pukul 07.30 WIB, Menuju DPR/MPR untuk Pemilihan Wapres",
+      "url": "https://megapolitan.kompas.com/read/2026/12/11/07450211/amran-tinggalkan-rumah-pukul-0730-wib-menuju-dpr-mpr-untuk-pemilihan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kendaraan Berpelat RI 6 Tiba di Gedung DPR/MPR Jelang Pemilihan Wapres",
+      "url": "https://megapolitan.kompas.com/read/2026/12/11/07453151/kendaraan-berpelat-ri-6-tiba-di-gedung-dpr-mpr-jelang-pemilihan-wapres",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "HUMI Tambah 1 Kapal Tanker untuk Anak Usaha",
+      "url": "https://emitennews.com/news/humi-tambah-1-kapal-tanker-untuk-anak-usaha",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Kabar Terkini Emiten Tommy Soeharto",
+      "url": "https://emitennews.com/news/kabar-terkini-emiten-tommy-soeharto",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Lapkeu 2025 Telat, SOUL Ngaku Ada Kendala Status Lahan Pabrik Baru",
+      "url": "https://emitennews.com/news/telat-lapkeu-2025-soul-ngaku-ada-kendala-status-lahan-pabrik-baru",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Pengetatan Moneter Global Tekan Emas ke USD3.650",
+      "url": "https://emitennews.com/news/pengetatan-moneter-global-tekan-emas-ke-usd3650",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Saham Anjlok, Dolar AS Melonjak",
+      "url": "https://emitennews.com/news/saham-anjlok-dolar-as-melonjak",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tekanan Belum Reda Meski Rupiah Menguat usai The Fed Naikkan Bunga Acuan",
+      "url": "https://money.kompas.com/read/2026/12/11/074500826/tekanan-belum-reda-meski-rupiah-menguat-usai-the-fed-naikkan-bunga-acuan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Wall Street Ambruk, Dow Jones Anjlok 1.594 Poin, Saham AI Jadi Biang Kerok",
+      "url": "https://money.kompas.com/read/2026/12/11/074629526/wall-street-ambruk-dow-jones-anjlok-1594-poin-saham-ai-jadi-biang-kerok",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Penyusutan Kelas Menengah Jadi Ancaman bagi Konsumsi dan Pertumbuhan Ekonomi",
+      "url": "https://money.kompas.com/read/2026/12/11/075000926/penyusutan-kelas-menengah-jadi-ancaman-bagi-konsumsi-dan-pertumbuhan-ekonomi",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Awalnya Tuduh Dokter Tifa, 4 Teman Kuliah Jokowi Akhirnya Ralat Kesaksian di Hadapan Hakim",
+      "url": "https://megapolitan.kompas.com/read/2026/12/11/07485301/awalnya-tuduh-dokter-tifa-4-teman-kuliah-jokowi-akhirnya-ralat-kesaksian",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kendaraan Bermotor Laris, Benarkah karena Daya Beli Rakyat?",
+      "url": "https://money.kompas.com/read/2026/12/11/074500426/kendaraan-bermotor-laris-benarkah-karena-daya-beli-rakyat-",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "RUU Hak Cipta Dibahas di DPR, Industri Pers Perjuangkan Royalti dari Platform",
+      "url": "https://nasional.kompas.com/read/2026/12/11/07430011/ruu-hak-cipta-dibahas-di-dpr-industri-pers-perjuangkan-royalti-dari-platform",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "\"Terima Kasih Ya Semua\", Pesan Amran Saat Berangkat Ikuti Pemilihan Wapres",
+      "url": "https://megapolitan.kompas.com/read/2026/12/11/07573191/terima-kasih-ya-semua-pesan-amran-saat-berangkat-ikuti-pemilihan-wapres",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "DPD \"Spill\" Pemilihan Wapres Bakal Selesai Lebih Cepat, Klaim Semua Fraksi Sudah Satu Suara",
+      "url": "https://nasional.kompas.com/read/2026/12/11/07484011/dpd-spill-pemilihan-wapres-bakal-selesai-lebih-cepat-klaim-semua-fraksi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "AMSI Ungkap Traffic Media Turun 50 hingga 70 Persen Sejak Kemunculan AI",
+      "url": "https://nasional.kompas.com/read/2026/12/11/07572131/amsi-ungkap-traffic-media-turun-50-hingga-70-persen-sejak-kemunculan-ai",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Bahaya Tidur di Mobil Saat Libur Nataru, Ini yang Perlu Diperhatikan",
+      "url": "https://otomotif.kompas.com/read/2026/12/11/074200815/bahaya-tidur-di-mobil-saat-libur-nataru-ini-yang-perlu-diperhatikan",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Menilik Tradisi Buka Lawang Jelang Pilkades di Semarang, Saat Calon Kades Jamu Warga hingga Larut Malam",
+      "url": "https://regional.kompas.com/read/2026/12/11/074128078/menilik-tradisi-buka-lawang-jelang-pilkades-di-semarang-saat-calon-kades",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Modus Paspor Wisata dan Tarif Rp 12 Juta, PPPK Paruh Waktu di Sampang Selundupkan 6 PMI Ilegal ke Malaysia",
+      "url": "https://surabaya.kompas.com/read/2026/12/11/074855178/modus-paspor-wisata-dan-tarif-rp-12-juta-pppk-paruh-waktu-di-sampang",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "27 Siswa Kendal Diduga Keracunan Usai Minum Susu MBG, BGN Sebut Ada Faktor Eksternal",
+      "url": "https://regional.kompas.com/read/2026/12/11/075200178/27-siswa-kendal-diduga-keracunan-usai-minum-susu-mbg-bgn-sebut-ada-faktor",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Apindo Prediksi Ekonomi RI 2027 Tumbuh di Bawah Target Pemerintah",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261211071714-92-1437469/apindo-prediksi-ekonomi-ri-2027-tumbuh-di-bawah-target-pemerintah",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Rantis, Ambulans, Helikopter Siaga di MPR Jelang Pemilihan Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261211072716-12-1437472/rantis-ambulans-helikopter-siaga-di-mpr-jelang-pemilihan-wapres",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Jangan Buang Ampas Kopi ke Kloset, Ini Risiko yang Mengintai",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261211064548-284-1437462/jangan-buang-ampas-kopi-ke-kloset-ini-risiko-yang-mengintai",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Amran Bertolak ke DPR-MPR untuk Hadiri Sidang Pemilihan Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261211073628-32-1437473/amran-bertolak-ke-dpr-mpr-untuk-hadiri-sidang-pemilihan-wapres",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Mimpi Indah An Se Young Pecahkan Rekor Menang Beruntun Susy Susanti",
+      "url": "https://www.cnnindonesia.com/olahraga/20261211071534-170-1437468/mimpi-indah-an-se-young-pecahkan-rekor-menang-beruntun-susy-susanti",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Tips Aman Belanja Online saat Harbolnas agar Terhindar dari Scam",
+      "url": "https://www.cnnindonesia.com/teknologi/20261211000318-185-1437435/tips-aman-belanja-online-saat-harbolnas-agar-terhindar-dari-scam",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "ASEAN Championship: Kelelahan Jadi Alasan Persib Dilibas Lion City",
+      "url": "https://www.cnnindonesia.com/olahraga/20261211072024-142-1437470/asean-championship-kelelahan-jadi-alasan-persib-dilibas-lion-city",
+      "sektor": "Infrastruktur"
+    }
+  ]
+}
