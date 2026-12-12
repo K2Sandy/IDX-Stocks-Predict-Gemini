@@ -1,0 +1,188 @@
+{
+  "tanggal": "2026-12-12",
+  "dibuat_pada": "2026-12-12 08:05 WIB",
+  "jumlah_artikel": 25,
+  "saham_disebut": {
+    "BBRI": [
+      "Keuangan (rating 3/7)"
+    ],
+    "BMRI": [
+      "Keuangan (rating 3/7)"
+    ],
+    "BBNI": [
+      "Keuangan (rating 3/7)"
+    ],
+    "MEDC": [
+      "Energi (rating 6/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Eksposur kredit besar bank pelat merah ke PT Agrinas Pangan Nusantara memunculkan ujian ketahanan kualitas aset di sektor perbankan.",
+      "alasan": "Sektor keuangan mendapatkan sentimen negatif dari kekhawatiran risiko konsentrasi kredit (concentration risk) pada proyek Koperasi Desa dan Kelurahan Merah Putih oleh bank-bank pelat merah (Himbara). Beban kredit jumbo ini dapat memicu tekanan pada rasio kredit bermasalah (NPL) dan mempengaruhi persepsi risiko investor terhadap emiten perbankan besar.",
+      "analisis_saham": "Pemberitaan secara spesifik menyebutkan PT Bank Rakyat Indonesia (Persero) Tbk (BBRI), PT Bank Mandiri (Persero) Tbk (BMRI), dan PT Bank Negara Indonesia (Persero) Tbk (BBNI) yang masing-masing memiliki eksposur kredit masif sekitar Rp45 triliun ke PT Agrinas Pangan Nusantara. Hal ini menjadi ujian ketahanan likuiditas dan kualitas aset (NPL) bagi ketiga saham bank pelat merah tersebut, sehingga berpotensi menimbulkan tekanan jual jangka pendek dari investor."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kinerja ekonomi makro, investasi nasional, dan eksposur perbankan mendominasi berita hari ini tanpa adanya katalis spesifik dari emiten teknologi murni.",
+      "alasan": "Kumpulan berita hari ini lebih berfokus pada makroekonomi, komitmen investasi pemerintah secara keseluruhan, kinerja dividen BUMN, serta perkembangan sektor otomotif dan perbankan, sehingga tidak memberikan dampak langsung yang signifikan terhadap pergerakan saham-saham di Sektor Teknologi (IDXTECHNO).",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "MedcoEnergi mengamankan kontrak penjualan gas jangka panjang sebesar 120 TBTU untuk memasok kebutuhan domestik Pertamina dan PLN.",
+      "alasan": "Kontrak jangka panjang pasokan gas dari Wilayah Kerja Sakakemang memberikan kepastian pendapatan berulang (*recurring income*) yang kuat bagi emiten energi hulu. Hal ini meningkatkan kepercayaan investor terhadap fundamental sektor energi domestik, khususnya dalam mendukung pasokan energi primer PLN dan Pertamina.",
+      "analisis_saham": "MEDCO: PT Medco Energi Internasional Tbk mendapatkan sentimen positif yang sangat kuat karena berhasil mengamankan kontrak penjualan gas masif (120 TBTU) berdurasi panjang (2027-2037), yang akan memastikan stabilitas arus kas dan kinerja keuangan perseroan di masa depan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pemerintah mengklaim komitmen investasi infrastruktur dan ekonomi mencapai Rp4.700 triliun dalam dua tahun terakhir di bawah kepemimpinan Presiden Prabowo.",
+      "alasan": "Klaim komitmen investasi masif senilai Rp4.700 triliun yang mencakup proyek pembangunan infrastruktur memberikan sentimen positif terhadap keyakinan investor dan ekspansi sektor konstruksi serta pendukungnya di pasar domestik. Hal ini berpotensi mendongkrak optimisme pelaku pasar terhadap arus kas dan prospek proyek emiten infrastruktur jangka menengah.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh informasi olahraga, gaya hidup, duka cita nasional, dan logistik pedesaan tanpa adanya katalis makroekonomi atau kebijakan fiskal/moneter yang signifikan bagi pasar saham.",
+      "alasan": "Kumpulan berita hari ini tidak mengandung sentimen fundamental ekonomi makro, seperti data inflasi, suku bunga, atau kebijakan fiskal yang dapat menggerakkan Indeks Harga Saham Gabungan (IHSG) secara umum. Berita yang ada lebih bersifat insidental dan sektoral mikro (olahraga, otomotif hobi, penugasan logistik koperasi desa) yang tidak berdampak langsung pada likuiditas pasar modal.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Kenalkan Presiden Termuda Honda dalam 50 Tahun, Bawa Misi Mobil Murah",
+      "url": "https://emitennews.com/news/kenalkan-presiden-termuda-honda-dalam-50-tahun-bawa-misi-mobil-murah",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Prabowo Klaim Komitmen Investasi Rp4.700 Triliun Dalam Dua Tahun",
+      "url": "https://emitennews.com/news/prabowo-klaim-komitmen-investasi-rp4700-triliun-dalam-dua-tahun",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kredit Agrinas dan Ujian Ketahanan Bank Pelat Merah",
+      "url": "https://emitennews.com/news/kredit-agrinas-dan-ujian-ketahanan-bank-pelat-merah",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Klaim Dividen BUMN Tembus Rp260 Triliun, Ini Kata Prabowo",
+      "url": "https://emitennews.com/news/klaim-dividen-bumn-tembus-rp260-triliun-ini-kata-prabowo",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "412 Mobil Baru Diluncurkan di China Tahun Ini Per Oktober",
+      "url": "https://emitennews.com/news/412-mobil-baru-diluncurkan-di-china-tahun-ini-per-oktober",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "MedcoEnergi Teken Kontrak Pasokan 120 TBTU Gas untuk Pertamina dan PLN",
+      "url": "https://money.kompas.com/read/2026/12/12/075531826/medcoenergi-teken-kontrak-pasokan-120-tbtu-gas-untuk-pertamina-dan-pln",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "PSMS Kalahkan Persikad 3-1, Eko Purdjianto Sebut Perjuangan Masih Panjang",
+      "url": "https://medan.kompas.com/read/2026/12/12/075212978/psms-kalahkan-persikad-3-1-eko-purdjianto-sebut-perjuangan-masih-panjang",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bukan Cuma Baca Buku, After Office Book Club Jadi Tempat Pekerja Jakarta Cari Teman",
+      "url": "https://megapolitan.kompas.com/read/2026/12/12/08000061/bukan-cuma-baca-buku-after-office-book-club-jadi-tempat-pekerja-jakarta",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Menebak Pola Komunikasi Prabowo Pasca Wapres Baru",
+      "url": "https://nasional.kompas.com/read/2026/12/12/07490021/menebak-pola-komunikasi-prabowo-pasca-wapres-baru",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pasar Mobil Hobi dan Klasik Jakarta: Tetap Bergairah Saat Ekonomi Sulit",
+      "url": "https://otomotif.kompas.com/read/2026/12/12/074200815/pasar-mobil-hobi-dan-klasik-jakarta--tetap-bergairah-saat-ekonomi-sulit",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Harapan Petani Setelah Amran Terpilih Menjadi Wakil Presiden",
+      "url": "https://money.kompas.com/read/2026/12/12/080020726/harapan-petani-setelah-amran-terpilih-menjadi-wakil-presiden",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Kasus Fadia Arafiq, Penggeledahan KPK di Pekalongan, dan Sekda yang Dimintai Keterangan",
+      "url": "https://regional.kompas.com/read/2026/12/12/074705378/kasus-fadia-arafiq-penggeledahan-kpk-di-pekalongan-dan-sekda-yang-dimintai",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "McTominay Berpeluang Kembali ke Man United Usai Negosiasi dengan Napoli Buntu",
+      "url": "https://bola.kompas.com/read/2026/12/12/07490768/mctominay-berpeluang-kembali-ke-man-united-usai-negosiasi-dengan-napoli-buntu",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Amran Sulaiman Jadi Wapres, Anggota DPR Dapil Sulbar Harap Jadi Jembatan Aspirasi Indonesia Timur",
+      "url": "https://regional.kompas.com/read/2026/12/12/074454578/amran-sulaiman-jadi-wapres-anggota-dpr-dapil-sulbar-harap-jadi-jembatan",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rumah dan Usahanya Terbakar di Wamena, Ayu Bersyukur Selamat dari Kerusuhan dan Kembali ke Solo",
+      "url": "https://regional.kompas.com/read/2026/12/12/075758378/rumah-dan-usahanya-terbakar-di-wamena-ayu-bersyukur-selamat-dari-kerusuhan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kapal TNI AD Bawa Sarana Pendukung KDMP di Kalimantan Diberangkatkan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261212070107-92-1437968/kapal-tni-ad-bawa-sarana-pendukung-kdmp-di-kalimantan-diberangkatkan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Mantan Ketua MA Muhammad Syarifuddin Meninggal Dunia",
+      "url": "https://www.cnnindonesia.com/nasional/20261212075327-20-1437973/mantan-ketua-ma-muhammad-syarifuddin-meninggal-dunia",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Influencer Favoritmu Bisa Berdampak Buruk bagi Kesehatan Mental",
+      "url": "https://lifestyle.kompas.com/read/2026/12/12/080000520/influencer-favoritmu-bisa-berdampak-buruk-bagi-kesehatan-mental",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Top 3 Sports: Bilal Hasan Pulang ke Indonesia, An Se Young Menangis",
+      "url": "https://www.cnnindonesia.com/olahraga/20261212062656-178-1437965/top-3-sports-bilal-hasan-pulang-ke-indonesia-an-se-young-menangis",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Fakta-fakta Amran Sulaiman Terpilih Jadi Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261212072758-32-1437970/fakta-fakta-amran-sulaiman-terpilih-jadi-wapres",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jelang Persija vs Bali United: STY Belum Bertemu Shayne 2 Minggu",
+      "url": "https://www.cnnindonesia.com/olahraga/20261212042154-142-1437958/jelang-persija-vs-bali-united-sty-belum-bertemu-shayne-2-minggu",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Tiwi/Fadia Bertekad Tampil Lepas di Semifinal BWF Tour Finals",
+      "url": "https://www.cnnindonesia.com/olahraga/20261212070343-170-1437969/tiwi-fadia-bertekad-tampil-lepas-di-semifinal-bwf-tour-finals",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Biaya Kepemilikan Toyota Yaris Cross Hybrid 3 Tahun, Pajak Rp 6 Juta",
+      "url": "https://otomotif.kompas.com/read/2026/12/12/080200615/biaya-kepemilikan-toyota-yaris-cross-hybrid-3-tahun-pajak-rp-6-juta",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "BMKG Perkirakan 14 Wilayah Diguyur Hujan Hari Ini",
+      "url": "https://www.cnnindonesia.com/teknologi/20261212033054-641-1437956/bmkg-perkirakan-14-wilayah-diguyur-hujan-hari-ini",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "DPRD Magetan Minta Pemkab Beri Bantuan Khusus dan Pindah Sekolah Anak Pengungsi Kerusuhan Papua",
+      "url": "https://surabaya.kompas.com/read/2026/12/12/080329178/dprd-magetan-minta-pemkab-beri-bantuan-khusus-dan-pindah-sekolah-anak",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
