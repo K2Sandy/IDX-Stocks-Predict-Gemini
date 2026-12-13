@@ -1,0 +1,62 @@
+{
+  "tanggal": "2026-12-14",
+  "dibuat_pada": "2026-12-14 06:27 WIB",
+  "jumlah_artikel": 2,
+  "saham_disebut": {
+    "ASMI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "GTRA": [
+      "Keuangan (rating 4/7)",
+      "Infrastruktur (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Aktivitas korporasi seperti *private placement* oleh GTRA dan kegiatan sosial oleh ASMI mewarnai sektor keuangan hari ini.",
+      "alasan": "Berita yang ada lebih bersifat aksi korporasi individual dan kegiatan tanggung jawab sosial perusahaan (*CSR*) yang dampaknya terbatas pada emiten bersangkutan. Oleh karena itu, sentimen ini tidak memberikan dorongan yang cukup kuat untuk mengubah arah pergerakan Indeks Sektor Keuangan secara makro dan cenderung bergerak netral.",
+      "analisis_saham": "PT Asuransi Maximus Graha Persada Tbk (ASMI) melakukan kunjungan kemanusiaan yang lebih bernilai positif bagi citra sosial perusahaan, sementara PT GrahaTrans (GTRA) akan melakukan *private placement* sebanyak 189,43 juta saham untuk membayar utang kepada Grup Astra yang dapat memperbaiki struktur modalnya."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "tidak_ada_data",
+      "prediksi": null
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini berisi aksi korporasi asuransi dan logistik serta kegiatan sosial, tanpa adanya informasi yang berkaitan langsung dengan komoditas energi maupun emiten sektor energi di BEI.",
+      "alasan": "Berita yang tersedia tidak mengandung katalis positif maupun negatif bagi emiten di Sektor Energi seperti batu bara, minyak, dan gas, sehingga arah pergerakan sektor cenderung dipengaruhi oleh faktor makroekonomi dan sentimen pasar global.",
+      "analisis_saham": "Tidak ada saham spesifik dari sektor energi yang disebutkan dalam kumpulan berita hari ini. Berita hanya membahas PT Asuransi Maximus Graha Persada Tbk (ASMI) di sektor keuangan/asuransi dan PT GrahaTrans (GTRA) di sektor transportasi/logistik."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "GrahaTrans (GTRA) akan melakukan private placement sebanyak 189,437,500 saham untuk membayar utang kepada Grup Astra.",
+      "alasan": "Aksi korporasi berupa private placement untuk pembayaran utang ini bersifat spesifik emiten (GTRA) dan merupakan restrukturisasi internal, sehingga tidak berdampak secara masif atau mengubah fundamental makro Sektor Infrastruktur secara keseluruhan. Sentimen ini cenderung netral terhadap pergerakan indeks sektor infrastruktur secara luas.",
+      "analisis_saham": "Aksi korporasi penambahan modal tanpa HMETD (private placement) yang dilakukan oleh PT GrahaTrans (GTRA) untuk membayar utang kepada Grup Astra memberikan sentimen netral cenderung positif bagi likuiditas dan perbaikan struktur keuangan perusahaan secara individual, karena dapat mengurangi beban utang meskipun berpotensi menyebabkan dilusi bagi pemegang saham existing."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "tidak_ada_data",
+      "prediksi": null
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Menguatkan Solidaritas, Menjaga Masa Depan Anak Bangsa",
+      "url": "https://emitennews.com/news/menguatkan-solidaritas-menjaga-masa-depan-anak-bangsa",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bayar Utang ke Grup Astra, GTRA Private Placement Ratusan Juta Lembar",
+      "url": "https://emitennews.com/news/bayar-utang-ke-grup-astra-gtra-private-placement-ratusan-juta-lembar",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    }
+  ]
+}
