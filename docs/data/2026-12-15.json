@@ -1,0 +1,224 @@
+{
+  "tanggal": "2026-12-15",
+  "dibuat_pada": "2026-12-15 11:23 WIB",
+  "jumlah_artikel": 32,
+  "saham_disebut": {
+    "ALII": [
+      "Energi (rating 3/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "PTRO": [
+      "Infrastruktur (rating 5/7)"
+    ],
+    "BUDI": [
+      "Infrastruktur (rating 5/7)"
+    ],
+    "BINA": [
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pasar keuangan dan komoditas global dibayangi penguatan dolar AS, penurunan harga emas, serta dinamika aksi korporasi emiten dari berbagai sektor di BEI.",
+      "alasan": "Kumpulan berita hari ini mencakup berbagai emiten dari sektor non-keuangan (pertanian, logistik, pertambangan, dan konsumer) serta isu makroekonomi global seperti pergerakan dolar AS dan harga komoditas. Tidak ada berita spesifik yang secara langsung berdampak signifikan terhadap pergerakan perbankan atau lembaga keuangan yang menjadi penggerak utama indeks Sektor Keuangan di BEI.",
+      "analisis_saham": "ANJT (Austindo Nusantara Tbk) bersiap memenuhi aturan free float 15 persen; ANDA (PT Andalan Artha Primanusa Tbk) resmi melantai di BEI dan langsung mengalami ARA; BUDI (Budi Starch & Sweetener) melakukan buyback saham senilai Rp40 miliar; ALII (Ancara Logistics Indonesia Tbk) mengungkapkan piutang jatuh tempo dari entitas terafiliasi. Seluruh emiten tersebut bukan berasal dari sektor keuangan, melainkan sektor agrikultur, infrastruktur/pertambangan, dan logistik."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "Wall Street tertekan akibat koreksi saham sektor teknologi dan AI, serta pelemahan global yang ikut membebani IHSG.",
+      "alasan": "Sektor teknologi di BEI sangat sensitif terhadap sentimen global, terutama pergerakan bursa Wall Street di mana saham-saham teknologi besar mengalami aksi jual masif. Tekanan jual ini ditambah sentimen pelemahan pada sektor kecerdasan buatan (AI) global akan menular ke pasar domestik dan menekan pergerakan emiten teknologi.",
+      "analisis_saham": "Allo Bank (mengoperasikan Allo Bank PayLater) disebutkan dalam berita terkait program promosi, namun sentimen tersebut bersifat operasional pemasaran dan kurang berdampak signifikan untuk mengimbangi tekanan makroekonomi global yang negatif pada sektor teknologi secara keseluruhan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Harga minyak mentah dunia mendekati level terendah dalam empat bulan akibat ekspektasi surplus pasokan global pada 2027.",
+      "alasan": "Penurunan harga minyak acuan global (WTI dan Brent) secara langsung menekan marjin profitabilitas dan sentimen investor terhadap emiten-emiten yang bergerak di sektor hulu maupun penunjang energi di Bursa Efek Indonesia. Meskipun terdapat dinamika perusahaan seperti ALII yang menghadapi piutang jatuh tempo dari entitas terafiliasi, sentimen makroekonomi global terkait pelemahan harga energi menjadi penekan utama sektor ini secara keseluruhan.",
+      "analisis_saham": "PT Ancara Logistics Indonesia Tbk (ALII) mendapat sorotan akibat adanya piutang usaha jatuh tempo sebesar Rp415,84 miliar dari total Rp530,03 miliar, di mana sebagian besar berasal dari pelanggan utama sekaligus entitas terafiliasi (APT dan GPB). Kondisi ini berpotensi memberikan tekanan sentimen negatif jangka pendek terhadap likuiditas dan kepercayaan investor terhadap tata kelola perusahaan secara individual."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pelunasan obligasi KAI senilai Rp1,1 triliun dan lonjakan laba bersih PTRO menunjukkan fundamental yang kuat di sektor infrastruktur dan pendukungnya.",
+      "alasan": "Sektor infrastruktur mendapatkan sentimen positif dari aksi korporasi yang sehat, seperti pelunasan utang obligasi oleh PT Kereta Api Indonesia (KAI) yang mencerminkan likuiditas solid serta kinerja keuangan emiten pendukung seperti PT Petrosea Tbk (PTRO) yang mencatatkan lonjakan laba signifikan. Hal ini meningkatkan kepercayaan investor terhadap stabilitas dan prospek pertumbuhan emiten di sektor ini secara keseluruhan, meskipun ada bayang-bayang makroekonomi terkait suku bunga BI.",
+      "analisis_saham": "KAI (tidak tercatat sebagai emiten publik berkode saham khusus, tetapi obligasinya berdampak pada persepsi risiko sektor), PTRO mencatatkan lonjakan laba bersih yang luar biasa sebesar 928,53% didorong oleh pelanggan utama seperti Kideco dan Freeport, yang memberikan katalis sangat bullish untuk pergerakan harga sahamnya. ALII menghadapi tantangan likuiditas jangka pendek akibat piutang jatuh tempo yang besar dari entitas terafiliasi (APT dan GPB), yang berpotensi memberikan tekanan sentimen negatif pada sahamnya. BUDI melakukan aksi buyback senilai Rp40 miliar yang dapat memberikan supporto teknikal bagi pergerakan sahamnya. BINA melakukan private placement untuk memperkuat struktur permodalan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Atlet voli Indonesia Megawati Hangestri Pertiwi memerlukan waktu pemulihan sekitar delapan pekan untuk cedera jarinya.",
+      "alasan": "Berita ini berkaitan dengan perkembangan kesehatan atlet individu di kancah internasional dan tidak memiliki kaitan langsung dengan indikator makroekonomi domestik, kebijakan moneter, maupun kinerja pasar keuangan secara keseluruhan. Oleh karena itu, sentimen berita ini bersifat netral bagi pergerakan indeks sektor umum/makro.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "ANJT Sodorkan Sejumlah Skenario Pemenuhan Saham Free Float",
+      "url": "https://emitennews.com/news/anjt-sodorkan-sejumlah-skenario-pemenuhan-saham-free-float",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "ANDA Resmi Melantai di BEI, Porsi Free Float Tembus 28,85 Persen",
+      "url": "https://emitennews.com/news/anda-resmi-melantai-di-bei-porsi-free-float-tembus-2885-persen",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BUDI Buyback Rp40 Miliar via Kay Hian Sekuritas",
+      "url": "https://emitennews.com/news/budi-buyback-rp40-miliar-via-kay-hian-sekuritas",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Andalan Artha (ANDA) Resmi Melantai di Bursa, Saham ARA 34,39 Persen",
+      "url": "https://emitennews.com/news/andalan-artha-anda-resmi-melantai-di-bursa-saham-cetak-ara-3439-pe",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dolar AS Menguat, Emas Antam dan Buyback Kompak Merosot",
+      "url": "https://emitennews.com/news/dolar-as-menguat-emas-antam-dan-buyback-kompak-merosot",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "ALII Ungkap Piutang Jatuh Tempo Rp415,84 Miliar",
+      "url": "https://emitennews.com/news/alii-ungkap-piutang-jatuh-tempo-rp41584-miliar",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Harga Minyak Dekati Level Terendah Empat Bulan, Ini Pemicunya",
+      "url": "https://emitennews.com/news/harga-minyak-dekati-level-terendah-empat-bulan-ini-pemicunya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Gaspol, Emiten Anthoni Salim Jadwal Private Placement 350 Juta Helai",
+      "url": "https://emitennews.com/news/gaspol-emiten-anthoni-salim-jadwal-private-placement-350-juta-helai",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Pagi Berbalik Tersungkur Hingga Sepersen ke 5.115, Jelang RDG BI",
+      "url": "https://emitennews.com/news/ihsg-pagi-berbalik-tersungkur-hingga-sepersen-ke-5115-jelang-rdg-bi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "IHSG Rawan Koreksi Jelang Pengumuman Hasil RDG BI",
+      "url": "https://emitennews.com/news/ihsg-rawan-koreksi-jelang-pengumuman-hasil-rdg-bi",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IPO ANDA Oversubscribe 130,48 Kali, Sebut Kontrak PTRO–HRUM & Ekspansi",
+      "url": "https://emitennews.com/news/ipo-anda-oversubscribe-13048-kali-sebut-kontrak-ptrohrum-ekspansi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kemenperin: Produk Lokal Kuasai 78,39% Pasar Manufaktur RI",
+      "url": "https://emitennews.com/news/kemenperin-produk-lokal-kuasai-7839-pasar-manufaktur-ri",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Obligasi KAI Rp1,1 Triliun Lunas, Pefindo Cabut Rating",
+      "url": "https://emitennews.com/news/obligasi-kai-rp11-triliun-lunas-pefindo-cabut-rating",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kideco hingga Freeport jadi Pelanggan Utama, PTRO Cetak Laba Meroket",
+      "url": "https://emitennews.com/news/kideco-hingga-freeport-jadi-pelanggan-utama-ptro-cetak-laba-meroket",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "OKI Pulp & Paper Lunasi Obligasi dan Sukuk Rp970 Miliar",
+      "url": "https://emitennews.com/news/oki-pulp-paper-lunasi-obligasi-dan-sukuk-rp970-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "PAMA Suntik UNTR Rp5 Triliun",
+      "url": "https://emitennews.com/news/pama-suntik-untr-rp5-triliun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Prabowo Targetkan Tutup 150 BUMN Lagi Hingga Akhir Desember 2026",
+      "url": "https://emitennews.com/news/prabowo-targetkan-tutup-150-bumn-lagi-hingga-akhir-desember-2026",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Raih Skor 95,44, Tata Kelola BRI Ungguli 39 Perusahaan di CGPI 2025",
+      "url": "https://emitennews.com/news/raih-skor-9544-tata-kelola-bri-ungguli-39-perusahaan-di-cgpi-2025",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Terganjal Rupiah, IHSG Jelajahi Level 5.100",
+      "url": "https://emitennews.com/news/terganjal-rupiah-ihsg-jelajahi-level-5100",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Risiko Utang dan Fluktuasi Harga Komoditas Bayangi MDKA",
+      "url": "https://emitennews.com/news/risiko-utang-dan-fluktuasi-harga-komoditas-bayangi-mdka",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "TAXI Lega, Amankan Kontrak 5 Tahun",
+      "url": "https://emitennews.com/news/taxi-lega-amankan-kontrak-5-tahun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Vietnam Hapus Tarif Impor Produk dari AS",
+      "url": "https://emitennews.com/news/vietnam-hapus-tarif-impor-produk-dari-as",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Volatilitas Nikel Uji Ekspansi Hilir MBMA",
+      "url": "https://emitennews.com/news/volatilitas-nikel-uji-ekspansi-hilir-mbma",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Wall Street Drop, IHSG Tertekan",
+      "url": "https://emitennews.com/news/wall-street-drop-ihsg-tertekan",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pendaftaran CPNS 2026 Sisa 6 Hari, Ini Daftar 10 Instansi Sepi Peminat",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261215104336-532-1438960/pendaftaran-cpns-2026-sisa-6-hari-ini-daftar-10-instansi-sepi-peminat",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Harga Minyak Dunia Loyo ke US$84, Surplus Pasokan 2027 Bayangi Pasar",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261215103150-85-1438952/harga-minyak-dunia-loyo-ke-us-84-surplus-pasokan-2027-bayangi-pasar",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Promo Allo Bank PayLater di Antavaya, Ada Diskon 20 Persen Setiap Hari",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261215104230-625-1438959/promo-allo-bank-paylater-di-antavaya-ada-diskon-20-persen-setiap-hari",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Amran Minta Maaf ke Pegawai Kementan: Saya Banyak Salah dan Khilaf",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261215105432-92-1438972/amran-minta-maaf-ke-pegawai-kementan-saya-banyak-salah-dan-khilaf",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Megawati Butuh Waktu 8 Pekan untuk Pulih dari Cedera Jari",
+      "url": "https://www.cnnindonesia.com/olahraga/20261215105156-178-1438969/megawati-butuh-waktu-8-pekan-untuk-pulih-dari-cedera-jari",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kemenag Siapkan 6.291 Posko Masjid Ramah Pemudik Selama Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261215103758-20-1438953/kemenag-siapkan-6291-posko-masjid-ramah-pemudik-selama-nataru",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Siap-siap Mobil Baru Makin Mahal 2027",
+      "url": "https://www.cnnindonesia.com/otomotif/20261215100025-579-1438940/siap-siap-mobil-baru-makin-mahal-2027",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Jejaring Bandar Narkoba Bad Boy: 9 Anak BuahNarapidana di 3 Lapas",
+      "url": "https://www.cnnindonesia.com/nasional/20261215110620-12-1438983/jejaring-bandar-narkoba-bad-boy-9-anak-buahnarapidana-di-3-lapas",
+      "sektor": "Keuangan, Energi"
+    }
+  ]
+}
