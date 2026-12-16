@@ -1,0 +1,238 @@
+{
+  "tanggal": "2026-12-16",
+  "dibuat_pada": "2026-12-16 10:28 WIB",
+  "jumlah_artikel": 32,
+  "saham_disebut": {
+    "LUCY": [
+      "Keuangan (rating 4/7)"
+    ],
+    "RONY": [
+      "Keuangan (rating 4/7)"
+    ],
+    "POLL": [
+      "Keuangan (rating 4/7)"
+    ],
+    "HELI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "ARCI": [
+      "Keuangan (rating 4/7)"
+    ],
+    "ANTM": [
+      "Keuangan (rating 4/7)"
+    ],
+    "IRSX": [
+      "Teknologi (rating 5/7)"
+    ],
+    "BNBR": [
+      "Infrastruktur (rating 4/7)"
+    ],
+    "TOTL": [
+      "Infrastruktur (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kebijakan belanja perpajakan pemerintah sebesar Rp572,9 triliun pada 2026 dan penguatan integritas pasar oleh OJK mendominasi sentimen makroekonomi dan sektor jasa keuangan hari ini.",
+      "alasan": "Kebijakan fiskal yang mendukung daya beli masyarakat dan UMKM memberikan katalis positif bagi sektor riil dan perbankan, namun di sisi lain penegakan hukum dan sanksi tegas OJK terhadap manipulasi saham serta kajian ulang aturan ARA-ARB menciptakan sentimen yang cenderung berimbang di pasar.",
+      "analisis_saham": "LUCY, RONY, dan POLL terdampak langsung oleh penindakan tegas OJK terkait manipulasi perdagangan saham yang menyebabkan penutupan rekening efek sejumlah nasabah. Sementara itu, HELI melakukan *private placement* untuk membiayai akuisisi, ARCI bersiap menerbitkan obligasi dan sukuk setelah mendapat peringkat idA+, dan Antam (ANTM) mengalami kenaikan harga emas batangan di tengah tekanan harga emas global."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Peluncuran platform AI Media Folara oleh PT Folago Global Nusantara Tbk (IRSX) memberikan sentimen positif bagi inovasi sektor teknologi dan digital di Indonesia.",
+      "alasan": "Peluncuran platform kecerdasan buatan (AI) yang terintegrasi dengan ekosistem perdagangan digital menunjukkan adanya ekspansi dan adopsi teknologi yang kuat di pasar domestik. Hal ini memberikan dorongan sentimen positif bagi emiten di sektor teknologi untuk terus berinovasi dalam meningkatkan efisiensi bisnis dan penjualan digital.",
+      "analisis_saham": "PT Folago Global Nusantara Tbk (IRSX) meluncurkan platform AI Folara bekerja sama dengan pemain global seperti BytePlus dan TikTok Shop untuk mendukung kreator dan penjual. Sentimen peluncuran produk inovatif berbasis AI ini berpotensi mendongkrak kinerja fundamental dan daya tarik saham IRSX di mata investor."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Kementerian ESDM menetapkan Harga Batubara Acuan (HBA) periode kedua Desember 2026 mencapai level tertinggi dalam tiga tahun terakhir di USD136,48 per ton atau naik 35,38% secara tahunan.",
+      "alasan": "Lonjakan signifikan Harga Batubara Acuan (HBA) ke level tertinggi dalam tiga tahun memberikan katalis positif yang sangat kuat bagi emiten-emiten pertambangan batu bara di Bursa Efek Indonesia. Kenaikan harga komoditas ini secara langsung akan mendongkrak pendapatan dan marjin laba emiten energi, sehingga memicu optimisme investor di pasar.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan"
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Aksi korporasi BNBR untuk pendanaan proyek PSEL dan pembubaran anak usaha TOTL mendominasi berita sektor infrastruktur hari ini.",
+      "alasan": "Sentimen dari emiten infrastruktur dan konstruksi bersifat kasuistis dan terisolasi pada masing-masing korporasi (aksi korporasi spesifik seperti *private placement* BNBR dan likuidasi anak usaha TOTL), sehingga tidak memberikan dorongan masif yang seragam bagi seluruh indeks sektor infrastruktur secara makro.",
+      "analisis_saham": "BNBR berencana menerbitkan *private placement* hingga 26,33 miliar saham (10% dari modal disetor) guna mengebut proyek PSEL, yang berpotensi mendilusi pemegang saham eksisting namun memberikan kejelasan pendanaan proyek. Sementara itu, TOTL memutuskan membubarkan anak usaha Total Pola Formwork, yang diklaim manajemen tidak berdampak material terhadap kelangsungan usaha maupun kondisi keuangan perseroan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Mahkamah Konstitusi menggelar sidang putusan PHPU Pilpres yang menyoal hak pensiun dan keabsahan pencalonan Gibran Rakabuming Raka.",
+      "alasan": "Sidang putusan terkait sengketa pemilu di Mahkamah Konstitusi cenderung direspon sebagai dinamika politik biasa oleh pasar, sehingga dampaknya terhadap makroekonomi dan arah IHSG secara umum bersifat netral karena investor lebih fokus pada fundamental ekonomi riil. Berita ini tidak mengubah kebijakan fiskal, moneter, atau kinerja korporasi secara langsung dalam jangka pendek.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan dalam berita ini."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Belanja Pajak Rp572,9 Triliun, Industri Dapat Apa?",
+      "url": "https://emitennews.com/news/belanja-pajak-rp5729-triliun-industri-dapat-apa",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "2 Nama Masuk Blacklist OJK, 15 Nasabah LUCY, RONY, & POLL Ikut Diseret",
+      "url": "https://emitennews.com/news/2-nama-masuk-blacklist-ojk-15-nasabah-lucy-rony-poll-ikut-diseret",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Biayai Akuisisi, HELI Private Placement 83,28 Juta Lembar",
+      "url": "https://emitennews.com/news/biayai-akuisisi-heli-private-placement-8328-juta-lembar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "BEI Masih Kaji Ulang Putusan ARA-ARB Simetris 15%–35% pada 2027",
+      "url": "https://emitennews.com/news/bei-masih-kaji-ulang-putusan-ara-arb-simetris-1535-pada-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "ARCI Bidik Pendanaan Rp1,25 Triliun, Ini Rencananya",
+      "url": "https://emitennews.com/news/arci-bidik-pendanaan-rp125-triliun-ini-rencananya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BEI Buka Peluang IDX Green Equity Designation jadi Indeks Khusus",
+      "url": "https://emitennews.com/news/bei-buka-peluang-idx-green-equity-designation-jadi-indeks-khusus",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Emas Dunia Tertekan Fed, Antam Justru Naik Rp12.000",
+      "url": "https://emitennews.com/news/emas-dunia-tertekan-fed-antam-justru-naik-rp12000",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Fitch Ungkap Kekuatan dan Risiko Kredit Bank Sinarmas (BSIM)",
+      "url": "https://emitennews.com/news/fitch-ungkap-kekuatan-dan-risiko-kredit-bank-sinarmas-bsim",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "HBA Batubara Capai Tertinggi 3 Tahun, Naik 35,38%",
+      "url": "https://emitennews.com/news/hba-batubara-capai-tertinggi-3-tahun-naik-3538",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Gerak Saham Impresif, Emiten ini Likuidasi Anak Usaha",
+      "url": "https://emitennews.com/news/gerak-saham-impresif-emiten-ini-likuidasi-anak-usaha",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harga Minyak Anjlok, Ancaman Surplus 2027 Bayangi Pasar",
+      "url": "https://emitennews.com/news/harga-minyak-anjlok-ancaman-surplus-2027-bayangi-pasar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "IHSG Pagi Kembali Tersudut ke Bawah Level 5.100 Jelang Putusan BI-Rate",
+      "url": "https://emitennews.com/news/ihsg-pagi-kembali-tersudut-ke-bawah-level-5100-jelang-putusan-bi-rate",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "IHSG Terkoreksi, Serok Saham EMAS, ARCI, dan IMPC",
+      "url": "https://emitennews.com/news/ihsg-terkoreksi-serok-saham-emas-arci-dan-impc",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Indomobil Finance Andalkan Kredit Rp5,9 Triliun untuk Lunasi Obligasi",
+      "url": "https://emitennews.com/news/indomobil-finance-andalkan-kredit-rp59-triliun-untuk-lunasi-obligasi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Investor Tunggu Hasil RDG BI, IHSG Cenderung Melemah",
+      "url": "https://emitennews.com/news/investor-tunggu-hasil-rdg-bi-ihsg-masih-cenderung-melemah",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Merdeka Copper Gold (MDKA) Lunasi Obligasi Rp1,29 Triliun",
+      "url": "https://emitennews.com/news/merdeka-copper-gold-mdka-lunasi-obligasi-rp129-triliun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kebut Proyek PSEL, Grup Bakrie Private Placement 26,33 Miliar Helai",
+      "url": "https://emitennews.com/news/kebut-proyek-psel-grup-bakrie-private-placement-2633-miliar-helai",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Meski Rugi Melebar, DGNS Tetap Bidik Pertumbuhan Double Digit di 2027",
+      "url": "https://emitennews.com/news/meski-rugi-melebar-dgns-tetap-bidik-pertumbuhan-double-digit-di-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Morgan Stanley Jadwal Tender Sukarela Saham IPAC Rp250 per Lembar",
+      "url": "https://emitennews.com/news/morgan-stanley-jadwal-tender-sukarela-saham-ipac-rp250-per-lembar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "OJK Sanksi Manipulasi Saham LUCY, RONY, POLL, Total Rp1,16 Miliar",
+      "url": "https://emitennews.com/news/ojk-sanksi-manipulasi-saham-lucy-rony-poll-total-rp116-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Pengendali Lanjut Beli Saham AKRA, Total Kini Koleksi 64,695 Persen",
+      "url": "https://emitennews.com/news/pengendali-lanjut-beli-saham-akra-total-kini-koleksi-64695-persen",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pemerintah Integrasikan Layanan untuk Dukung Industri Otomotif",
+      "url": "https://emitennews.com/news/pemerintah-integrasikan-layanan-untuk-dukung-industri-otomotif",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Paket Lengkap! Folago (IRSX) Luncurkan Platform AI Media Folara",
+      "url": "https://emitennews.com/news/paket-lengkap-folago-irsx-luncurkan-platform-ai-media-folara",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Penuh Tantangan, Bittime Soroti Peluang Pasar Aset Digital Indonesia",
+      "url": "https://emitennews.com/news/penuh-tantangan-bittime-soroti-peluang-pasar-aset-digital-indonesia",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "TOTL Bubarkan Anak Usaha Total Pola Formwork, Simak Alasannya",
+      "url": "https://emitennews.com/news/totl-bubarkan-anak-usaha-total-pola-formwork-simak-alasannya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Sepatu Bata (BATA) Bidik Lonjakan Pendapatan 17 Persen Edisi 2027",
+      "url": "https://emitennews.com/news/sepatu-bata-bata-bidik-pendapatan-tumbuh-17-persen-di-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Wall Street Jeblok, Investor Tunggu BI Rate",
+      "url": "https://emitennews.com/news/wall-street-jeblok-investor-tunggu-bi-rate",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Trump Blak-blakan Sebut Tak Suka Pemimpin di G20 saat Gala Dinner",
+      "url": "https://www.cnnindonesia.com/internasional/20261216093635-134-1439419/trump-blak-blakan-sebut-tak-suka-pemimpin-di-g20-saat-gala-dinner",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Kisruh Kantor KOWANI Memanas, Kubu Nannie Hadi Tjahjanto Buka Suara",
+      "url": "https://www.cnnindonesia.com/nasional/20261216100226-20-1439431/kisruh-kantor-kowani-memanas-kubu-nannie-hadi-tjahjanto-buka-suara",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Komdigi: Blokir Judol Tak Cukup, Keinginan Main Juga Harus Dihilangkan",
+      "url": "https://www.cnnindonesia.com/teknologi/20261216083153-185-1439395/komdigi-blokir-judol-tak-cukup-keinginan-main-juga-harus-dihilangkan",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "MK Gelar Sidang Putusan Hak Pensiun Gibran Hari Ini",
+      "url": "https://www.cnnindonesia.com/nasional/20261216095358-12-1439425/mk-gelar-sidang-putusan-hak-pensiun-gibran-hari-ini",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "All New Nissan Skyline 2027 Tersedia Matik dan Manual",
+      "url": "https://www.cnnindonesia.com/otomotif/20261216091731-587-1439415/all-new-nissan-skyline-2027-tersedia-matik-dan-manual",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    }
+  ]
+}
