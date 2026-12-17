@@ -1,0 +1,327 @@
+{
+  "tanggal": "2026-12-17",
+  "dibuat_pada": "2026-12-17 21:52 WIB",
+  "jumlah_artikel": 52,
+  "saham_disebut": {
+    "DOOH": [
+      "Teknologi (rating 4/7)"
+    ],
+    "INET": [
+      "Teknologi (rating 4/7)"
+    ],
+    "RAJA": [
+      "Energi (rating 5/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "TOWR": [
+      "Infrastruktur (rating 5/7)"
+    ],
+    "DEWA": [
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pengembalian dana korban scam oleh Satgas PASTI OJK senilai Rp210,90 miliar memberikan sentimen positif terhadap perlindungan konsumen di sektor jasa keuangan.",
+      "alasan": "Berita dari sektor keuangan didominasi oleh pencapaian OJK dalam penanganan scam dan pengembalian dana korban, yang mencerminkan pengawasan yang efektif namun bersifat sektoral administratif dan tidak secara langsung mengubah fundamental likuiditas atau profitabilitas perbankan secara masif. Oleh karena itu, sentimen ini cenderung netral bagi pergerakan indeks sektor keuangan secara keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kinerja emiten telekomunikasi dan infrastruktur digital seperti DOOH dan INET mewarnai pasar di tengah minimnya sentimen makro teknologi murni.",
+      "alasan": "Berita yang ada lebih didominasi oleh aksi korporasi spesifik emiten infrastruktur dan pendanaan serta isu keamanan siber OJK, tanpa adanya katalis makroekonomi yang secara masif menggerakkan seluruh emiten di sektor teknologi secara serentak. Oleh karena itu, pergerakan sektor cenderung bergerak variatif dan netral.",
+      "analisis_saham": "PT Nexora Energy Infrastructure Tbk (DOOH) dan PT Sinergi Inti Andalan Prima Tbk (INET) disebut terkait rencana akuisisi dan perjanjian utang pemegang saham senilai Rp1,88 triliun. Sentimen ini dapat memberikan dampak positif bagi pergerakan saham DOOH dan INET secara individual karena memperlihatkan ekspansi dan aksi korporasi yang agresif."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pemegang saham pengendali PT Rukun Raharja Tbk (RAJA), Hapsoro, menggelontorkan dana Rp326,33 miliar untuk memperkuat kepemilikan sahamnya.",
+      "alasan": "Aksi korporasi berupa pembelian saham dalam jumlah besar oleh pengendali menunjukkan tingkat kepercayaan yang tinggi terhadap prospek fundamental perusahaan di sektor energi. Hal ini dapat memberikan sentimen positif bagi investor ritel dan institusional untuk ikut melirik saham-saham di sektor terkait.",
+      "analisis_saham": "PT Rukun Raharja Tbk (RAJA) mengalami sentimen positif yang kuat karena aksi borong saham senilai Rp326,33 miliar oleh pemegang saham pengendali (Hapsoro) menunjukkan keyakinan tinggi terhadap valuasi dan masa depan emiten energi tersebut, yang berpotensi mendorong kenaikan harga sahamnya di pasar."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penghentian buyback TOWR lebih awal, aksi borong saham RAJA oleh Hapsoro, serta penyiapan capex dan perolehan proyek baru oleh DEWA mewarnai dinamika emiten infrastruktur dan pendukungnya.",
+      "alasan": "Sentimen pasar di sektor infrastruktur cenderung variatif namun positif didorong oleh aksi korporasi strategis seperti penambahan kepemilikan saham pengendali pada RAJA senilai Rp326 miliar dan ekspansi capex DEWA, meskipun TOWR memilih menghentikan program buyback lebih awal setelah evaluasi struktur permodalan. Secara keseluruhan, aksi-aksi korporasi ini menunjukkan dinamika likuiditas dan kepercayaan manajemen terhadap fundamental emiten pendukung infrastruktur.",
+      "analisis_saham": "1. TOWR: Keputusan menghentikan buyback lebih awal dari jadwal (semula Desember 2026 menjadi 17 Desember 2026) menunjukkan bahwa manajemen memilih untuk memprioritaskan alokasi dana dan struktur permodalan lain, yang berpotensi direspons netral hingga sedikit hati-hati oleh pasar dalam jangka pendek. 2. RAJA: Pembelian saham besar-besaran oleh pemegang saham pengendali (Hapsoro) senilai Rp326,33 miliar di bawah harga pasar memberikan sinyal positif (confidence level tinggi) terhadap prospek perusahaan. 3. DEWA: Penyiapan capex Rp2,6 triliun untuk 2027 serta tambahan pendapatan dari proyek PTBA memberikan katalis positif bagi fundamental pertumbuhan emiten."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Peningkatan aktivitas logistik di Pelabuhan Merak jelang pembatasan angkutan barang Natal dan Tahun Baru 2026-2027 mendominasi berita ekonomi dan makro terkini.",
+      "alasan": "Kumpulan berita hari ini sebagian besar didominasi oleh berita olahraga, kriminal, dan kesehatan, dengan sedikit sentimen ekonomi makro terkait lonjakan logistik musiman jelang libur Nataru yang bersifat netral terhadap pergerakan Indeks Harga Saham Gabungan (IHSG). Tidak ada perubahan fundamental makroekonomi yang signifikan seperti suku bunga atau inflasi yang dilaporkan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Hasil Persib Vs JDT 0-0: Maung Gagal Jebol Tembok Harimau Selatan",
+      "url": "https://bola.kompas.com/read/2026/12/17/21383038/hasil-persib-vs-jdt-0-0-maung-gagal-jebol-tembok-harimau-selatan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Persija Sempurna di Kandang pada Putaran Pertama, STY Ingin Pertahankan Puncak Klasemen",
+      "url": "https://bola.kompas.com/read/2026/12/17/21393538/persija-sempurna-di-kandang-pada-putaran-pertama-sty-ingin-pertahankan-puncak",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Beras Bantuan Pangan Dikeluhkan Warga Subang hingga Dijual Rp 90.000 Per Karung, Bulog: Itu Kualitas Medium",
+      "url": "https://bandung.kompas.com/read/2026/12/17/214559578/beras-bantuan-pangan-dikeluhkan-warga-subang-hingga-dijual-rp-90000-per",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Ruang Penjaga SDN Gadog 02 di Puncak Bogor Terbakar, Diduga Korsleting Listrik",
+      "url": "https://bandung.kompas.com/read/2026/12/17/212642278/ruang-penjaga-sdn-gadog-02-di-puncak-bogor-terbakar-diduga-korsleting",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "83 Emiten Saham Dapat Surat Kelonggaran Free Float dari BEI",
+      "url": "https://emitennews.com/news/83-emiten-saham-dapat-surat-kelonggaran-free-float-dari-bei",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "7 Saham IPO 2026 Jatuh di Bawah Harga Perdana Saat WBSA Naik 157%",
+      "url": "https://emitennews.com/news/7-saham-ipo-2026-jatuh-di-bawah-harga-perdana-saat-wbsa-naik-157",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Berakhir 30 Desember, TOWR Pilih Hentikan Buyback Rp500M Lebih Cepat",
+      "url": "https://emitennews.com/news/berakhir-30-desember-towr-pilih-hentikan-buyback-rp500m-lebih-cepat",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Beralih Jabatan, Unilever (UNVR) Umumkan Presdir Benji Yap Undur Diri",
+      "url": "https://emitennews.com/news/beralih-jabatan-unilever-unvr-umumkan-presdir-benji-yap-undur-diri",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Catatan OJK, Rp210,90 Miliar Dana Korban Scam Berhasil Dikembalikan",
+      "url": "https://emitennews.com/news/catatan-ojk-rp21090-miliar-dana-korban-scam-berhasil-dikembalikan",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Darma Henwa (DEWA) Siapkan Capex Rp2,6 Triliun untuk 2027",
+      "url": "https://emitennews.com/news/darma-henwa-dewa-siapkan-capex-rp26-triliun-untuk-2027",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "DEWA Bakal Raup Tambahan Pendapatan Rp850M per Tahun dari Proyek PTBA",
+      "url": "https://emitennews.com/news/dewa-bakal-raup-tambahan-pendapatan-rp850m-per-tahun-dari-proyek-ptba",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Dimas Beck Preskom, Bisnis Catering Ini Siap Jadi Pengendali Baru WIDI",
+      "url": "https://emitennews.com/news/dimas-beck-preskom-bisnis-catering-ini-siap-jadi-pengendali-baru-widi",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Gelontorkan Rp326 Miliar, Hapsoro Perkuat Kepemilikan di RAJA",
+      "url": "https://emitennews.com/news/gelontorkan-rp326-miliar-hapsoro-perkuat-kepemilikan-di-raja",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "DKI Dapat Peringkat AA+ dari Pefindo, Gubernur Pramono Ungkap Ini",
+      "url": "https://emitennews.com/news/dki-dapat-peringkat-aa-dari-pefindo-gubernur-pramono-ungkap-ini",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "FOLK Siapkan Buyback Rp20 Miliar, Bidik Maksimal 200 Juta Saham",
+      "url": "https://emitennews.com/news/folk-siapkan-buyback-rp20-miliar-bidik-maksimal-200-juta-saham",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "HUT Ke-38 AEI, Bos BCA Bicara Trust Investor & Kisah Panjang Pemulihan",
+      "url": "https://emitennews.com/news/hut-ke-38-aei-bos-bca-bicara-trust-investor-kisah-panjang-pemulihan",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Melemah Lagi ke 5.061, FILM dan LPIN Malah Melonjak Tajam",
+      "url": "https://emitennews.com/news/ihsg-melemah-lagi-ke-5061-film-dan-lpin-malah-melonjak-tajam",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Siang Terkoreksi Tipis 0,18% ke 5.066, Asing Net Sell Rp225,38M",
+      "url": "https://emitennews.com/news/ihsg-siang-terkoreksi-tipis-018-ke-5066-asing-net-sell-rp22538m",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "KPR BRI Tumbuh 13,1%, Outstanding Capai Rp72,9 Triliun",
+      "url": "https://emitennews.com/news/kpr-bri-tumbuh-131-outstanding-capai-rp729-triliun",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Laba Melejit 30 Persen, AMAR Konsisten Gulirkan Dividen",
+      "url": "https://emitennews.com/news/laba-melejit-30-persen-amar-konsisten-gulirkan-dividen",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Membengkak Beban Subsidi Energi, Pemerintah Waspadai Tekanan APBN",
+      "url": "https://emitennews.com/news/membengkak-beban-subsidi-energi-pemerintah-waspadai-tekanan-apbn",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Merdeka Gold (EMAS) Tunjuk Kontraktor Pembangunan Fasilitas CIL Rp1,7T",
+      "url": "https://emitennews.com/news/merdeka-gold-emas-tunjuk-kontraktor-pembangunan-fasilitas-cil-rp17t",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "OJK: Ganti Rugi 4 Kasus Manipulasi Saham akan Masuk Akhir Desember",
+      "url": "https://emitennews.com/news/ojk-ganti-rugi-4-kasus-manipulasi-saham-akan-masuk-akhir-desember",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "OJK Kawal Investor RANS soal Isu Conflict Of Interest Raffi Ahmad",
+      "url": "https://emitennews.com/news/ojk-kawal-investor-rans-soal-isu-conflict-of-interest-raffi-ahmad",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Perkuat Infrastruktur Armada, PJHB Luncurkan LCT Cipta Jaya Harapan 99",
+      "url": "https://emitennews.com/news/perkuat-infrastruktur-armada-pjhb-luncurkan-lct-cipta-jaya-harapan-99",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Putar Film yang Sama, Untung XXI 400 Kali Lipat dari CGV",
+      "url": "https://emitennews.com/news/putar-film-yang-sama-untung-xxi-400-kali-lipat-dari-cgv",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Rupiah Pagi ini Melemah ke Rp18.448 Tertekan Penguatan Dolar Global",
+      "url": "https://emitennews.com/news/rupiah-pagi-ini-melemah-ke-rp18448-tertekan-penguatan-dolar-global",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dokter Jelaskan Penyebab Muncul Bintik atau Benang Melayang di Mata",
+      "url": "https://lifestyle.kompas.com/read/2026/12/17/213000120/dokter-jelaskan-penyebab-muncul-bintik-atau-benang-melayang-di-mata",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "SDRA Pangkas Proyeksi Laba Usai Alihkan Kredit Rp3,9T ke Bank Jateng",
+      "url": "https://emitennews.com/news/sdra-pangkas-proyeksi-laba-usai-alihkan-kredit-rp39t-ke-bank-jateng",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Pergerakan Pesawat di Indonesia Selama Natal-Tahun Baru Diprediksi Capai 98.037",
+      "url": "https://megapolitan.kompas.com/read/2026/12/17/21192111/pergerakan-pesawat-di-indonesia-selama-natal-tahun-baru-diprediksi-capai",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kemendag Minta Bisnis Penjualan Langsung Tak Terjebak Skema Perekrutan Anggota",
+      "url": "https://money.kompas.com/read/2026/12/17/212100526/kemendag-minta-bisnis-penjualan-langsung-tak-terjebak-skema-perekrutan-anggota",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Paragon (PKPK) Proyeksi Laba Melonjak 1.000 Persen pada 2026, Ini Penopangnya",
+      "url": "https://money.kompas.com/read/2026/12/17/212000126/paragon-pkpk-proyeksi-laba-melonjak-1.000-persen-pada-2026-ini-penopangnya",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Asabri Perkuat Transparansi dan Tata Kelola Perusahaan",
+      "url": "https://money.kompas.com/read/2026/12/17/213800226/asabri-perkuat-transparansi-dan-tata-kelola-perusahaan",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Siapkan Rp1,88 Triliun, DOOH Dukung Anak Usaha Akuisisi Saham",
+      "url": "https://emitennews.com/news/siapkan-rp188-triliun-dooh-dukung-anak-usaha-akuisisi-saham",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "BPBD Jabar Siapkan Personel Khusus Hadapi Bencana Saat Natal dan Tahun Baru",
+      "url": "https://nasional.kompas.com/read/2026/12/17/21454761/bpbd-jabar-siapkan-personel-khusus-hadapi-bencana-saat-natal-dan-tahun-baru",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Soal Permodalan, Emiten Grup Djarum (TOWR) Hentikan Buyback Lebih Awal",
+      "url": "https://emitennews.com/news/soal-permodalan-emiten-grup-djarum-towr-hentikan-buyback-lebih-awal",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Soal Prajurit Tolak Penugasan ke Papua, TNI AD: Emosi Sesaat",
+      "url": "https://nasional.kompas.com/read/2026/12/17/21301441/soal-prajurit-tolak-penugasan-ke-papua-tni-ad-emosi-sesaat",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "WSBP Kebut Pemulihan Ekuitas, Bakal Bidik 3 Proyek Besar di 2027",
+      "url": "https://emitennews.com/news/wsbp-kebut-pemulihan-ekuitas-bakal-bidik-3-proyek-besar-di-2027",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kemiskinan Brebes Masih 13,89 Persen, Pemkab Tetapkan 42 Desa Prioritas pada 2027",
+      "url": "https://regional.kompas.com/read/2026/12/17/211242578/kemiskinan-brebes-masih-1389-persen-pemkab-tetapkan-42-desa-prioritas-pada",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Pertamina Siagakan 51 SPBU dan 145 Agen LPG serta Minyak Tanah di Papua-Maluku Saat Nataru",
+      "url": "https://regional.kompas.com/read/2026/12/17/211701178/pertamina-siagakan-51-spbu-dan-145-agen-lpg-serta-minyak-tanah-di-papua",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pakai ID Card Palsu, Seorang Wanita Mengaku Dokter Gigi Tipu Pedagang Mi Ayam di Solo",
+      "url": "https://regional.kompas.com/read/2026/12/17/213451278/pakai-id-card-palsu-seorang-wanita-mengaku-dokter-gigi-tipu-pedagang-mi",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jelang Pembatasan Angkutan Barang, Terjadi Antrean Truk di Pelabuhan Merak",
+      "url": "https://regional.kompas.com/read/2026/12/17/213652878/jelang-pembatasan-angkutan-barang-terjadi-antrean-truk-di-pelabuhan-merak",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polisi Periksa Sopir Truk Wingbox Penyebab Kecelakaan Karambol Pasuruan yang Tewaskan 9 Orang",
+      "url": "https://surabaya.kompas.com/read/2026/12/17/212041078/polisi-periksa-sopir-truk-wingbox-penyebab-kecelakaan-karambol-pasuruan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Ayah di Surabaya Didakwa Aniaya 2 Anak Kandung, 1 Korban Alami Patah Tengkorak",
+      "url": "https://surabaya.kompas.com/read/2026/12/17/212807878/ayah-di-surabaya-didakwa-aniaya-2-anak-kandung-1-korban-alami-patah",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bank Mandiri Siapkan Uang Tunai hingga Rp26,8 T untuk Kebutuhan Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217205811-78-1440227/bank-mandiri-siapkan-uang-tunai-hingga-rp268-t-untuk-kebutuhan-nataru",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Menhub Malaysia Sumbangkan Gaji Rp440 Juta untuk Beasiswa",
+      "url": "https://www.cnnindonesia.com/internasional/20261217134750-106-1440018/menhub-malaysia-sumbangkan-gaji-rp440-juta-untuk-beasiswa",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Kim Jong Un Resmikan Pusat Perbelanjaan Baru Dekat Perbatasan China",
+      "url": "https://www.cnnindonesia.com/internasional/20261217161818-113-1440096/kim-jong-un-resmikan-pusat-perbelanjaan-baru-dekat-perbatasan-china",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Amnesty Indonesia Desak Hapus Pidana Mati: Melanggar HAM",
+      "url": "https://www.cnnindonesia.com/nasional/20261217164024-20-1440109/amnesty-indonesia-desak-hapus-pidana-mati-melanggar-ham",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Lemhannas Nilai Ketahanan Nasional Cukup Tangguh,  Petakan 4 Tantangan",
+      "url": "https://www.cnnindonesia.com/nasional/20261217205121-25-1440226/lemhannas-nilai-ketahanan-nasional-cukup-tangguh-petakan-4-tantangan",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "KPK Tahan Tersangka Korupsi Jalur Kereta Jawa Timur",
+      "url": "https://www.cnnindonesia.com/nasional/20261217210352-12-1440237/kpk-tahan-tersangka-korupsi-jalur-kereta-jawa-timur",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Tahun Baru, Rekor Baru: Ronaldo Bisa Capai 1.000 Gol pada Januari 2027",
+      "url": "https://www.cnnindonesia.com/olahraga/20261217151344-142-1440073/tahun-baru-rekor-baru-ronaldo-bisa-capai-1000-gol-pada-januari-2027",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hasil ASEAN Club: Dominan 90 Menit, Persib Gagal Tumbangkan JDT",
+      "url": "https://www.cnnindonesia.com/olahraga/20261217205849-142-1440229/hasil-asean-club-dominan-90-menit-persib-gagal-tumbangkan-jdt",
+      "sektor": "Infrastruktur"
+    }
+  ]
+}
