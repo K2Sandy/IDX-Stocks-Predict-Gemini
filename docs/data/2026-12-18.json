@@ -1,0 +1,344 @@
+{
+  "tanggal": "2026-12-18",
+  "dibuat_pada": "2026-12-18 21:39 WIB",
+  "jumlah_artikel": 56,
+  "saham_disebut": {
+    "BBCA": [
+      "Keuangan (rating 6/7)",
+      "Teknologi (rating 4/7)"
+    ],
+    "BBRI": [
+      "Keuangan (rating 6/7)"
+    ],
+    "FIRE": [
+      "Energi (rating 4/7)"
+    ],
+    "BACH": [
+      "Infrastruktur (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Pembagian dividen jumbo dari emiten perbankan besar dan dominasi kepemilikan aset bank di jajaran orang terkaya memberikan katalis positif bagi sektor keuangan.",
+      "alasan": "Sektor keuangan mendapatkan dorongan positif yang kuat menjelang akhir tahun berkat pengumuman dividen interim jumbo oleh PT Bank Rakyat Indonesia Tbk (BBRI) dengan *dividend yield* yang menarik. Selain itu, keterlibatan institusi perbankan besar seperti PT Bank Central Asia Tbk (BBCA) dalam portofolio investor papan atas serta aktivitas transaksi asing memberikan likuiditas yang solid bagi pergerakan indeks sektor keuangan.",
+      "analisis_saham": "PT Bank Central Asia Tbk (BBCA) mendominasi berita sebagai sumber utama kekayaan orang terkaya nomor satu di Indonesia serta mencatatkan aksi beli bersih asing (*net buy*) terbesar di sesi I, yang mengindikasikan tingginya kepercayaan investor institusional. Sementara itu, PT Bank Rakyat Indonesia Tbk (BBRI) menjadi sorotan utama karena rencana pembagian dividen interim masif senilai Rp21,09 triliun dengan *dividend yield* menarik di kisaran 4,77%, yang berpotensi mendongkrak minat beli investor pada saham tersebut."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penguatan IHSG secara umum didorong oleh sektor perbankan dan energi, sementara berita terkait sektor teknologi tidak mendominasi pemberitaan.",
+      "alasan": "Kumpulan berita hari ini lebih banyak menyoroti performa IHSG secara keseluruhan, kinerja emiten perbankan (BBCA, BTPN), dan isu investasi ilegal, tanpa adanya katalis spesifik yang menggerakkan emiten murni di sektor teknologi secara masif. Oleh karena itu, arah pergerakan sektor teknologi dinilai netral.",
+      "analisis_saham": "Terdapat penyebutan PT Bank Central Asia Tbk (BBCA) dalam konteks kepemilikan saham oleh Budi Hartono, yang menunjukkan stabilitas fundamental perbankan besar, namun tidak memberikan dampak langsung terhadap pergerakan saham-saham murni sektor teknologi (seperti GOTO atau TECH)."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pembatasan operasional truk sumbu tiga di Bali dan pencabutan suspensi saham emiten energi FIRE mewarnai dinamika pasar.",
+      "alasan": "Sentimen berita yang ada bersifat campuran, seperti pembatasan logistik tambang/galian selama Nataru yang dapat memengaruhi efisiensi emiten terkait, diimbangi oleh normalisasi perdagangan saham energi seperti FIRE. Namun, tidak ada katalis makro yang cukup kuat untuk memberikan tren searah bagi keseluruhan indeks sektor energi.",
+      "analisis_saham": "PT Alfa Energi Investama Tbk (FIRE) mendapat sentimen positif dengan dicabutnya suspensi oleh BEI setelah memenuhi ketentuan free float, yang membuka kembali likuiditas perdagangan sahamnya."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pembatasan logistik Nataru dan putusnya jembatan di Bogor diimbangi sentimen positif makro IHSG serta rating obligasi DKI Jakarta.",
+      "alasan": "Berita sektor infrastruktur dan transportasi hari ini bersifat campuran (mixed). Di satu sisi, pembatasan truk sumbu tiga di Bali serta putusnya jembatan darurat di Bogor memberikan sentimen negatif operasional jangka pendek, namun di sisi lain perbaikan rating obligasi daerah Pemprov DKI Jakarta dan penguatan makro IHSG secara umum memberikan katalis penyeimbang. Oleh karena itu, arah pergerakan sektor ini cenderung bergerak konsolidatif dan netral.",
+      "analisis_saham": "PT Bach Multi Global Tbk (BACH) diserok oleh Direktur Utamanya (Budi Kurniawan) sebanyak 4,25 juta lembar saham di kisaran harga Rp199-Rp210 untuk tujuan investasi. Aksi insider buying ini memberikan sentimen positif bagi pergerakan harga saham BACH secara individual karena mencerminkan tingginya tingkat kepercayaan manajemen terhadap prospek fundamental emiten tersebut."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penegakan hukum terkait kasus dugaan makar dan dinamika logistik penyeberangan mendominasi berita tanpa adanya perubahan signifikan pada kebijakan makroekonomi atau moneter nasional.",
+      "alasan": "Kumpulan berita hari ini didominasi oleh isu kriminal/hukum (penetapan tersangka kasus dugaan makar terhadap Presiden) dan peristiwa olahraga/hiburan, yang tidak berdampak langsung terhadap fundamental ekonomi makro, inflasi, suku bunga, maupun kebijakan fiskal. Oleh karena itu, sentimen secara umum bersifat netral terhadap pergerakan Indeks Harga Saham Gabungan (IHSG).",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Sudah Antre 5 Jam di Gilimanuk, Sopir Truk Kesal Malah Dialihkan ke Celukan Bawang",
+      "url": "https://denpasar.kompas.com/read/2026/12/18/211535778/sudah-antre-5-jam-di-gilimanuk-sopir-truk-kesal-malah-dialihkan-ke-celukan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polda Bali Batasi Truk Sumbu Tiga di 3 Jalur Utama Selama Libur Nataru, Ini Rinciannya",
+      "url": "https://denpasar.kompas.com/read/2026/12/18/213102878/polda-bali-batasi-truk-sumbu-tiga-di-3-jalur-utama-selama-libur-nataru-ini",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Hasil Championship Liga 2: Semen Padang Vs PSGC 2-1, RANS Libas Persis",
+      "url": "https://bola.kompas.com/read/2026/12/18/21194638/hasil-championship-liga-2-semen-padang-vs-psgc-2-1-rans-libas-persis",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jembatan Bailey Gunung Putri-Klapanunggal Bogor Putus, Ini 2 Jalur Alternatifnya",
+      "url": "https://bandung.kompas.com/read/2026/12/18/213504678/jembatan-bailey-gunung-putri-klapanunggal-bogor-putus-ini-2-jalur",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Adu Kinerja Laba MBMA dan HRUM Jelang Pengetatan Kuota Nikel",
+      "url": "https://emitennews.com/news/adu-kinerja-laba-mbma-dan-hrum-jelang-pengetatan-kuota-nikel",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "12 Orang Terkaya Indonesia, Budi Hartono Teratas!",
+      "url": "https://emitennews.com/news/12-orang-terkaya-indonesia-budi-hartono-teratas",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Asing Lanjut Net Sell Rp134,79M di Sesi I, Meski IHSG Terbang 2,1%",
+      "url": "https://emitennews.com/news/asing-tetap-net-sell-rp13479m-di-sesi-i-meski-ihsg-terbang-21",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Amankan Restu Pemegang Saham, ADES Gas Stock Split 1:10",
+      "url": "https://emitennews.com/news/amankan-restu-pemegang-saham-ades-gas-stock-split-110",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BBRI Guyur Dividen Rp21,09 Triliun, Cum Date 30 Desember",
+      "url": "https://emitennews.com/news/bbri-buyur-dividen-rp2109-triliun-cum-date-30-desember",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "BEI Bebaskan FIRE–AKKU, 5 Saham Free Float Bermasalah Berakhir Tuntas",
+      "url": "https://emitennews.com/news/bei-bebaskan-fireakku-5-saham-free-float-bermasalah-berakhir-tuntas",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BEI Lanjutkan Suspensi Saham WIKA",
+      "url": "https://emitennews.com/news/bei-lanjutkan-suspensi-saham-wika",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BEI Larang Supra Sekuritas (SS) Bertransaksi di Bursa",
+      "url": "https://emitennews.com/news/bei-larang-supra-sekuritas-ss-bertransaksi-di-bursa",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BMRI Jadwal Dividen Jumbo, Danantara Raup Rp6,23 Triliun",
+      "url": "https://emitennews.com/news/bmri-jadwal-dividen-jumbo-danantara-raup-rp623-triliun",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Deli Indonesia Raya Borong 510 Ribu Saham SINI",
+      "url": "https://emitennews.com/news/deli-indonesia-raya-borong-510-ribu-saham-sini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Diduga Penipuan Investasi, OJK Blokir Planet Fitness Walk",
+      "url": "https://emitennews.com/news/diduga-penipuan-investasi-ojk-blokir-planet-fitness-walk",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "DKI Jakarta Predikat idAA+ Pefindo, Sinyal Kuat Rilis Obligasi Daerah?",
+      "url": "https://emitennews.com/news/dki-jakarta-predikat-idaa-pefindo-sinyal-kuat-rilis-obligasi-daerah",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Emiten Grup Djarum (BACH) Sahamnya Diserok Sang Dirut 4,25 Juta Lembar",
+      "url": "https://emitennews.com/news/emiten-grup-djarum-bach-sahamnya-diserok-sang-dirut-425-juta-lembar",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "EPAC Mau Buka Pabrik Baru di Surabaya pada 2027, Ini Kata Dirut",
+      "url": "https://emitennews.com/news/epac-mau-buka-pabrik-baru-di-surabaya-pada-2027-ini-kata-dirut",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "IHSG Melenting 2,1% di Penutupan Sesi I (18/12) Tembus Level 5.167",
+      "url": "https://emitennews.com/news/ihsg-melenting-21-di-penutupan-sesi-i-1812-tembus-level-5167",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Melesat ke 5.191, RAJA dan RATU Hapsoro Naik Paling Tinggi",
+      "url": "https://emitennews.com/news/ihsg-melesat-ke-5191-raja-dan-ratu-hapsoro-naik-paling-tinggi",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Kredit Tembus Rp187,1T, Laba Q3 2026 SMBC Indonesia (BTPN) Naik 35,2%",
+      "url": "https://emitennews.com/news/kredit-tembus-rp1871t-laba-q3-2026-smbc-indonesia-btpn-naik-352",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Liabilitas BUMI Naik 31%, Ini 3 Risiko yang Mengintai",
+      "url": "https://emitennews.com/news/liabilitas-bumi-naik-31-ini-3-risiko-yang-mengintai",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Lokananta: Cagar Budaya Musik dan Ruang Kreativitas Lintas Generasi",
+      "url": "https://emitennews.com/news/lokananta-cagar-budaya-musik-dan-ruang-kreativitas-lintas-generasi",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "OJK Sanksi Supra Sekuritas (SS), Tiga Nama Ikut Terseret",
+      "url": "https://emitennews.com/news/ojk-sanksi-supra-sekuritas-ss-tiga-nama-ikut-terseret",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pefindo Berikan Peringkat idA dengan Prospek Stabil untuk FORE",
+      "url": "https://emitennews.com/news/pefindo-berikan-peringkat-ida-dengan-prospek-stabil-untuk-fore",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Rajin Koleksi, Bos ini Sambut Dividen Interim BMRI",
+      "url": "https://emitennews.com/news/rajin-koleksi-bos-ini-sambut-dividen-interim-bmri",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Total Rp2T! Saratoga (SRTG) Bagi Tambahan Dividen 2025 Rp147,47/Saham",
+      "url": "https://emitennews.com/news/total-rp2t-saratoga-srtg-bagi-tambahan-dividen-2025-rp14747saham",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Siasat CANI untuk Buka Suspensi Sahamnya",
+      "url": "https://emitennews.com/news/siasat-cani-untuk-buka-suspensi-sahamnya",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Batuk Tak Kunjung Sembuh dan Sering Sesak Napas, Kenali Gejala PPOK",
+      "url": "https://health.kompas.com/read/26L18212000468/batuk-tak-kunjung-sembuh-dan-sering-sesak-napas-kenali-gejala-ppok",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Tutup Tahun 2026, IPCM Tabur Dividen Interim Rp23,25 Miliar",
+      "url": "https://emitennews.com/news/tutup-tahun-2026-ipcm-tabur-dividen-interim-rp2325-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Hubungan Renggang dan Merasa Jauh dari Pasangan? Ini 5 Penyebab dan Solusinya",
+      "url": "https://lifestyle.kompas.com/read/2026/12/18/213100420/hubungan-renggang-dan-merasa-jauh-dari-pasangan-ini-5-penyebab-dan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Polisi Periksa 4 Saksi Kasus Balita Diduga Dicabuli Ayah di Bekasi, Korban Divisum 2 Kali",
+      "url": "https://megapolitan.kompas.com/read/2026/12/18/21192671/polisi-periksa-4-saksi-kasus-balita-diduga-dicabuli-ayah-di-bekasi-korban",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Ujian Refinancing 2027: Utang Korporasi Jatuh Tempo Rp178,13 Triliun",
+      "url": "https://emitennews.com/news/ujian-refinancing-2027-utang-korporasi-jatuh-tempo-rp17813-triliun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Ketum The Jakmania Tegaskan Tak Ada Perayaan dan Konvoi HUT ke-29 di Bundaran HI",
+      "url": "https://megapolitan.kompas.com/read/2026/12/18/21260561/ketum-the-jakmania-tegaskan-tak-ada-perayaan-dan-konvoi-hut-ke-29-di",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Win&Co Group (COCO) Sepakati Investasi Rp1,16T di MGH Singapura",
+      "url": "https://emitennews.com/news/winco-group-coco-sepakati-investasi-rp116t-di-mgh-singapura",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Wacana Penutupan Industri Pindar Picu Polemik, Cermati Risikonya",
+      "url": "https://emitennews.com/news/wacana-penutupan-industri-pindar-picu-polemik-cermati-risikonya",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Bandara Milik Amman Mineral di Sumbawa Barat Kini Dibuka untuk Penerbangan Komersial",
+      "url": "https://money.kompas.com/read/2026/12/18/213100226/bandara-milik-amman-mineral-di-sumbawa-barat-kini-dibuka-untuk-penerbangan",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Bukan Cuma Investasi, Ini Kebiasaan Warren Buffett untuk Menjadi Kaya",
+      "url": "https://money.kompas.com/read/2026/12/18/211314926/bukan-cuma-investasi-ini-kebiasaan-warren-buffett-untuk-menjadi-kaya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Profil Kombes Ferli Hidayat: Tersangka Baru Makar yang Dulu Dicopot Usai Tragedi Kanjuruhan",
+      "url": "https://nasional.kompas.com/read/2026/12/18/21264691/profil-kombes-ferli-hidayat-tersangka-baru-makar-yang-dulu-dicopot-usai",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Peran Ferli Hidayat: Perintahkan Rio Wahyu Anggoro Cari Informasi soal Kesehatan Presiden",
+      "url": "https://nasional.kompas.com/read/2026/12/18/21291801/peran-ferli-hidayat-perintahkan-rio-wahyu-anggoro-cari-informasi-soal",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polri Geledah Rumah Kombes Ferli Hidayat, Sita Senpi hingga Ponsel",
+      "url": "https://nasional.kompas.com/read/2026/12/18/21332201/polri-geledah-rumah-kombes-ferli-hidayat-sita-senpi-hingga-ponsel",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jasa Armada (IPCM) Tebar Dividen Interim Rp 23,25 Miliar, Ini Jadwal Pembayarannya",
+      "url": "https://money.kompas.com/read/2026/12/18/212115926/jasa-armada-ipcm-tebar-dividen-interim-rp-2325-miliar-ini-jadwal-pembayarannya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Tangki Gas Amonia Pabrik Es di Pekalongan Bocor, DLH Duga akibat Faktor Usia 50 Tahun",
+      "url": "https://regional.kompas.com/read/2026/12/18/213031678/tangki-gas-amonia-pabrik-es-di-pekalongan-bocor-dlh-duga-akibat-faktor-usia",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Nekat Berfoto Saat Peringatan Banjir Lahar Semeru, 6 Wisatawan Terjebak di Tumpak Sewu",
+      "url": "https://surabaya.kompas.com/read/2026/12/18/212523378/nekat-berfoto-saat-peringatan-banjir-lahar-semeru-6-wisatawan-terjebak-di",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "13 Acara Akhir Tahun 2026 di Jakarta, Festival Musik hingga Kembang Api",
+      "url": "https://travel.kompas.com/read/2026/12/18/211600227/13-acara-akhir-tahun-2026-di-jakarta-festival-musik-hingga-kembang-api",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Jembatan Garuda Merah Putih di Ponorogo Terseret Banjir, TNI Pastikan Warga Tak Terisolasi",
+      "url": "https://surabaya.kompas.com/read/2026/12/18/212104278/jembatan-garuda-merah-putih-di-ponorogo-terseret-banjir-tni-pastikan-warga",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "OJK Cabut Izin BPR Wira Ardana Sejahtera di Sukoharjo",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261218204747-78-1440694/ojk-cabut-izin-bpr-wira-ardana-sejahtera-di-sukoharjo",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bahlil Pastikan Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261218205331-85-1440696/bahlil-pastikan-harga-bbm-subsidi-tak-naik-sampai-31-desember-2026",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kuba Perkuat Pertahanan, Antisipasi Serangan AS",
+      "url": "https://www.cnnindonesia.com/internasional/20261218123301-134-1440423/kuba-perkuat-pertahanan-antisipasi-serangan-as",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Doomsday Raup Rp1,84 Triliun di Hari Pertama dari 28 Negara",
+      "url": "https://www.cnnindonesia.com/hiburan/20261218195443-220-1440668/doomsday-raup-rp184-triliun-di-hari-pertama-dari-28-negara",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pemerintah Jamin Pasokan Energi dan Stabilitas Harga Jelang Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261218204226-90-1440693/pemerintah-jamin-pasokan-energi-dan-stabilitas-harga-jelang-nataru",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kasus Makar, 5 Senpi Disita dari Rumah Kombes Ferli Hidayat",
+      "url": "https://www.cnnindonesia.com/nasional/20261218205346-12-1440697/kasus-makar-5-senpi-disita-dari-rumah-kombes-ferli-hidayat",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Selebgram Aa Juju 'Makanlurrr' Ditangkap Terkait Kasus Narkoba",
+      "url": "https://www.cnnindonesia.com/nasional/20261218210803-12-1440700/selebgram-aa-juju-makanlurrr-ditangkap-terkait-kasus-narkoba",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Ayah Bos Showroom Tak Percaya Anaknya Bunuh Diri di Rumah Enji",
+      "url": "https://www.cnnindonesia.com/nasional/20261218212227-12-1440703/ayah-bos-showroom-tak-percaya-anaknya-bunuh-diri-di-rumah-enji",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Hasil Super League: Persita Tumpas Persebaya, Bali United Gebuk PSIM",
+      "url": "https://www.cnnindonesia.com/olahraga/20261218193040-142-1440661/hasil-super-league-persita-tumpas-persebaya-bali-united-gebuk-psim",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Ronaldo Samai Rekor Gol Sundulan Terbanyak yang Bertahan 89 Tahun",
+      "url": "https://www.cnnindonesia.com/olahraga/20261218194949-142-1440666/ronaldo-samai-rekor-gol-sundulan-terbanyak-yang-bertahan-89-tahun",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
