@@ -1,0 +1,283 @@
+{
+  "tanggal": "2026-12-19",
+  "dibuat_pada": "2026-12-19 20:48 WIB",
+  "jumlah_artikel": 44,
+  "saham_disebut": {
+    "BBTN": [
+      "Keuangan (rating 5/7)"
+    ],
+    "RATU": [
+      "Energi (rating 6/7)"
+    ],
+    "RAJA": [
+      "Energi (rating 6/7)"
+    ],
+    "DOID": [
+      "Energi (rating 6/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Inovasi layanan digital terbaru oleh BTN melalui aplikasi bale by BTN berpotensi memperkuat basis nasabah dan pendapatan berbasis komisi (fee-based income).",
+      "alasan": "Peluncuran fitur-fitur keuangan digital baru seperti tabungan emas, multicurrency, dan reksa dana menunjukkan adaptasi sektor perbankan terhadap kebutuhan nasabah modern. Hal ini dapat meningkatkan likuiditas, efisiensi, dan daya saing emiten perbankan secara keseluruhan di pasar.",
+      "analisis_saham": "PT Bank Tabungan Negara (Persero) Tbk (BBTN) menunjukkan progres positif dalam ekspansi layanan digital melalui platform bale by BTN yang mencakup tabungan emas, multi-valuta, hingga reksa dana. Inovasi ini di ekspektasikan mampu mendongkrak kinerja non-interest income dan memperkuat loyalitas nasabah, sehingga memberikan sentimen positif bagi pergerakan harga saham BBTN ke depan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Primacom menggandeng Transcelestial menghadirkan teknologi komunikasi laser untuk mengatasi tantangan pembangunan jaringan fiber optik konvensional.",
+      "alasan": "Berita terkait sektor teknologi didominasi oleh inovasi infrastruktur komunikasi B2B (Primacom dan Transcelestial) yang bersifat spesifik korporasi dan belum berdampak langsung secara sistemik terhadap pergerakan indeks sektor teknologi secara keseluruhan. Sentimen makro pasar yang cenderung tertekan (IHSG secara umum) membuat arah sektor ini berada di zona netral.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Konflik Asia Barat yang memicu lonjakan harga gas alam turut mendongkrak permintaan batu bara global ke rekor tertinggi 8,9 miliar ton pada 2026.",
+      "alasan": "Sentimen global dari kenaikan permintaan dan harga energi akibat gangguan pasokan gas alam memberikan katalis positif yang kuat bagi emiten-emiten sektor energi, khususnya pertambangan batu bara dan penyedia jasa terkait di Bursa Efek Indonesia. Kinerja keuangan emiten energi berpotensi terkerek naik seiring tingginya harga komoditas global.",
+      "analisis_saham": "PT Raharja Energi Cepu Tbk (RATU) dan PT Delta Dunia Makmur Tbk (DOID) mendapat sentimen positif. RATU masuk dalam jajaran top gainers pekan ini dengan lonjakan harga 53,66% yang dikendalikan oleh PT Rukun Raharja Tbk (RAJA), sementara anak usaha DOID, BUMA Australia, berhasil mengamankan perpanjangan kontrak jasa pertambangan senilai AUD107 juta di Tambang Goonyella, Australia, yang memperkuat prospek pendapatan jangka panjang perseroan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Primacom menggandeng Transcelestial menghadirkan teknologi komunikasi laser untuk mengatasi tantangan pembangunan infrastruktur jaringan fiber optik.",
+      "alasan": "Adopsi inovasi teknologi komunikasi laser oleh Primacom memberikan sentimen positif bagi efisiensi ekspansi jaringan telekomunikasi yang sering terkendala masalah fisik dan perizinan. Namun, pergerakan sektor secara keseluruhan masih dibayangi oleh sentimen makro, termasuk koreksi tajam IHSG secara year-on-year.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita didominasi oleh topik olahraga sepak bola internasional dan domestik, tren kesehatan, serta persiapan libur Natal dan Tahun Baru (Nataru).",
+      "alasan": "Sebagian besar berita hari ini tidak berkaitan langsung dengan indikator makroekonomi utama atau kebijakan fiskal/moneter yang dapat menggerakkan Indeks Harga Saham Gabungan (IHSG) secara signifikan. Isu mengenai liburan Nataru dan sektor pariwisata hanya berdampak terbatas dan sektoral, sehingga sentimen secara keseluruhan berada pada posisi netral.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Link Live Streaming Man City Vs Hull City di Liga Inggris 2026-2027",
+      "url": "https://bola.kompas.com/read/2026/12/19/20142398/link-live-streaming-man-city-vs-hull-city-di-liga-inggris-2026-2027",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Di Tengah Isu Hengkang, Jose Mourinho Tetap Puji Profesionalisme Endrick di Real Madrid",
+      "url": "https://bola.kompas.com/read/2026/12/19/20394418/di-tengah-isu-hengkang-jose-mourinho-tetap-puji-profesionalisme-endrick-di-real",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Liverpool Vs Tottenham: De Zerbi Bahas Situasi Pelik Richarlison",
+      "url": "https://bola.kompas.com/read/2026/12/19/20300288/liverpool-vs-tottenham-de-zerbi-bahas-situasi-pelik-richarlison",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "BACH Serap Habis Dana IPO, Lunasi Utang dan Modal Kerja",
+      "url": "https://emitennews.com/news/bach-serap-habis-dana-ipo-dipakai-lunasi-utang-dan-modal-kerja",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "ANTM Perkuat Rantai Pasok Industri Mineral",
+      "url": "https://emitennews.com/news/antm-perkuat-rantai-pasok-industri-mineral",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Bale by BTN Sajikan Tabungan Emas, Multicurrency, hingga Reksa Dana",
+      "url": "https://emitennews.com/news/bale-by-btn-sajikan-tabungan-emas-multicurrency-hingga-reksa-dana",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Bobot Satu Saham Induk VinFast di Vietnam Nyaris Samai 5 BigCap BEI",
+      "url": "https://emitennews.com/news/bobot-satu-saham-induk-vinfast-di-vietnam-nyaris-samai-5-bigcap-bei",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Saham Hapsoro hingga HSC Hiasi Daftar Top Gainers Pekan ini",
+      "url": "https://emitennews.com/news/daftar-top-gainers-pekan-ini-diisi-saham-hapsoro-hingga-hsc",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Entitas DOID Lanjut Garap Tambang Goonyella, Australia",
+      "url": "https://emitennews.com/news/entitas-doid-lanjut-garap-tambang-goonyella-australia",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Ekspansi Global, KOKA Siapkan Kantor Cabang di Sudan",
+      "url": "https://emitennews.com/news/ekspansi-global-koka-siapkan-kantor-cabang-di-sudan",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Gandeng Transcelestial, Primacom Hadirkan Teknologi Komunikasi Laser",
+      "url": "https://emitennews.com/news/gandeng-transcelestial-primacom-hadirkan-teknologi-komunikasi-laser",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Sampai Pekan Ketiga Desember 2026 Telah Anjlok 39,70 Persen",
+      "url": "https://emitennews.com/news/ihsg-sampai-pekan-ketiga-desember-2026-telah-anjlok-3970-persen",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Prediksi Line Up dan Skor Barcelona Vs Real Sociedad di Liga Spanyol",
+      "url": "https://bola.kompas.com/read/2026/12/19/20062928/prediksi-line-up-dan-skor-barcelona-vs-real-sociedad-di-liga-spanyol",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "IHSG Sepekan Koreksi, Market Cap Bursa Tersisa Rp8.643 Triliun",
+      "url": "https://emitennews.com/news/ihsg-sepekan-koreksi-market-cap-bursa-tersisa-rp8643-triliun",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Lima Saham HSC Ramaikan Daftar Top Losers Sepekan, SHIP hingga ALKA",
+      "url": "https://emitennews.com/news/lima-saham-hsc-di-daftar-top-losers-sepekan-ship-hingga-alka",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Menguji Pertumbuhan Kredit Perbankan 2027",
+      "url": "https://emitennews.com/news/menguji-pertumbuhan-kredit-perbankan-2027",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "PYFA Alihkan Jutaan Saham Asia Venture ke Meranti",
+      "url": "https://emitennews.com/news/pyfa-alihkan-jutaan-saham-asia-venture-ke-meranti",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Moody's Turunkan Rating Kredit Raksasa Otomotif Jadi Negatif",
+      "url": "https://emitennews.com/news/moodys-turunkan-rating-kredit-raksasa-otomotif-jadi-negatif",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "MSCI Perbarui Metodologi Indeks Ini, Berlaku Rebalancing Februari 2027",
+      "url": "https://emitennews.com/news/msci-perbarui-metodologi-indeks-ini-berlaku-rebalancing-februari-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "KOTA Right Issue Jumbo, Harga Rp52 per Saham, Minat?",
+      "url": "https://emitennews.com/news/rights-issue-jumba-kota-rp51-triliun-harga-rp52-per-saham-minat",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Konflik Asia Barat Picu Rekor Permintaan Batu Bara Global 8,9 Miliar Ton pada 2026",
+      "url": "https://lestari.kompas.com/read/2026/12/19/201754086/konflik-asia-barat-picu-rekor-permintaan-batu-bara-global-89-miliar-ton-pada",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Korea Selatan Targetkan Tutup Seluruh 60 PLTU Besar pada 2040",
+      "url": "https://lestari.kompas.com/read/2026/12/19/201825386/korea-selatan-targetkan-tutup-seluruh-60-pltu-besar-pada-2040",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Siapa yang Diuntungkan Ketika Rakyat Tidak Lagi Memilih Kepala Daerah?",
+      "url": "https://emitennews.com/news/siapa-yang-diuntungkan-ketika-rakyat-tidak-lagi-memilih-kepala-daerah",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Kementan: Susut Pangan Hortikultura Capai 30 Persen akibat Minimnya Penanganan Pascapanen",
+      "url": "https://lestari.kompas.com/read/2026/12/19/203632486/kementan-susut-pangan-hortikultura-capai-30-persen-akibat-minimnya",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Tambah Modal, ARKO Ramu Right Issue 450 Juta Lembar",
+      "url": "https://emitennews.com/news/tambah-modal-arko-ramu-right-issue-450-juta-lembar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Siapkan Talenta Digital Masuk Kerja, EXCL Gandeng Kemnaker",
+      "url": "https://emitennews.com/news/siapkan-talenta-digital-masuk-kerja-excl-gandeng-kemnaker",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Tambah Muatan, Bos ini Serap Saham Broker Boy Thohir Rp116,25 Miliar",
+      "url": "https://emitennews.com/news/tambah-muatan-bos-ini-serap-saham-broker-boy-thohir-rp11625-miliar",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Telat Setor, BEI Denda Puluhan Emiten Bandel",
+      "url": "https://emitennews.com/news/telat-setor-bei-denda-puluhan-emiten-bandel",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bank Kesulitan Likuiditas Bisa Mendapat Dana dari LPS, Ini Syaratnya",
+      "url": "https://money.kompas.com/read/2026/12/19/201656626/bank-kesulitan-likuiditas-bisa-mendapat-dana-dari-lps-ini-syaratnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Coba Berbagai Perawatan Kulit Wajah tapi Hasilnya Tak Terlihat? Dokter Ungkap Penyebabnya",
+      "url": "https://lifestyle.kompas.com/read/2026/12/19/203743020/coba-berbagai-perawatan-kulit-wajah-tapi-hasilnya-tak-terlihat-dokter",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "ASDP Gratiskan Tarif Penyeberangan untuk Truk Logistik di Dua Rute ke Bali saat Nataru",
+      "url": "https://money.kompas.com/read/2026/12/19/201625626/asdp-gratiskan-tarif-penyeberangan-untuk-truk-logistik-di-dua-rute-ke-bali",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Blok M Hub Tergenang akibat Hujan Deras, MRT Jakarta Pastikan Operasional Tetap Berjalan",
+      "url": "https://megapolitan.kompas.com/read/2026/12/19/20361231/blok-m-hub-tergenang-akibat-hujan-deras-mrt-jakarta-pastikan-operasional",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "BTN Integrasikan Layanan Keuangan Pekerja Migran, dari Remitansi hingga KPR",
+      "url": "https://money.kompas.com/read/2026/12/19/204313526/btn-integrasikan-layanan-keuangan-pekerja-migran-dari-remitansi-hingga-kpr",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "7 Saham Bagi Dividen Jelang Libur Nataru, Ada BMRI, BBRI, hingga RDTX",
+      "url": "https://money.kompas.com/read/2026/12/19/202615026/7-saham-bagi-dividen-jelang-libur-nataru-ada-bmri-bbri-hingga-rdtx",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Tebing Sungai Longsor dan Tanggul Jebol Landa Wilayah Depok, Bogor, hingga Bekasi",
+      "url": "https://regional.kompas.com/read/2026/12/19/204139078/tebing-sungai-longsor-dan-tanggul-jebol-landa-wilayah-depok-bogor-hingga",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Antisipasi Risiko, Wamenpar Minta TWA Angke Kapuk Perkuat Keamanan Saat Libur Nataru",
+      "url": "https://travel.kompas.com/read/2026/12/19/201600727/antisipasi-risiko-wamenpar-minta-twa-angke-kapuk-perkuat-keamanan-saat-libur",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Resolusi Turun Berat Badan di Tahun Baru, Modifikasi Gaya Hidup Jadi Kunci Keberhasilan Diet",
+      "url": "https://lifestyle.kompas.com/read/2026/12/19/204500020/resolusi-turun-berat-badan-di-tahun-baru-modifikasi-gaya-hidup-jadi-kunci",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jelang Libur Nataru, Penumpang Damri Tujuan Jakarta Padati Pool Stasiun Tanjung Karang Lampung",
+      "url": "https://regional.kompas.com/read/2026/12/19/200810778/jelang-libur-nataru-penumpang-damri-tujuan-jakarta-padati-pool-stasiun",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bali Disebut Sepi Jelang Libur Akhir Tahun, Ini Alasannya Menurut Wamenpar",
+      "url": "https://travel.kompas.com/read/2026/12/19/204000727/bali-disebut-sepi-jelang-libur-akhir-tahun-ini-alasannya-menurut-wamenpar",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Sembilan Desa Terendam Banjir Luapan Sungai di Pidie Jaya Aceh",
+      "url": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Wapres Amran Pantau Harga Beras, Daging dan Cabai Jelang Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261219190154-92-1440941/wapres-amran-pantau-harga-beras-daging-dan-cabai-jelang-nataru",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Ekonom: Swasta Harus Jadi Penggerak Pertumbuhan Ekonomi RI 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261219200731-532-1440951/ekonom-swasta-harus-jadi-penggerak-pertumbuhan-ekonomi-ri-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jeremejeff Rehegemoni Eropa, Destruksi Dominasi Brasil di Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261219190815-142-1440942/jeremejeff-rehegemoni-eropa-destruksi-dominasi-brasil-di-indonesia",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Daftar 6 Wakil Indonesia di Tunggal Putra Malaysia Open 2027",
+      "url": "https://www.cnnindonesia.com/olahraga/20261219194655-170-1440947/daftar-6-wakil-indonesia-di-tunggal-putra-malaysia-open-2027",
+      "sektor": "Keuangan, Energi"
+    }
+  ]
+}
