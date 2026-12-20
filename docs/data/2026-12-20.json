@@ -1,0 +1,266 @@
+{
+  "tanggal": "2026-12-20",
+  "dibuat_pada": "2026-12-20 21:03 WIB",
+  "jumlah_artikel": 40,
+  "saham_disebut": {
+    "BMRI": [
+      "Keuangan (rating 6/7)"
+    ],
+    "BBRI": [
+      "Keuangan (rating 6/7)"
+    ],
+    "BBCA": [
+      "Keuangan (rating 6/7)"
+    ],
+    "BBTN": [
+      "Keuangan (rating 6/7)"
+    ],
+    "MTSM": [
+      "Keuangan (rating 6/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Musim dividen interim dan akhir tahun dari jajaran bank besar (Big Banks) mendominasi sentimen positif sektor keuangan di tengah persiapan likuiditas libur Nataru.",
+      "alasan": "Aksi korporasi berupa pembagian dividen interim berulang (seperti BMRI dan BBCA) serta jadwal cum dividen untuk saham-saham perbankan besar menjadi katalis kuat penarik minat investor ritel dan institusi. Sentimen ini memberikan kepastian imbal hasil (dividend yield) yang menopang daya tarik sektor finansial di pengujung tahun.",
+      "analisis_saham": "Bank Mandiri (BMRI) mencatat sejarah pembagian dividen interim 2 kali dalam setahun, sementara PT Bank Rakyat Indonesia Tbk (BBRI) dan PT Bank Central Asia Tbk (BBCA) juga aktif membagikan dividen yang masuk dalam radar cum date, memberikan sentimen sangat positif untuk pergerakan harga saham-saham *big banks* tersebut. Di sisi lain, PT Bank Tabungan Negara Tbk (BBTN) menyiapkan likuiditas Rp19,04 triliun untuk Nataru, menunjukkan kesiapan operasional yang solid."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pengembangan teknologi dan transformasi digital yang diinisiasi oleh berbagai institusi berimbang dengan tantangan keamanan siber di sektor finansial regional.",
+      "alasan": "Berita terkait sektor teknologi hari ini bersifat umum dan beragam, mulai dari pengembangan riset pendidikan hingga pembatasan transaksi digital regional akibat ancaman siber, tanpa adanya katalis spesifik yang kuat bagi emiten teknologi murni di BEI. Hal ini membuat pergerakan sektor cenderung bergerak mendatar (sideways) karena investor masih mencermati perkembangan regulasi dan keamanan siber.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pertamina menyiapkan skema pasokan energi berlapis untuk mengantisipasi potensi cuaca ekstrem dan bencana alam selama libur Nataru di Jawa Bagian Barat.",
+      "alasan": "Berita terkait sektor energi hari ini berfokus pada mitigasi risiko distribusi logistik BBM oleh Pertamina (non-emiten publik langsung untuk Pertamina Patra Niaga) guna mengamankan pasokan saat libur akhir tahun. Langkah operasional preventif ini bersifat netral bagi pergerakan indeks saham energi di Bursa Efek Indonesia secara keseluruhan karena tidak berdampak langsung pada perubahan fundamental atau profitabilitas emiten energi publik.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Pemerintah memberlakukan diskon tarif tol hingga 30% pada 27 ruas jalan tol di Pulau Jawa dan Sumatra untuk mengantisipasi libur Nataru 2026-2027.",
+      "alasan": "Kebijakan insentif diskon tarif tol ini diproyeksikan mampu mendongkrak volume lalu lintas harian (traffic) secara signifikan selama periode libur panjang akhir tahun, sehingga berdampak positif pada pendapatan operasional emiten pengelola jalan tol. Sentimen mobilitas yang tinggi ini memperkuat prospek fundamental jangka pendek bagi sektor infrastruktur, khususnya sub-sektor jalan tol.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Bencana banjir di beberapa wilayah Indonesia dan pencapaian atlet nasional di luar negeri mendominasi berita hari ini tanpa adanya rilis data ekonomi makro yang signifikan.",
+      "alasan": "Berita harian didominasi oleh peristiwa bencana alam lokal (banjir di Padang dan Blora) serta berita olahraga internasional, sehingga tidak memiliki korelasi langsung atau dampak material terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) maupun sentimen makroekonomi secara keseluruhan pada esok hari.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Unesa Siapkan 14 Program Prioritas Tahun 2027, Termasuk Pengembangan Kendaraan Listrik",
+      "url": "https://edukasi.kompas.com/read/2026/12/20/203334671/unesa-siapkan-14-program-prioritas-tahun-2027-termasuk-pengembangan",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Antisipasi Banjir dan Longsor Saat Nataru di Jabar, Pertamina Siapkan Jalur Alternatif Pasokan BBM",
+      "url": "https://bandung.kompas.com/read/2026/12/20/204106978/antisipasi-banjir-dan-longsor-saat-nataru-di-jabar-pertamina-siapkan-jalur",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Virgil van Dijk Absen Saat Liverpool Lawan Tottenham, Andoni Iraola Ungkap Kondisi Sang Kapten",
+      "url": "https://bola.kompas.com/read/2026/12/20/20215258/virgil-van-dijk-absen-saat-liverpool-lawan-tottenham-andoni-iraola-ungkap",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Kata-kata Igor Tolic Usai Drama Kemenangan 6-3 Persib di Kandang Arema",
+      "url": "https://bola.kompas.com/read/2026/12/20/20414358/kata-kata-igor-tolic-usai-drama-kemenangan-6-3-persib-di-kandang-arema",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Adu Dividen Empat Saham Big Bank RI, Siapa Paling Dominan?",
+      "url": "https://emitennews.com/news/adu-dividen-empat-saham-big-bank-ri-siapa-paling-dominan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Antisipasi Libur Nataru 2027, BTN Pastikan Ketersediaan Likuiditas",
+      "url": "https://emitennews.com/news/antisipasi-libur-nataru-2027-btn-pastikan-ketersediaan-likuiditas",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bank Batasi Transaksi Digital Rp44 Juta",
+      "url": "https://emitennews.com/news/bank-batasi-transaksi-digital-rp44-juta",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Biaya Tersembunyi di Balik Bursa yang Kian Sepi",
+      "url": "https://emitennews.com/news/biaya-tersembunyi-di-balik-bursa-yang-kian-sepi",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Dividen Akhir Tahun, BBRI–BMRI dan Enam Lainnya Masuk Radar Cum Date",
+      "url": "https://emitennews.com/news/dividen-akhir-tahun-bbribmri-dan-enam-lainnya-masuk-radar-cum-date",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Investasi Langsung Pemegang Saham Metro Realty (MTSM) Ini Tambah Porsi",
+      "url": "https://emitennews.com/news/investasi-langsung-pemegang-saham-metro-realty-mtsm-ini-tambah-porsi",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Entitas Asing Repo 850 Juta Saham NSSS Setara 3,57% Tinggal Segini",
+      "url": "https://emitennews.com/news/entitas-asing-repo-850-juta-saham-nss-setara-357-jadi-tinggal-segini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Free Float Baru 7,8%, Garuda (GIAA) Kejar Target BEI 12,5% Maret 2027",
+      "url": "https://emitennews.com/news/free-float-baru-78-garuda-giaa-kejar-target-bei-125-maret-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jalin Sinergi, Bank bjb (BJBB) Bangun Ekosistem Logistik Terintegrasi",
+      "url": "https://emitennews.com/news/jalin-sinergi-bank-bjb-bjbb-bangun-ekosistem-logistik-terintegrasi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kasus Korupsi Alkes, Kejagung Tetapkan Adik Gubernur Kaltim Tersangka",
+      "url": "https://emitennews.com/news/kasus-korupsi-alkes-kejagung-tetapkan-adik-gubernur-kaltim-tersangka",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Kena Tegur BEI, Ajaib Sekuritas (XC) Buka Suara dan Janji Berbenah",
+      "url": "https://emitennews.com/news/kena-tegur-bei-ajaib-sekuritas-xc-buka-suara-dan-janji-berbenah",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Libur Nataru 2026-2027, Ini Jadwal Diskon Tol Trans Sumatra 30 Persen!",
+      "url": "https://emitennews.com/news/libur-nataru-2026-2027-ini-jadwal-diskon-tol-trans-sumatra-30-persen",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Kompolnas di Tengah Kasus Tewasnya Pengusaha di Rumah Anak Eks Kapolri",
+      "url": "https://emitennews.com/news/kompolnas-di-tengah-kasus-tewasnya-pengusaha-di-rumah-anak-eks-kapolri",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Pajak dan Paradoks Keadilan Fiskal",
+      "url": "https://emitennews.com/news/pajak-dan-paradoks-keadilan-fiskal",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Pengendali Emiten SPBU (AKRA) Akumulasi Saham Sepekan Rp13,15 Miliar",
+      "url": "https://emitennews.com/news/pengendali-emiten-spbu-akra-akumulasi-saham-sepekan-rp1315-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Perluas Kerja Sama dengan China-ASEAN, BPS Tingkatkan Kualitas Data",
+      "url": "https://emitennews.com/news/perluas-kerja-sama-dengan-china-asean-bps-tingkatkan-kualitas-data",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Hujan Deras dan Angin Kencang Terjang Bekasi: 1 Videotron Roboh, 5 Pohon Tumbang",
+      "url": "https://megapolitan.kompas.com/read/2026/12/20/20094831/hujan-deras-dan-angin-kencang-terjang-bekasi-1-videotron-roboh-5-pohon",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Sukses Jilid Pertama, Equity Development (GSMF) Gas PMTHMETD Tahap II",
+      "url": "https://emitennews.com/news/sukses-jilid-pertama-equity-development-gsmf-gas-pmthmetd-tahap-ii",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "IHSG Diprediksi Menguat Pekan Depan, Investor Bisa Cermati 3 Saham Ini",
+      "url": "https://money.kompas.com/read/2026/12/20/203800726/ihsg-diprediksi-menguat-pekan-depan-investor-bisa-cermati-3-saham-ini",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Literasi Keuangan Dikenalkan Sejak Sekolah, Equity Life Bangun Pojok Literasi di Jabar",
+      "url": "https://money.kompas.com/read/2026/12/20/205500726/literasi-keuangan-dikenalkan-sejak-sekolah-equity-life-bangun-pojok-literasi",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Proyek Jargas, RGAS Kantongi Transaksi Rp106,02M dari KSO PP-ALS-WIKA",
+      "url": "https://emitennews.com/news/proyek-jargas-rgas-kantongi-transaksi-rp10602m-dari-kso-pp-als-wika",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Rata Kanan Capital milik Gabriel Rey Mulai Divestasi Senyap Saham MMIX",
+      "url": "https://emitennews.com/news/rata-kanan-capital-milik-gabriel-rey-mulai-divestasi-senyap-saham-mmix",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Transparansi Kunci Penting dalam Era Trading Digital",
+      "url": "https://emitennews.com/news/transparansi-kunci-penting-dalam-era-trading-digital",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Bisnis Narkoba, Oknum Polisi di Dompu NTB Ditangkap",
+      "url": "https://regional.kompas.com/read/2026/12/20/204937778/bisnis-narkoba-oknum-polisi-di-dompu-ntb-ditangkap",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Tokenisasi Mengetuk Pintu, Siapkah Bursa Kita?",
+      "url": "https://emitennews.com/news/tokenisasi-mengetuk-pintu-siapkah-bursa-kita",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Penyebab Kebakaran Asrama Putri MAN Pasuruan, 42 Siswi Dipulangkan",
+      "url": "https://surabaya.kompas.com/read/2026/12/20/203014378/penyebab-kebakaran-asrama-putri-man-pasuruan-42-siswi-dipulangkan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Buaya Dua Kali Masuk Pekarangan Rumah Saat Banjir di Padang, Pernah Mangsa Ayam Warga",
+      "url": "https://regional.kompas.com/read/2026/12/20/202900478/buaya-dua-kali-masuk-pekarangan-rumah-saat-banjir-di-padang-pernah-mangsa",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Sejak 2022, PTPN I Kucurkan Rp 86,9 Miliar untuk 2.788 UMK",
+      "url": "https://money.kompas.com/read/2026/12/20/201600626/sejak-2022-ptpn-i-kucurkan-rp-86-9-miliar-untuk-2.788-umk",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Kejagung Sebut Adik Rudy Mas’ud dkk Minta Fee Disertai Ancaman Ini",
+      "url": "https://nasional.kompas.com/read/2026/12/20/20154351/kejagung-sebut-adik-rudy-masud-dkk-minta-fee-disertai-ancaman-ini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Khofifah Minta Perbaikan Jalur Gumitir Jember-Banyuwangi Rampung Sebelum Natal",
+      "url": "https://surabaya.kompas.com/read/2026/12/20/201509978/khofifah-minta-perbaikan-jalur-gumitir-jember-banyuwangi-rampung-sebelum",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Banjir Terjang Blora hingga Solok: Rumah Roboh hingga Dikepung Lumpur",
+      "url": "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Adu Kuat Eisenkot vs Netanyahu, Mungkinkah Israel Perang Saudara?",
+      "url": "https://www.cnnindonesia.com/internasional/20261220154825-120-1441125/adu-kuat-eisenkot-vs-netanyahu-mungkinkah-israel-perang-saudara",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Event Lari Danau Toba Ricuh dan Batal Digelar, Panitia Dipolisikan",
+      "url": "https://www.cnnindonesia.com/nasional/20261220200420-20-1441166/event-lari-danau-toba-ricuh-dan-batal-digelar-panitia-dipolisikan",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Puting Beliung Rusak 158 Rumah di Banten hingga Banjir Kepung Cianjur",
+      "url": "https://www.cnnindonesia.com/nasional/20261220202108-20-1441167/puting-beliung-rusak-158-rumah-di-banten-hingga-banjir-kepung-cianjur",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Igor Tolic Sempat Emosi Sebelum Persib Comeback Cukur Arema",
+      "url": "https://www.cnnindonesia.com/olahraga/20261220203428-142-1441169/igor-tolic-sempat-emosi-sebelum-persib-comeback-cukur-arema",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kata-kata Jay Idzes usai Cetak Assist dan Bawa Sassuolo Menang",
+      "url": "https://www.cnnindonesia.com/olahraga/20261220195133-142-1441164/kata-kata-jay-idzes-usai-cetak-assist-dan-bawa-sassuolo-menang",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
