@@ -1,0 +1,223 @@
+{
+  "tanggal": "2026-12-22",
+  "dibuat_pada": "2026-12-22 22:36 WIB",
+  "jumlah_artikel": 32,
+  "saham_disebut": {
+    "BBCA": [
+      "Keuangan (rating 4/7)"
+    ],
+    "ADCP": [
+      "Keuangan (rating 4/7)"
+    ],
+    "BBRI": [
+      "Teknologi (rating 4/7)"
+    ],
+    "ANDI": [
+      "Energi (rating 3/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "IHSG tertekan 0,52 persen di sesi I meski investor asing mencatatkan net buy Rp131 miliar di tengah berbagai sentimen korporasi dan regulasi baru.",
+      "alasan": "Pergerakan sektor keuangan cenderung bervariasi karena terpengaruh oleh tekanan makro dan pelemahan IHSG secara umum, namun tertahan oleh aksi beli bersih asing pada saham berkapitalisasi besar seperti perbankan. Ketidakpastian dari regulasi baru ekspor dan gagal bayar emiten properti memberikan sentimen campuran di pasar.",
+      "analisis_saham": "BBCA mencatatkan aksi beli bersih (net buy) oleh investor asing di tengah tekanan IHSG, menunjukkan tingginya kepercayaan investor terhadap fundamental bank berkapitalisasi besar tersebut. Sebaliknya, ADCP menghadapi gagal bayar obligasi Rp15,7 miliar meski masih ditopang jaminan penuh CGIF dengan status pemeringkatan yang diawasi ketat."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penguatan saham teknologi Wall Street tertahan oleh pelemahan sektor semikonduktor, sementara sentimen domestik cenderung variatif.",
+      "alasan": "Pergerakan bursa global menunjukkan adanya tekanan pada sektor semikonduktor dan ketidakpastian regulasi ekspor chip AI, meskipun ada penguatan pada beberapa saham teknologi besar. Berita lainnya lebih banyak mencakup sektor perbankan, manufaktur, dan otomotif, sehingga tidak memberikan dorongan searah yang kuat bagi indeks Sektor Teknologi BEI.",
+      "analisis_saham": "Artikel menyebutkan PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) terkait persiapan operasional Nataru dan optimalisasi layanan digital, di mana langkah ini memperkuat fundamental operasional dan efisiensi bank secara keseluruhan. Namun, secara klasifikasi sektor utama BEI, BBRI berada di sektor Keuangan, bukan Teknologi."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Penerapan biaya ekspor DSI sebesar 0,5% mulai tahun 2027 memberikan tambahan beban biaya bagi eksportir batu bara dan minyak sawit.",
+      "alasan": "Kebijakan biaya layanan verifikasi ekspor dan biaya variabel 0,5% dari nilai FOB yang diberlakukan oleh PT Danantara Sumberdaya Indonesia (DSI) per 1 Januari 2027 berpotensi menekan marjin keuntungan emiten-emiten di sektor energi, khususnya eksportir komoditas batu bara. Sentimen regulasi biaya tambahan ini menciptakan kekhawatiran pasar terkait efisiensi operasional dan profitabilitas jangka pendek emiten energi.",
+      "analisis_saham": "Terdapat penyebutan PT Andira Agro Tbk (ANDI) dan PT Central Energi Pratama yang terkait dengan aksi korporasi pengambilalihan dan penawaran tender wajib oleh PT Puncak Jaya Sejahtera di harga Rp30 per saham, yang memberikan dinamika tersendiri pada pergerakan saham ANDI di tengah sentimen korporasi. Selain itu, emiten eksportir batu bara secara umum akan terbebani oleh regulasi biaya ekspor DSI baru."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini didominasi oleh perkembangan emiten dari sektor ritel, pertambangan, perindustrian, dan global, tanpa adanya rilis informasi spesifik yang berkaitan langsung dengan emiten di sektor infrastruktur.",
+      "alasan": "Pergerakan sentimen harian tidak memberikan katalis positif ataupun negatif yang signifikan bagi emiten-emiten di bawah indeks sektor infrastruktur (seperti telekomunikasi, jalan tol, dan utilitas). Oleh karena itu, arah pergerakan sektor ini cenderung bergerak datar atau mengikuti tren makroekonomi umum secara netral.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh perkembangan hukum kriminal dan hasil pertandingan olahraga domestik yang tidak memiliki korelasi langsung dengan aktivitas ekonomi makro maupun pasar keuangan.",
+      "alasan": "Berita mengenai persidangan pidana dan hasil liga sepak bola nasional merupakan peristiwa sosial-kultural yang tidak berdampak pada indikator fundamental makroekonomi seperti suku bunga, inflasi, atau pertumbuhan PDB. Oleh karena itu, sentimen berita ini bersifat netral dan tidak memberikan dorongan signifikan terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) secara sektoral maupun keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "ADCP Gagal Bayar Rp15,7 Miliar, CGIF Jadi Penjamin",
+      "url": "https://emitennews.com/news/adcp-gagal-bayar-rp157-miliar-cgif-jadi-penjamin",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "ACE Hardware Kembali, Laba ACES Lampaui Era Sebelum AZKO",
+      "url": "https://emitennews.com/news/ace-hardware-kembali-laba-aces-lampaui-era-sebelum-azko",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "9 Sektor Melemah, IHSG Sesi I (22/12) Tertekan 0,52 Persen ke 5.176",
+      "url": "https://emitennews.com/news/9-sektor-melemah-ihsg-sesi-i-2212-tertekan-052-persen-ke-5176",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Ancora (OKAS) Amankan Kontrak Peledakan USD73 Juta, Durasi hingga 2030",
+      "url": "https://emitennews.com/news/ancora-okas-amankan-kontrak-peledakan-usd73-juta-durasi-hingga-2030",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Asing Net Buy Rp131M di Sesi I (22/12) BBCA Diburu, BREN Dilepas",
+      "url": "https://emitennews.com/news/asing-net-buy-rp131m-di-sesi-i-2212-bbca-diburu-bren-dilepas",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Biaya Ekspor DSI 0,5% Berlaku 2027, Siapa Emiten Paling Tertekan?",
+      "url": "https://emitennews.com/news/biaya-ekspor-dsi-05-berlaku-2027-siapa-emiten-paling-tertekan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bos PPGL Lepas 18,18 Juta Saham Setara 1,42%, Kantongi Rp1,64 Miliar",
+      "url": "https://emitennews.com/news/bos-ppgl-lepas-1818-juta-saham-setara-142-kantongi-rp164-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Cara Trading Saham AS Pahami Jam Bursa dan Jadwal Rilis Laporan Emiten",
+      "url": "https://emitennews.com/news/cara-trading-saham-as-pahami-jam-bursa-dan-jadwal-rilis-laporan-emiten",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "BRI Siagakan 154 UKO, Bidik Lonjakan Transaksi Nataru",
+      "url": "https://emitennews.com/news/bri-siagakan-154-uko-bidik-lonjakan-transaksi-nataru",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "DEWA Kembangkan OCC untuk Pantau Operasional Tambang Real Time",
+      "url": "https://emitennews.com/news/dewa-kembangkan-occ-untuk-pantau-operasional-tambang-real-time",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "DEWA Siapkan 4 Anak Usaha Baru, Bidik Kontribusinya Mulai 2027",
+      "url": "https://emitennews.com/news/dewa-siapkan-4-anak-usaha-baru-bidik-kontribusinya-mulai-2027",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "DPNS Ungkap Kelangsungan Usaha, Berencana Garap 2 Bisnis Baru",
+      "url": "https://emitennews.com/news/dpns-ungkap-kelangsungan-usaha-berencana-garap-2-bisnis-baru",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Ganti Bos Besar, Abdullah Firman Wibowo Jadi Dirut Bank JTrust (BCIC)",
+      "url": "https://emitennews.com/news/ganti-bos-besar-abdullah-firman-wibowo-jadi-dirut-bank-jtrust-bcic",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harga Emas Termasuk Antam Anjlok, Investor Tunggu Data PCE AS",
+      "url": "https://emitennews.com/news/harga-emas-termasuk-antam-anjlok-investor-tunggu-data-pce-as",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Dibuka Koreksi 0,24 Persen ke 5.179, Dibayangi Sentimen Berikut",
+      "url": "https://emitennews.com/news/ihsg-dibuka-koreksi-024-persen-ke-5179-dibayangi-sentimen-berikut",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Loyo, Dua Big Banks Tumbang, BRPT Malah Terbang 9,38 Persen",
+      "url": "https://emitennews.com/news/ihsg-loyo-dua-big-banks-tumbang-brpt-malah-terbang-938-persen",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Potensial Koreksi",
+      "url": "https://emitennews.com/news/ihsg-potensial-koreksi",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Investasi Langsung, Direktur Ini Beli 42.900 Saham Mustika Ratu (MRAT)",
+      "url": "https://emitennews.com/news/investasi-langsung-direktur-ini-beli-42900-saham-mustika-ratu-mrat",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jelang Operasi Bursa Mineral, OJK Terbitkan 4 Aturan Baru",
+      "url": "https://emitennews.com/news/jelang-operasi-bursa-mineral-ojk-terbitkan-4-aturan-baru",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Kedawung (KDSI) Bagi Dividen Interim Rp25 per Saham, Yield 5,6 Persen",
+      "url": "https://emitennews.com/news/kedawung-kdsi-bagi-dividen-interim-rp25-per-saham-yield-56-persen",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Kuasai Andira Agro (ANDI), Puncak Jaya Tawar Milik Publik Rp30/Saham",
+      "url": "https://emitennews.com/news/kuasai-andira-agro-andi-puncak-jaya-tawar-milik-publik-rp30saham",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pengguna Ajaib Tembus 8 Juta, Investor Saham AS Tumbuh 2,5 Kali Lipat",
+      "url": "https://emitennews.com/news/pengguna-ajaib-tembus-8-juta-investor-saham-as-tumbuh-25-kali-lipat",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Perkuat Kendali, Induk Usaha Borong Lagi 35 Juta Saham IATA",
+      "url": "https://emitennews.com/news/perkuat-kendali-induk-usaha-borong-lagi-35-juta-saham-iata",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Perkuat Fundamental Bisnis, Ini 5 Prioritas Strategis KAQI di 2027",
+      "url": "https://emitennews.com/news/perkuat-fundamental-bisnis-ini-5-prioritas-strategis-kaqi-di-2027",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Sektor Teknologi Negra Ini Kehilangan 4.000 Lapangan Kerja",
+      "url": "https://emitennews.com/news/sektor-teknologi-negra-ini-kehilangan-4000-lapangan-kerja",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Vonis 6 Tahun Yaqut, Rugikan Negara Rp622M Terbukti tak Ikut Menikmati",
+      "url": "https://emitennews.com/news/vonis-6-tahun-yaqut-rugikan-negara-rp622m-terbukti-tak-ikut-menikmati",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "WIKA Gagal Bayar Kupon, PEFINDO Pangkas Peringkat ke idD",
+      "url": "https://emitennews.com/news/wika-gagal-bayar-kupon-pefindo-pangkas-peringkat-ke-idd",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Gardu di Sentul Terbakar, PLN Alihkan Jalur Listrik secara Bertahap",
+      "url": "https://www.cnnindonesia.com/nasional/20261222210308-20-1442048/gardu-di-sentul-terbakar-pln-alihkan-jalur-listrik-secara-bertahap",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD",
+      "url": "https://www.cnnindonesia.com/nasional/20261222212518-25-1442051/kasatgas-prr-dorong-percepatan-huntap-usai-bnpb-salurkan-rp350-ke-bpbd",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Sidang Kasus Silva Digelar Maraton, Putusan Dijadwalkan 7 Januari 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261222204902-12-1442042/sidang-kasus-silva-digelar-maraton-putusan-dijadwalkan-7-januari-2027",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Papan Atas Makin Panas, Pelatih Minta Dewa United Main Pakai Hati",
+      "url": "https://www.cnnindonesia.com/olahraga/20261222215138-142-1442059/papan-atas-makin-panas-pelatih-minta-dewa-united-main-pakai-hati",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Hasil Super League: Gebuk Persijap 4-1, Persija Rebut Puncak Klasemen",
+      "url": "https://www.cnnindonesia.com/olahraga/20261222205342-142-1442045/hasil-super-league-gebuk-persijap-4-1-persija-rebut-puncak-klasemen",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
