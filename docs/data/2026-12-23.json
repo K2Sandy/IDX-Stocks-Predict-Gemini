@@ -1,0 +1,244 @@
+{
+  "tanggal": "2026-12-23",
+  "dibuat_pada": "2026-12-23 22:31 WIB",
+  "jumlah_artikel": 36,
+  "saham_disebut": {
+    "MCOR": [
+      "Keuangan (rating 5/7)"
+    ],
+    "ASJT": [
+      "Keuangan (rating 5/7)"
+    ],
+    "AWAN": [
+      "Teknologi (rating 4/7)",
+      "Infrastruktur (rating 4/7)"
+    ],
+    "PTRO": [
+      "Energi (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Aliran dana asing yang mencatatkan net buy Rp48,58 miliar pada sesi I berhasil menopang penguatan IHSG di tengah dinamika regulasi dan sanksi OJK terhadap sektor keuangan.",
+      "alasan": "Pasar secara keseluruhan didukung oleh sentimen positif masuknya dana asing (net buy) yang mendorong kenaikan IHSG sebesar 0,69%. Meskipun terdapat sentimen administratif berupa sanksi OJK terhadap beberapa perusahaan sekuritas dan kasus transaksi saham, dominasi aliran dana masuk asing di pasar reguler memberikan dorongan psikologis yang cenderung menaikkan sektor keuangan.",
+      "analisis_saham": "PT Bank China Construction Bank Indonesia Tbk. (MCOR) mengalami sentimen tersendiri akibat pengunduran diri Komisaris Independen Mohamad Hasan yang akan dibahas dalam RUPS mendatang, yang dapat berdampak pada dinamika tata kelola perusahaan jangka pendek. Sementara itu, PT Asuransi Jasa Tania Tbk. (ASJT) mengangkat direktur baru dalam rangka pemenuhan aturan ekuitas POJK, yang menunjukkan langkah restrukturisasi internal positif bagi emiten asuransi tersebut."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "PT Era Digital Media Tbk (AWAN) menahan ekspansi data center akibat kekhawatiran risiko geopolitik dan rantai pasok GPU.",
+      "alasan": "Berita utama dari emiten teknologi murni (AWAN) menunjukkan sikap wait and see dan kehati-hatian dalam ekspansi infrastruktur strategis akibat ketidakpastian global. Sentimen ini diimbangi oleh berita prestasi sektor fintech (IPOT X), sehingga arah pergerakan sektor teknologi cenderung bergerak mix atau netral.",
+      "analisis_saham": "AWAN: Keputusan manajemen untuk menahan ekspansi pembangunan data center melalui PT Era Global Data menunjukkan pendekatan yang konservatif. Meskipun langkah ini rasional untuk memitigasi risiko geopolitik dan pasokan GPU, di sisi lain hal ini memperlambat katalis pertumbuhan jangka pendek dari lini bisnis infrastruktur digital tersebut."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pemegang saham pengendali PT Petrosea Tbk (PTRO) memborong 13,6 juta saham menjelang libur Natal dan rencana aksi *right issue*.",
+      "alasan": "Aksi akumulasi saham oleh pengendali di salah satu emiten kontraktor tambang dan energi utama (PTRO) memberikan sinyal kepercayaan diri yang tinggi terhadap fundamental dan prospek bisnis perusahaan ke depan. Sentimen positif dari aksi korporasi internal ini dapat mendongkrak optimisme investor di subsektor energi dan pertambangan secara keseluruhan.",
+      "analisis_saham": "PT Petrosea Tbk (PTRO) mendapatkan sentimen positif langsung karena PT Kreasi Jasa Persada selaku pengendali tercatat membeli total 13,60 juta saham pada 21-22 Desember 2026 di kisaran harga Rp2.176 per saham menjelang aksi *right issue*. Aksi borong saham ini menunjukkan *bullish signal* dan komitmen pemegang saham pengendali yang berpotensi memperkuat pergerakan harga saham PTRO di pasar."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "PT Era Digital Media Tbk (AWAN) menahan ekspansi pembangunan data center akibat kekhawatiran risiko geopolitik dan rantai pasok GPU.",
+      "alasan": "Sentimen terkait sektor infrastruktur teknologi sangat minim dan cenderung wait and see, di mana salah satu pemain (AWAN) memilih bersikap hati-hati dalam merealisasikan proyek strategis data center akibat ketidakpastian global, sehingga tidak memberikan dorongan yang kuat bagi pergerakan indeks sektor secara agresif.",
+      "analisis_saham": "AWAN (PT Era Digital Media Tbk) menghadapi sentimen yang cenderung netral hingga konservatif karena manajemen memutuskan untuk menunda pembangunan fisik data center dan fokus pada pengkajian kelayakan serta R&D akibat risiko geopolitik dan rantai pasok GPU, yang berarti belum ada katalis pendapatan baru dalam waktu dekat dari lini bisnis tersebut."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Ekonom menyoroti rendahnya realisasi investasi di Indonesia meskipun minat investor tercatat tinggi di BKPM.",
+      "alasan": "Isu makroekonomi terkait hambatan realisasi investasi dan penciptaan lapangan kerja memberikan sentimen netral cenderung wait and see bagi pasar secara keseluruhan, karena belum berdampak langsung secara masif pada likuiditas jangka pendek.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Asing Lanjut Net Buy Sesi I Rp48,58M, Telisik Saham-Saham Incaran",
+      "url": "https://emitennews.com/news/asing-lanjut-net-buy-sesi-i-rp4858m-telisik-saham-saham-incaran",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "2 Hari Jelang Libur Natal, Pengendali PTRO Tambah Kepemilikan Saham",
+      "url": "https://emitennews.com/news/2-hari-jelang-libur-natal-pengendali-ptro-tambah-kepemilikan-saham",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "3 Sekuritas dan 8 Pihak Terseret Kasus Transaksi Saham DSSA, Cek!",
+      "url": "https://emitennews.com/news/3-sekuritas-dan-8-pihak-terseret-kasus-transaksi-saham-dssa-cek",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Bank China Construction (MCOR) Segera RUPS Bahas Undur Diri Hasan",
+      "url": "https://emitennews.com/news/bank-china-construction-mcor-segera-rups-bahas-undur-diri-hasan",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "AWAN Tahan Diri Ekspansi ke Data Center, Khawatir Dua Hal Ini",
+      "url": "https://emitennews.com/news/awan-tahan-diri-ekspansi-ke-data-center-khawatir-dua-hal-ini",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "20 Sekuritas Kena Sanksi, Aset Hilang Diganti Maksimal Rp200 Juta",
+      "url": "https://emitennews.com/news/20-sekuritas-kena-sanksi-aset-hilang-diganti-maksimal-rp200-juta",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Emiten Asuransi Jasa Tania (ASJT) Angkat Direktur Baru",
+      "url": "https://emitennews.com/news/emiten-asuransi-jasa-tania-asjt-angkat-direktur-baru",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harumkan Indonesia, IPOT X Borong Tiga Penghargaan Internasional",
+      "url": "https://emitennews.com/news/harumkan-indonesia-ipot-x-borong-tiga-penghargaan-internasional",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "HUT Ke 29, Single Investor Identification (SID) di KSEI 40,55 Juta",
+      "url": "https://emitennews.com/news/hut-ke-29-single-investor-identification-sid-di-ksei-4055-juta",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Fundamental PRDA Makin Kokoh, Prodia Fokus Bisnis Berkelanjutan",
+      "url": "https://emitennews.com/news/fundamental-prda-makin-kokoh-prodia-fokus-bisnis-berkelanjutan",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "IHSG Masih di Bawah Bayang-Bayang MSCI, Sisa 3 Hari Bursa di 2026",
+      "url": "https://emitennews.com/news/ihsg-masih-di-bawah-bayang-bayang-msci-sisa-3-hari-bursa-di-2026",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Naik Tipis 0,05 Persen Jelang Libur Natal, Sempat Tembus 5.200",
+      "url": "https://emitennews.com/news/ihsg-naik-tipis-005-persen-jelang-libur-natal-sempat-tembus-5200",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jelang Right Issue, Pengendali Petrosea (PTRO) Serok 13,60 Juta Saham",
+      "url": "https://emitennews.com/news/jelang-right-issue-pengendali-petrosea-ptro-serok-1360-juta-saham",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jual 20 Juta Lembar, Sang Komut Kini Kuasai 36,66% Saham ATLA",
+      "url": "https://emitennews.com/news/jual-20-juta-lembar-sang-komut-kini-kuasai-3666-saham-atla",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "KDM Keren, Dorong Pengelolaan Pajak Bisa Dilihat Harian Oleh Publik",
+      "url": "https://emitennews.com/news/kdm-keren-dorong-pengelolaan-pajak-bisa-dilihat-harian-oleh-publik",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Kepemilikan Langsung, Sentra Investa Maksima Beli 162.000 Saham BMBL",
+      "url": "https://emitennews.com/news/kepemilikan-langsung-sentra-investa-maksima-beli-162000-saham-bmbl",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Laba Emiten Hermanto Tanoko (RISE) Naik 182,9% di 9M26, Ada Aksi Baru!",
+      "url": "https://emitennews.com/news/laba-emiten-hermanto-tanoko-rise-naik-1829-di-9m26-ada-aksi-baru",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Manulife & Danamon (BDMN) Tambah Opsi Investasi Global di PPIO",
+      "url": "https://emitennews.com/news/manulife-danamon-bdmn-tambah-opsi-investasi-global-di-ppio",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Maybank (BNII) Suntik Modal Asuransi Etiqa Rp209,86 Miliar",
+      "url": "https://emitennews.com/news/maybank-bnii-suntik-modal-asuransi-etiqa-rp20986-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Omzet Indomaret Dekati Alfamart, Selisih Laba Justru Melebar",
+      "url": "https://emitennews.com/news/omzet-indomaret-dekati-alfamart-selisih-laba-justru-melebar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Perkuat Bisnis Sekuritas, Panca Global (PEGE) Suntik PGS Rp50 Miliar",
+      "url": "https://emitennews.com/news/perkuat-bisnis-sekuritas-panca-global-pege-suntik-pgs-rp50-miliar",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "RI Berat Pertahankan tak Impor Beras Tahun Depan",
+      "url": "https://emitennews.com/news/ri-berat-pertahankan-tak-impor-beras-tahun-depan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Saham vs Obligasi MEDC: Saat Dividen Nihil, Kupon Tetap Berjalan",
+      "url": "https://emitennews.com/news/saham-vs-obligasi-medc-saat-dividen-nihil-kupon-tetap-berjalan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Sidang tak Biasa di PN Batam, 3 Warga Miskin dan Tua Minta Suntik Mati",
+      "url": "https://emitennews.com/news/sidang-tak-biasa-di-pn-batam-3-warga-miskin-dan-tua-minta-suntik-mati",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "SMGR Rampingkan Struktur, 12 Anak Usaha Dilebur Jadi Dua Klaster",
+      "url": "https://emitennews.com/news/smgr-rampingkan-struktur-12-anak-usaha-dilebur-jadi-dua-klaster",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Tambah Modal Rp553M, Avian Brands (AVIA) Kuasai 37,50% Saham Dextone",
+      "url": "https://emitennews.com/news/tambah-modal-rp553m-avian-brans-avia-kuasai-3750-saham-dextone",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Temuan KPK Anomali Harta 23 Pejabat, Anggota Kabinet 100% Patuh LHKPN",
+      "url": "https://emitennews.com/news/temuan-kpk-anomali-harta-23-pejabat-anggota-kabinet-100-patuh-lhkpn",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Kemenko Perekonomian Komitmen 4 Aksi Cegah Korupsi Perkuat Tata Kelola",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223205739-537-1442498/kemenko-perekonomian-komitmen-4-aksi-cegah-korupsi-perkuat-tata-kelola",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Warga Eropa Diimbau Pegang Uang Tunai Jaga-jaga Bank Kena Serang Siber",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223204533-78-1442488/warga-eropa-diimbau-pegang-uang-tunai-jaga-jaga-bank-kena-serang-siber",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Realisasi Investasi RI Seret, Ekonom Senior Minta Negara Turun Tangan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223124604-92-1442227/realisasi-investasi-ri-seret-ekonom-senior-minta-negara-turun-tangan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Daftar 10 Saksi Sidang Kasus Silva Hari Ini: Ibu Kandung hingga 5 ABH",
+      "url": "https://www.cnnindonesia.com/nasional/20261223203748-12-1442487/daftar-10-saksi-sidang-kasus-silva-hari-ini-ibu-kandung-hingga-5-abh",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Luvi Febrian Nugraha Bawa Ahmedabad Defenders Juara Liga Voli India",
+      "url": "https://www.cnnindonesia.com/olahraga/20261223221515-178-1442504/luvi-febrian-nugraha-bawa-ahmedabad-defenders-juara-liga-voli-india",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polisi Tegaskan Steven Akhiri Hidup dengan Tembakkan Pistol ke Pelipis",
+      "url": "https://www.cnnindonesia.com/nasional/20261223212740-12-1442501/polisi-tegaskan-steven-akhiri-hidup-dengan-tembakkan-pistol-ke-pelipis",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "PN Batam Buka Suara soal Permohonan Suntik Mati 3 Warga",
+      "url": "https://www.cnnindonesia.com/nasional/20261223205833-12-1442499/pn-batam-buka-suara-soal-permohonan-suntik-mati-3-warga",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Herry IP Buka Suara Pengganti Soh Wooi Yik di Ganda Putra Malaysia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261223212556-170-1442500/herry-ip-buka-suara-pengganti-soh-wooi-yik-di-ganda-putra-malaysia",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
