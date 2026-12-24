@@ -1,0 +1,327 @@
+{
+  "tanggal": "2026-12-24",
+  "dibuat_pada": "2026-12-24 22:21 WIB",
+  "jumlah_artikel": 54,
+  "saham_disebut": {
+    "BBTN": [
+      "Keuangan (rating 5/7)"
+    ],
+    "SRTG": [
+      "Keuangan (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Bank Indonesia menyiapkan insentif khusus bagi eksportir untuk meredam tekanan rupiah, di tengah aktivitas korporasi bank dan aksi beli pengendali emiten.",
+      "alasan": "Kebijakan Bank Indonesia yang memfasilitasi eksportir untuk memperkuat likuiditas valas domestik memberikan sentimen positif bagi stabilitas makroekonomi dan sektor perbankan secara keseluruhan. Selain itu, kinerja solid beberapa bank (seperti BTN dalam KPR subsidi dan Bank Sultra) serta aktivitas korporasi memperkuat kepercayaan investor pada sektor keuangan.",
+      "analisis_saham": "PT Bank Tabungan Negara (Persero) Tbk (BBTN) mendapat sentimen positif karena menjadi kontributor terbesar dalam akad massal 71.080 unit KPR Sejahtera FLPP, yang memperkuat prospek bisnis pembiayaan perumahan perseroan. Sementara itu, aksi borong saham oleh pengendali Saratoga (SRTG) senilai Rp122,03 miliar menunjukkan keyakinan tinggi terhadap valuasi perusahaan investasi tersebut."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini didominasi oleh isu energi bersih, perbankan, kesehatan, asuransi, dan infrastruktur tol, tanpa ada berita baru yang spesifik mengulas sektor teknologi.",
+      "alasan": "Pergerakan sektor teknologi di Bursa Efek Indonesia (BEI) pada perdagangan esok hari tidak akan terpengaruh secara signifikan oleh kumpulan berita hari ini karena tidak ada satupun berita yang membahas emiten, kinerja, atau regulasi yang berkaitan langsung dengan industri teknologi. Sentimen pasar untuk sektor ini cenderung bergerak datar atau mengikuti arah pasar secara umum (indeks komposit).",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Penurunan harga minyak dunia akibat meredanya kekhawatiran konflik AS-Iran berpotensi mengurangi tekanan inflasi sektor energi.",
+      "alasan": "Pelemahan harga minyak mentah secara langsung memberikan sentimen negatif bagi emiten-emiten di sektor energi (seperti minyak, gas, dan batu bara yang berkorelasi) karena potensi penurunan pendapatan dan tekanan margin laba. Selain itu, berkurangnya tekanan inflasi energi menurunkan daya tarik jangka pendek untuk saham-saham komoditas energi.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Kolaborasi strategis antara PT PLN (Persero) dan PT Pertamina (Persero) untuk mengembangkan dua Pembangkit Listrik Tenaga Panas Bumi (PLTP) berteknologi binary cycle berkapasitas 45 MW.",
+      "alasan": "Sinergi BUMN dalam pengembangan energi hijau dan infrastruktur kelistrikan memberikan sentimen positif jangka panjang terhadap penguatan sektor infrastruktur energi baru terbarukan (EBT) di Indonesia. Proyek PLTP ini mendukung percepatan transisi energi nasional yang menjadi fokus pembangunan infrastruktur strategis.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kondisi keamanan nasional yang kondusif selama perayaan Natal 2026 serta aktivitas mudik yang berjalan lancar mendominasi berita umum hari ini.",
+      "alasan": "Berita-berita yang ada lebih banyak membahas isu sosial, olahraga internasional, bencana lokal, dan pengamanan hari besar keagamaan yang bersifat umum, sehingga tidak memberikan dampak ekonomi langsung yang signifikan terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) secara makro. Stabilitas keamanan yang terjaga memberikan sentimen netral yang menstabilkan psikologis pasar tanpa adanya pendorong ekonomi baru yang kuat.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Man United Terpuruk di Dasar Klasemen Liga Inggris Saat Natal, Psikolog Soroti Ancaman Krisis Identitas",
+      "url": "https://bola.kompas.com/read/2026/12/24/22024248/man-united-terpuruk-di-dasar-klasemen-liga-inggris-saat-natal-psikolog-soroti",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Tandai 15 Tahun di Atletico Madrid, Masa Depan Diego Simeone Justru Jadi Perdebatan",
+      "url": "https://bola.kompas.com/read/2026/12/24/22145968/tandai-15-tahun-di-atletico-madrid-masa-depan-diego-simeone-justru-jadi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bank Muamalat Salurkan Pembiayaan SRIA Wakaf ke SGM, Ini Targetnya",
+      "url": "https://emitennews.com/news/bank-muamalat-salurkan-pembiayaan-sria-wakaf-ke-sgm-ini-targetnya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bank Sultra Konsisten Tumbuh dan Setor Dividen Rp314 Miliar",
+      "url": "https://emitennews.com/news/bank-sultra-konsisten-tumbuh-dan-setor-dividen-rp314-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Akad Massal 71.080 Rumah Subsidi, BTN Kontributor Terbesar",
+      "url": "https://emitennews.com/news/akad-massal-71080-rumah-subsidi-btn-kontributor-terbesar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "31 Tahun Usai Akuisisi, Bogasari Sumbang Seperlima Omzet Indofood",
+      "url": "https://emitennews.com/news/31-tahun-usai-akuisisi-bogasari-sumbang-seperlima-omzet-indofood",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bujuk Eksportir Jual Dolar ke Pasar, BI Tawarkan Fasilitas Khusus Ini",
+      "url": "https://emitennews.com/news/bujuk-eksportir-jual-dolar-ke-pasar-bi-tawarkan-fasilitas-khusus-ini",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Bursa Libur Operasional 24–27 Desember, Buka Lagi 28–30 Desember",
+      "url": "https://emitennews.com/news/bursa-libur-operasional-2427-desember-buka-lagi-2830-desember",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Buru Dividen, Putra Pendiri Astra Borong Saham SRTG Rp122 Miliar",
+      "url": "https://emitennews.com/news/buru-dividen-putra-pendiri-astra-borong-saham-srtg-rp122-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harga Emas Rebound ke USD3.600, Pasar Cermati The Fed",
+      "url": "https://emitennews.com/news/harga-emas-rebound-ke-usd3600-pasar-cermati-the-fed",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Gara-Gara Perang, Harga BBM AS Cetak Rekor Jelang Libur Nataru",
+      "url": "https://emitennews.com/news/gara-gara-perang-harga-bbm-as-cetak-rekor-jelang-libur-nataru",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kolaborasi PLN-Pertamina Kembangkan Potensi Listrik Bersih Panas Bumi",
+      "url": "https://emitennews.com/news/kolaborasi-pln-pertamina-kembangkan-potensi-listrik-bersih-panas-bumi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Konflik DSSA Tekan Saham 87% saat Laba Induk Naik 28%",
+      "url": "https://emitennews.com/news/konflik-dssa-tekan-saham-87-saat-laba-induk-naik-28",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Long Weekend, Pekan Depan IHSG Susuri 5.270",
+      "url": "https://emitennews.com/news/long-weekend-investor-trading-jangka-pendek",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "LPEI–Bank Mayapada (MAYA) Teken Fasilitas Kredit Rp300M untuk Ekspor",
+      "url": "https://emitennews.com/news/lpeibank-mayapada-maya-teken-fasilitas-kredit-rp300m-untuk-ekspor",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Luka Tembak Tempel di Kepala Pemicu Kematian Pengusaha di Rumah Enji",
+      "url": "https://emitennews.com/news/luka-tembak-tempel-di-kepala-pemicu-kematian-pengusaha-di-rumah-enji",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "MDLA Ekspor 600 Ribu Plester ke Nigeria, Bidik Pasar Afrika",
+      "url": "https://emitennews.com/news/mdla-ekspor-600-ribu-plester-ke-nigeria-bidik-pasar-afrika",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "PGE dan PLN Garap Tambahan 45 MW Listrik Panas Bumi, COD Akhir 2028",
+      "url": "https://emitennews.com/news/pge-dan-pln-garap-tambahan-45-mw-listrik-panas-bumi-cod-akhir-2028",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "PNGO Akui Segmen Karet Turun, Perkirakan 2027 Menguat",
+      "url": "https://emitennews.com/news/pngo-akui-segmen-karet-turun-perkirakan-2027-menguat",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Prabowo Akad Massal 71.000 Rumah Subsidi, OJK Permudah SLIK",
+      "url": "https://emitennews.com/news/prabowo-akad-massal-71000-rumah-subsidi-ojk-permudah-slik",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Saham FILM, KDTN, hingga BSML Masuk Top Losers Sepekan",
+      "url": "https://emitennews.com/news/saham-film-kdtn-hingga-bsml-masuk-top-losers-sepekan",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Sahamnya ARB Beruntun, Emiten Gabriel Rey (MMIX) Klarifikasi Kabar Ini",
+      "url": "https://emitennews.com/news/sahamnya-arb-beruntun-emiten-gabriel-rey-mmix-klarifikasi-kabar-ini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Sambut Natal 2026, Pesan Damai Romo Hubertus",
+      "url": "https://emitennews.com/news/sambut-natal-2026-pesan-damai-romo-hubertus",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tarif Ekspor Udang ke Eropa Nol Persen, Peluang Buat Emiten",
+      "url": "https://emitennews.com/news/tarif-ekspor-udang-ke-eropa-nol-persen-peluang-buat-emiten",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Transaksi Saham Lesu Jelang Nataru, Volume Transaksi Anjlok 20,2%",
+      "url": "https://emitennews.com/news/transaksi-saham-lesu-jelang-nataru-volume-transaksi-anjlok-202",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "TRUK, VICI, hingga SINI Hiasi Top Gainers Sepekan Jelang Natal",
+      "url": "https://emitennews.com/news/truk-vici-hingga-sini-hiasi-top-gainers-sepekan-jelang-natal",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "9 Cara Mengatasi Rasa Kesepian Saat Malam Tahun Baru, Tetap Bahagia Meski Sendirian",
+      "url": "https://lifestyle.kompas.com/read/2026/12/24/220000720/9-cara-mengatasi-rasa-kesepian-saat-malam-tahun-baru-tetap-bahagia-meski",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "147 Gereja di Sultra Dijaga Ketat, Kapolda Pastikan Ibadah Natal Aman",
+      "url": "https://makassar.kompas.com/read/2026/12/24/220548478/147-gereja-di-sultra-dijaga-ketat-kapolda-pastikan-ibadah-natal-aman",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jelang Misa Malam Natal, Gegana Polda Sultra Sterilisasi 26 Gereja di Kendari",
+      "url": "https://makassar.kompas.com/read/2026/12/24/221643278/jelang-misa-malam-natal-gegana-polda-sultra-sterilisasi-26-gereja-di",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Kapolri, Menag hingga Pramono Tinjau Ibadah Misa Malam Natal di Gereja Immanuel Jakpus",
+      "url": "https://megapolitan.kompas.com/read/2026/12/24/21383521/kapolri-menag-hingga-pramono-tinjau-ibadah-misa-malam-natal-di-gereja",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kapolri Pastikan Misa Malam Natal di Gereja Katedral Jakarta Aman",
+      "url": "https://megapolitan.kompas.com/read/2026/12/24/22131791/kapolri-pastikan-misa-malam-natal-di-gereja-katedral-jakarta-aman",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Usai Right Issue, Emiten Asuransi YOII Kabarkan Suksesi Pengendali",
+      "url": "https://emitennews.com/news/usai-rights-issue-emiten-asuransi-yoii-kabarkan-suksesi-pengendali",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Umat Berdoa Misa Malam Natal di Gereja Katedral: Semoga Indonesia Lebih Baik",
+      "url": "https://megapolitan.kompas.com/read/2026/12/24/21583961/umat-berdoa-misa-malam-natal-di-gereja-katedral-semoga-indonesia-lebih",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Utang Rp389 Miliar Jatuh Tempo, BSDE Punya Kas Rp6,91 Triliun",
+      "url": "https://emitennews.com/news/utang-rp389-miliar-jatuh-tempo-bsde-punya-kas-rp691-triliun",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dudung Perintahkan Aparat Perkuat Deteksi Dini Selama Perayaan Natal 2026",
+      "url": "https://nasional.kompas.com/read/2026/12/24/21550711/dudung-perintahkan-aparat-perkuat-deteksi-dini-selama-perayaan-natal-2026",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "WIKA Full Lepas Saham Bandara Batam, Kepemilikan Incheon Bertambah 5%",
+      "url": "https://emitennews.com/news/wika-full-lepas-saham-bandara-batam-kepemilikan-incheon-bertambah-5",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tak Jawab Isu Reshuffle, Sugiono Sebut Ratas di Hambalang Bahas Banyak Hal",
+      "url": "https://nasional.kompas.com/read/2026/12/24/21473291/tak-jawab-isu-reshuffle-sugiono-sebut-ratas-di-hambalang-bahas-banyak-hal",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Pesan Dudung di Malam Natal: Kami Pastikan Negara Jamin Kebebasan Beragama",
+      "url": "https://nasional.kompas.com/read/2026/12/24/22073371/pesan-dudung-di-malam-natal-kami-pastikan-negara-jamin-kebebasan-beragama",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Koalisi Partai Nonparlemen Usul Ada Badan Ajudikasi Pemilu, Pengawasan Diserahkan ke Rakyat",
+      "url": "https://nasional.kompas.com/read/2026/12/24/21593511/koalisi-partai-nonparlemen-usul-ada-badan-ajudikasi-pemilu-pengawasan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jelang Natal, Menko Polkam Ajak Masyarakat Jaga Kerukunan dan Saling Menghormati",
+      "url": "https://nasional.kompas.com/read/2026/12/24/22115041/jelang-natal-menko-polkam-ajak-masyarakat-jaga-kerukunan-dan-saling",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kapolri Sebut Keamanan Malam Natal 2026 di Seluruh Indonesia Berjalan Kondusif",
+      "url": "https://nasional.kompas.com/read/2026/12/24/22184521/kapolri-sebut-keamanan-malam-natal-2026-di-seluruh-indonesia-berjalan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kapolri Harap Situasi Terus Kondusif hingga Malam Tahun Baru 2027",
+      "url": "https://nasional.kompas.com/read/2026/12/24/22201401/kapolri-harap-situasi-terus-kondusif-hingga-malam-tahun-baru-2027",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Pecalang Hindu Ikut Amankan Misa Natal di Gereja Katedral Bandar Lampung",
+      "url": "https://regional.kompas.com/read/2026/12/24/215943178/pecalang-hindu-ikut-amankan-misa-natal-di-gereja-katedral-bandar-lampung",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tawarkan Perempuan ke Pelanggan Lewat WA, Perantara Prostitusi Online Dibekuk di Wonogiri",
+      "url": "https://regional.kompas.com/read/2026/12/24/215604378/tawarkan-perempuan-ke-pelanggan-lewat-wa-perantara-prostitusi-online",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Tanah Gerak di Wonosobo Bikin Warga Cemas, Rumah Miring dan Berbunyi",
+      "url": "https://regional.kompas.com/read/2026/12/24/213100978/tanah-gerak-di-wonosobo-bikin-warga-cemas-rumah-miring-dan-berbunyi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Data Paspor Dipakai Orang Lain, PMI Asal Bangkalan di Malaysia Sempat Dikabarkan Meninggal",
+      "url": "https://surabaya.kompas.com/read/2026/12/24/213313178/data-paspor-dipakai-orang-lain-pmi-asal-bangkalan-di-malaysia-sempat",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Puncak Arus Mudik Nataru di Bandara Hasanuddin Capai 32.846 Penumpang",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261224211243-92-1442770/puncak-arus-mudik-nataru-di-bandara-hasanuddin-capai-32846-penumpang",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Api di Pesawat Pelita Air Diduga Berasal dari Baterai Lithium",
+      "url": "https://www.cnnindonesia.com/nasional/20261224164342-20-1442705/api-di-pesawat-pelita-air-diduga-berasal-dari-baterai-lithium",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Prabowo Kumpulkan Menteri di Hambalang, Bahas Ekonomi dan Agenda 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jelang Nataru, Polisi Temukan Amunisi Aktif di Bandara Tanjungpinang",
+      "url": "https://www.cnnindonesia.com/nasional/20261224205732-12-1442767/jelang-nataru-polisi-temukan-amunisi-aktif-di-bandara-tanjungpinang",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Radja Nainggolan: Di Indonesia, Saya Merasakan Kebebasan",
+      "url": "https://www.cnnindonesia.com/olahraga/20261224220032-142-1442774/radja-nainggolan-di-indonesia-saya-merasakan-kebebasan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Rest Area Tol Cipularang Arah Bandung Padat, Buka Tutup Diterapkan",
+      "url": "https://www.cnnindonesia.com/nasional/20261224211154-20-1442769/rest-area-tol-cipularang-arah-bandung-padat-buka-tutup-diterapkan",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Superkomputer Akhirnya Berpihak ke MU vs Nottingham Forest",
+      "url": "https://www.cnnindonesia.com/olahraga/20261224174457-142-1442727/superkomputer-akhirnya-berpihak-ke-mu-vs-nottingham-forest",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Mudik Nataru, Kapolri Tinjau Ketapang-Kabasarnas di Gilimanuk",
+      "url": "https://www.cnnindonesia.com/nasional/20261224205047-20-1442765/mudik-nataru-kapolri-tinjau-ketapang-kabasarnas-di-gilimanuk",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    }
+  ]
+}
