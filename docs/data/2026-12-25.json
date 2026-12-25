@@ -1,0 +1,223 @@
+{
+  "tanggal": "2026-12-25",
+  "dibuat_pada": "2026-12-25 22:28 WIB",
+  "jumlah_artikel": 31,
+  "saham_disebut": {
+    "ADHI": [
+      "Keuangan (rating 4/7)",
+      "Infrastruktur (rating 6/7)"
+    ],
+    "JMAS": [
+      "Keuangan (rating 4/7)"
+    ],
+    "OBAT": [
+      "Teknologi (rating 4/7)"
+    ],
+    "OASA": [
+      "Energi (rating 4/7)",
+      "Infrastruktur (rating 6/7)"
+    ],
+    "BUVA": [
+      "Infrastruktur (rating 6/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Dukungan penjaminan fasilitas bank garansi Rp1 triliun dari Danantara Asset Management bagi ADHI yang melibatkan HIMBARA memberikan sentimen positif terbatas pada likuiditas perbankan.",
+      "alasan": "Berita dari sektor keuangan didominasi oleh aksi korporasi individual seperti suntik modal anak usaha dan perombakan pengurus asuransi, serta dukungan penjaminan perbankan Himbara untuk BUMN Karya. Hal ini menunjukkan dinamika yang beragam namun belum cukup kuat untuk memberikan tren searah bagi keseluruhan indeks sektor keuangan di BEI.",
+      "analisis_saham": "ADHI (PT Adhi Karya (Persero) Tbk) mendapat dukungan penjaminan fasilitas bank garansi Rp1 triliun dari Danantara Asset Management untuk fasilitas yang disediakan oleh kelompok bank HIMBARA, yang berpotensi memperkuat kepercayaan perbankan dalam penyaluran pembiayaan ke depan. JMAS (PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk) melakukan perombakan pengurus lewat RUPST dengan memberhentikan Komisaris Utama dan Direktur Keuangan, yang dapat memicu penyesuaian strategi internal jangka pendek."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Fokus restrukturisasi portofolio emiten teknologi-kesehatan (OBAT) dan peningkatan kewaspadaan siber nasional jelang libur Nataru.",
+      "alasan": "Berita yang ada bersifat kasuistis terkait korporasi tertentu dan imbauan pengamanan siber makro oleh pemerintah untuk mengantisipasi libur akhir tahun. Sentimen ini tidak memberikan dorongan fundamental yang kuat untuk mengubah tren besar indeks sektor teknologi secara keseluruhan, sehingga pasar cenderung bergerak datar (netral).",
+      "analisis_saham": "Disebutkan saham Brigit Biofarmaka dengan kode **OBAT**, yang melakukan divestasi seluruh saham Meilis Inovasi Bioteknologi (MIB) senilai Rp255 juta untuk fokus pada *core business*. Langkah *refocusing* ini berdampak netral cenderung positif secara jangka panjang karena efisiensi portofolio, namun nilai transaksi yang relatif kecil tidak memberikan katalis lonjakan harga yang signifikan dalam waktu dekat."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pengendali OASA, Gafur Sulistyo Umar, kembali melepas jutaan lembar saham perusahaan energi terbarukan tersebut.",
+      "alasan": "Kumpulan berita hari ini tidak memuat informasi fundamental atau makroekonomi yang berdampak signifikan secara luas terhadap keseluruhan emiten di sektor Energi (IDXENERGY), melainkan hanya aksi korporasi divestasi individual. Oleh karena itu, pergerakan indeks sektor energi cenderung netral tanpa arah sentimen mayor yang kuat.",
+      "analisis_saham": "Gafur Sulistyo Umar selaku pengendali PT Maharaksa Biru Energi Tbk (OASA) kembali mendivestasikan 11.424.700 lembar sahamnya di harga Rp165 per lembar. Aksi pelepasan saham secara kontinu oleh pihak pengendali ini berpotensi memberikan tekanan sentimen negatif jangka pendek terhadap pergerakan harga saham OASA akibat kekhawatiran pasar terhadap komitmen internal manajemen."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Dukungan penjaminan Danantara Rp1 triliun memperkuat likuiditas dan kepercayaan perbankan terhadap ekspansi proyek Adhi Karya (ADHI).",
+      "alasan": "Sentimen positif dari kepastian pendukung pembiayaan proyek melalui badan penjaminan negara memberikan angin segar bagi sektor konstruksi dan infrastruktur. Hal ini meredakan kekhawatiran pasar terkait likuiditas emiten karya dalam menggarap kontrak-kontrak besar bersama HIMBARA.",
+      "analisis_saham": "ADHI mendapatkan suntikan kepercayaan strategis berupa penjaminan bank garansi senilai Rp1 triliun dari Danantara Asset Management yang mempermudah akses pendanaan dari HIMBARA. Sementara itu, BUVA melakukan suntikan modal Rp5 miliar ke anak usahanya (PT Bukit Lagoi Villa) untuk memperkuat struktur permodalan, dan OASA mengalami aksi divestasi lanjutan oleh sang pengendali (Gafur Sulistyo Umar) yang melepas jutaan lembar saham di harga Rp165."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh kabar bursa transfer sepak bola internasional dan liga domestik, yang tidak memiliki kaitan dengan kondisi makroekonomi maupun pasar saham Indonesia.",
+      "alasan": "Kumpulan berita yang tersedia sama sekali tidak memuat informasi mengenai indikator ekonomi makro, kebijakan moneter, fiskal, maupun sentimen fundamental yang dapat memengaruhi pergerakan Indeks Harga Saham Gabungan (IHSG) di Bursa Efek Indonesia. Oleh karena itu, arah pergerakan sektor dinilai netral karena tidak ada katalis penggerak pasar dari berita-berita tersebut.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "BUVA Suntik Modal Rp5 Miliar ke Anak Usaha Lewat Transaksi Afiliasi",
+      "url": "https://emitennews.com/news/buva-suntik-modal-rp5-miliar-ke-anak-usaha-lewat-transaksi-afiliasi",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "ADHI Dapat Bekingan Penjaminan Rp1 Triliun Dari Danantara",
+      "url": "https://emitennews.com/news/adhi-dapat-bekingan-penjaminan-rp1-triliun-dari-danantara",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Asuransi JMAS Rombak Pucuk Pimpinan, Copot Komut dan Direktur Keuangan",
+      "url": "https://emitennews.com/news/asuransi-jmas-rombak-pucuk-pimpinan-copot-komut-dan-direktur-keuangan",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "2027 Tambah Dua Pesawat, Target FlyJaya Pendapatan Tumbuh 30 Persen",
+      "url": "https://emitennews.com/news/2027-tambah-dua-pesawat-target-flyjaya-pendapatan-tumbuh-30-persen",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Analis Bicara Peluang IHSG di Kuartal I 2027, Simak!",
+      "url": "https://emitennews.com/news/analis-bicara-peluang-ihsg-di-kuartal-i-2027-simak",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Aksi Berlanjut, Bos ini Lego Jutaan Saham OASA",
+      "url": "https://emitennews.com/news/aksi-berlanjut-bos-ini-lego-jutaan-saham-oasa",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Emiten Sawit TP Rachmat (TAPG) Dirikan Anak Usaha Baru",
+      "url": "https://emitennews.com/news/emiten-sawit-tp-rachmat-tapg-dirikan-anak-usaha-baru",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Fokus Core Business, OBAT Divestasi Saham MIB",
+      "url": "https://emitennews.com/news/fokus-core-business-obat-divestasi-saham-mib",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kemkomdigi Minta Operator Seluler Waspadai Serangan Siber Libur Nataru",
+      "url": "https://emitennews.com/news/kemkomdigi-minta-operator-seluler-waspadai-serangan-siber-libur-nataru",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Libur Akhir Tahun Kejahatan Siber Meningkat, Waspadalah!",
+      "url": "https://emitennews.com/news/libur-akhir-tahun-kejahatan-siber-meningkat-waspadalah",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Misa Natal di Katedral, Kardinal Suharyo Ingatkan Bahaya Kebohongan",
+      "url": "https://emitennews.com/news/misa-natal-di-katedral-kardinal-suharyo-ingatkan-bahaya-kebohongan",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Makin Dominan, Emiten Hermanto Tanoko Kuasai 37,5 Persen Saham Dextone",
+      "url": "https://emitennews.com/news/makin-dominan-emiten-hermanto-tanoko-kuasai-375-persen-saham-dextone",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Nasional Re Kena Sanksi OJK, Masalah Solvabilitas hingga Ekuitas",
+      "url": "https://emitennews.com/news/nasional-re-kena-sanksi-ojk-masalah-solvabilitas-hingga-ekuitas",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "OJK Jatuhkan Sanksi Anak Usaha BUMN, Seluruh Kegiatan Usaha Dibatasi",
+      "url": "https://emitennews.com/news/ojk-jatuhkan-sanksi-anak-usaha-bumn-seluruh-kegiatan-usaha-dibatasi",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pemerintah Belum Putuskan Harga BMM Subsidi 2027, Ini Suara 3 Menteri",
+      "url": "https://emitennews.com/news/pemerintah-belum-putuskan-harga-bmm-subsidi-2027-ini-suara-3-menteri",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Penambangan Turun, Laba MINE Terkoreksi 14,67%, Hanya Raup Rp124M",
+      "url": "https://emitennews.com/news/penambangan-turun-laba-mine-terkoreksi-1467-hanya-raup-rp124m",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Pendapatan Susut, Laba APEX Melesat 234,87 Persen",
+      "url": "https://emitennews.com/news/pendapatan-susut-laba-apex-melesat-23487-persen",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Perkuat Bisnis, PPGL Bentuk Anak Usaha Baru",
+      "url": "https://emitennews.com/news/perkuat-bisnis-ppgl-bentuk-anak-usaha-baru",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "PLN Siagakan 361 SPKLU di Jatim untuk Libur Nataru",
+      "url": "https://emitennews.com/news/pln-siagakan-361-spklu-di-jatim-untuk-libur-nataru",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Presiden Setujui Rp5,64 Triliun untuk Percepat Pembangunan Papua",
+      "url": "https://emitennews.com/news/presiden-setujui-rp564-triliun-untuk-percepat-pembangunan-papua",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Sebelum Akhir 2026, IHSG Perlu Mendaki ke Level 5.300",
+      "url": "https://emitennews.com/news/sebelum-akhir-tahun-2026-ihsg-perlu-mendaki-ke-level-5300",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Segmen Perhotelan Tumbuh, Pendapatan HRME Justru Menyusut",
+      "url": "https://emitennews.com/news/segmen-perhotelan-tumbuh-pendapatan-hrme-justru-menyusut",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Sepanjang Desember, UNTR Realisasikan Buyback 4,76 Juta Saham Rp116M",
+      "url": "https://emitennews.com/news/sepanjang-desember-untr-realisasikan-buyback-476-juta-saham-rp116m",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Sulisman Graha Getol Borong Saham SMRA, Rogoh Kocek Rp46,25 Miliar",
+      "url": "https://emitennews.com/news/sulisman-graha-getol-borong-saham-smra-rogoh-kocek-rp4625-miliar",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Jasa Marga Siapkan Diskon Tarif Tol 30 Persen Saat Arus Balik Natal",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261225160535-92-1442939/jasa-marga-siapkan-diskon-tarif-tol-30-persen-saat-arus-balik-natal",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Meksiko Klaim Berhasil Rebut Kota Wisata dari Kartel, Warga Ragu",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261225214922-269-1443013/meksiko-klaim-berhasil-rebut-kota-wisata-dari-kartel-warga-ragu",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "China Peringatkan Trump untuk Setop Ancam Kuba Pakai Kekuatan",
+      "url": "https://www.cnnindonesia.com/internasional/20261225204348-134-1443006/china-peringatkan-trump-untuk-setop-ancam-kuba-pakai-kekuatan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Menhan Salat Jumat dan Hadiri Natal di Papua, Singgung Toleransi",
+      "url": "https://www.cnnindonesia.com/nasional/20261225205150-12-1443007/menhan-salat-jumat-dan-hadiri-natal-di-papua-singgung-toleransi",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Antonio Nusa Kemahalan, Arsenal Kembali Bidik Vinicius Jr",
+      "url": "https://www.cnnindonesia.com/olahraga/20261225155914-142-1442936/antonio-nusa-kemahalan-arsenal-kembali-bidik-vinicius-jr",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Remaja Tewas Disiram Air Keras di Tangerang, Pelaku Nyamar Ojol",
+      "url": "https://www.cnnindonesia.com/nasional/20261225212557-12-1443012/remaja-tewas-disiram-air-keras-di-tangerang-pelaku-nyamar-ojol",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "PSS Andalkan Kekuatan Mental saat Jamu Persija",
+      "url": "https://www.cnnindonesia.com/olahraga/20261225212540-142-1443011/pss-andalkan-kekuatan-mental-saat-jamu-persija",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
