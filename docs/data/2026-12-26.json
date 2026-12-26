@@ -1,0 +1,235 @@
+{
+  "tanggal": "2026-12-26",
+  "dibuat_pada": "2026-12-26 21:43 WIB",
+  "jumlah_artikel": 34,
+  "saham_disebut": {
+    "MEGA": [
+      "Keuangan (rating 2/7)",
+      "Infrastruktur (rating 2/7)"
+    ],
+    "ADHI": [
+      "Keuangan (rating 2/7)",
+      "Infrastruktur (rating 2/7)"
+    ],
+    "MPIX": [
+      "Teknologi (rating 5/7)"
+    ],
+    "ANTM": [
+      "Energi (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "Gagal bayar obligasi Adhi Karya membuat Bank Mega siaga 1, ditambah tekanan makroekonomi domestik dan penurunan likuiditas pasar modal.",
+      "alasan": "Kasus gagal bayar emiten (seperti ADHI) yang melibatkan bank sebagai wali amanat (seperti MEGA) meningkatkan risiko kredit dan sentimen negatif terhadap sektor perbankan dan keuangan secara keseluruhan. Tekanan likuiditas makro serta penurunan tajam IHSG turut memperlemah kepercayaan investor di sektor keuangan.",
+      "analisis_saham": "PT Bank Mega Tbk (MEGA) menghadapi situasi siaga 1 akibat status lalai Adhi Karya (ADHI) dalam memenuhi kewajiban pembayaran bunga obligasi di mana MEGA bertindak sebagai wali amanat, yang berpotensi meningkatkan beban pengawasan dan risiko reputasi/operasional."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pemanfaatan kecerdasan buatan (AI) terbukti mampu mendongkrak efisiensi operasional dan pertumbuhan bisnis di sektor teknologi.",
+      "alasan": "Sentimen positif dari implementasi AI yang sukses menurunkan beban usaha emiten teknologi memberikan katalis penguatan bagi fundamental sektor ini secara keseluruhan. Selain itu, inisiatif digitalisasi di berbagai daerah turut memperluas pangsa pasar ekonomi digital.",
+      "analisis_saham": "PT Mitra Pedagang Indonesia Tbk (MPIX) mencatatkan sentimen positif yang sangat kuat setelah mengumumkan efisiensi beban usaha hingga 40 persen berkat pemanfaatan teknologi kecerdasan buatan (AI). Hal ini berpotensi meningkatkan margin laba dan menarik minat investor terhadap saham MPIX."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Antam melalui unit bisnis Pongkor berhasil mencatatkan penghematan biaya signifikan lewat inovasi efisiensi energi Green-Sense Conveyor.",
+      "alasan": "Inovasi efisiensi energi yang berhasil diterapkan di sektor pertambangan memberikan sentimen positif terhadap optimisme penurunan biaya operasional secara berkelanjutan. Hal ini meningkatkan margin keuntungan emiten sektor terkait di tengah tekanan ekonomi makro.",
+      "analisis_saham": "Emiten Aneka Tambang dengan kode saham ANTM mendapatkan sentimen positif setelah sukses mengimplementasikan inovasi Green-Sense Conveyor di UBPE Pongkor yang menghasilkan penghematan biaya hingga Rp966,7 juta. Langkah efisiensi energi ini dinilai mampu memperkuat fundamental keuangan perusahaan dalam jangka panjang dan memberikan nilai tambah bagi pemegang saham."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "Gagal bayar kupon obligasi oleh PT Adhi Karya (Persero) Tbk memberikan sentimen negatif terhadap likuiditas dan kepercayaan investor pada sektor infrastruktur.",
+      "alasan": "Kegagalan emiten karya besar seperti Adhi Karya (ADHI) dalam memenuhi kewajiban pembayaran bunga obligasi menciptakan efek domino berupa krisis kepercayaan dan pengetatan likuiditas perbankan atau wali amanat (seperti Bank Mega) terhadap sektor konstruksi dan infrastruktur. Hal ini akan menekan valuasi saham-saham di sektor infrastruktur secara keseluruhan akibat tingginya risiko gagal bayar (default risk).",
+      "analisis_saham": "ADHI mengalami tekanan jual yang sangat kuat hingga berstatus gagal bayar (default) setelah tidak mampu melunasi bunga obligasi senilai Rp60,82 miliar, yang berdampak pada penetapan status siaga bagi wali amanatnya yaitu MEGA. Kondisi ini membuat prospek fundamental dan pergerakan harga saham ADHI diperkirakan akan tertekan secara signifikan ke zona merah."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini didominasi oleh informasi olahraga internasional, hiburan konser K-Pop, fasilitas sosial, dan bencana banjir lokal yang tidak memiliki kaitan langsung dengan indikator makroekonomi nasional.",
+      "alasan": "Berita-berita yang masuk ke dalam kategori Umum/Makro hari ini sebagian besar bersifat sosial, hiburan, olahraga, dan peristiwa insidentil daerah (seperti banjir di Mukomuko) yang tidak berdampak signifikan terhadap Produk Domestik Bruto (PDB), inflasi, suku bunga, maupun kebijakan fiskal dan moneter. Oleh karena itu, sentimen secara keseluruhan bersifat netral terhadap pergerakan Indeks Harga Saham Gabungan (IHSG) atau sektor makro pada perdagangan berikutnya.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Cerita Beppe Marotta dan Joan Laporta di Balik Batalnya Transfer Lautaro Martinez",
+      "url": "https://bola.kompas.com/read/2026/12/26/21181688/cerita-beppe-marotta-dan-joan-laporta-di-balik-batalnya-transfer-lautaro",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Hasil Aston Villa Vs Leeds United 2-0, Gol Kado Natal dari Gelandang Tamu",
+      "url": "https://bola.kompas.com/read/2026/12/26/21280538/hasil-aston-villa-vs-leeds-united-2-0-gol-kado-natal-dari-gelandang-tamu",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hasil PSS Vs Persija 2-2: Nadeo Blunder, Macan Gagal Juara Paruh Musim",
+      "url": "https://bola.kompas.com/read/2026/12/26/21100718/hasil-pss-vs-persija-2-2-nadeo-blunder-macan-gagal-juara-paruh-musim",
+      "sektor": "Teknologi"
+    },
+    {
+      "judul": "Bank BUMN di Negara Raksasa Ekonomi Berkembang Ini Stop Layani Digital",
+      "url": "https://emitennews.com/news/bank-bumn-di-negara-raksasa-ekonomi-berkembang-ini-stop-layani-digital",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Adhi Karya Kibarkan Bendera Putih, Bank Mega Siaga 1",
+      "url": "https://emitennews.com/news/adhi-karya-kibarkan-bendera-putih-bank-mega-siaga-1",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "BP Cabut, Pengendali ini Makin Agresif Serok Jutaan Saham AKRA",
+      "url": "https://emitennews.com/news/bp-cabut-pengendali-ini-makin-agresif-serok-jutaan-saham-akra",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Ekonomi Tumbuh, Dompet Menyusut",
+      "url": "https://emitennews.com/news/ekonomi-tumbuh-dompet-menyusut",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Ilusi Likuiditas dan Rapor Merah Investasi Ritel 2026",
+      "url": "https://emitennews.com/news/ilusi-likuiditas-dan-rapor-merah-investasi-ritel-2026",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Inovasi Berkelanjutan, ANTM Pongkor Hasilkan Penghematan Signifikan",
+      "url": "https://emitennews.com/news/inovasi-berkelanjutan-antm-pongkor-hasilkan-penghematan-signifikan",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Investasi Seret, Pemerintah Gandeng Ekonom Cari Solusi",
+      "url": "https://emitennews.com/news/investasi-seret-pemerintah-gandeng-ekonom-cari-solusi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Hasil Persijap Vs PSM 1-2: Gol Nenad Lalic Jadi Penentu, Juku Eja Raih Tripoin",
+      "url": "https://bola.kompas.com/read/2026/12/26/20573808/hasil-persijap-vs-psm-1-2-gol-nenad-lalic-jadi-penentu-juku-eja-raih-tripoin",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jejak Konsistensi Emiten Hermanto Tanoko Hadapi Sampah Plastik",
+      "url": "https://emitennews.com/news/jejak-konsistensi-emiten-hermanto-tanoko-hadapi-sampah-plastik",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Ketika Algoritma Mulai Mengawasi Saham Gorengan",
+      "url": "https://emitennews.com/news/ketika-algoritma-mulai-mengawasi-saham-gorengan",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Kopi dan Parfum Aceh Berpotensi Lahirkan Startup Baru",
+      "url": "https://emitennews.com/news/kopi-dan-parfum-aceh-berpotensi-lahirkan-startup-baru",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Lima Resep Memilih Saham ala Lo Kheng Hong, Simak!",
+      "url": "https://emitennews.com/news/lima-resep-memilih-saham-ala-lo-kheng-hong-simak",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Nataru, Penumpang Kereta Api Naik 7,98%, Pesawat Justru Turun",
+      "url": "https://emitennews.com/news/nataru-penumpang-kereta-api-naik-798-pesawat-justru-turun",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pakai AI, MPIX Catat Efisiensi Beban Usaha hingga 40 Persen",
+      "url": "https://emitennews.com/news/pakai-ai-mpix-catat-efisiensi-beban-usaha-hingga-40-persen",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Proyeksi IHSG dan Status Indonesia di 2027",
+      "url": "https://emitennews.com/news/proyeksi-ihsg-dan-status-indonesia-di-2027",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Rupiah Diperkirakan Masih Melemah, Bisa Sentuh Rp18.470!",
+      "url": "https://emitennews.com/news/rupiah-diperkirakan-masih-melemah-bisa-sentuh-rp18470",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Simak Peluang Sektor Unggas di 2027, Menguat?",
+      "url": "https://emitennews.com/news/simak-peluang-sektor-unggas-di-2027-menguat",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Naik 3 Transportasi Umum di Jakarta Cuma Rp 7.250, Simak Skema Tarifnya",
+      "url": "https://megapolitan.kompas.com/read/2026/12/26/21081011/naik-3-transportasi-umum-di-jakarta-cuma-rp-7250-simak-skema-tarifnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "\"Menghirup Udara yang Sama dengan BTS\", Alasan ARMY Tanpa Tiket Tetap ke GBK",
+      "url": "https://megapolitan.kompas.com/read/2026/12/26/21190111/menghirup-udara-yang-sama-dengan-bts-alasan-army-tanpa-tiket-tetap-ke-gbk",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Air Gratis di Matraman Bikin Warga Luar Ikut Berdatangan Bawa Galon",
+      "url": "https://megapolitan.kompas.com/read/2026/12/26/20494691/air-gratis-di-matraman-bikin-warga-luar-ikut-berdatangan-bawa-galon",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Trafik Nataru Diprediksi Naik 14,1%, Operator Telekomunikasi Siaga",
+      "url": "https://emitennews.com/news/trafik-nataru-diprediksi-naik-141-operator-telekomunikasi-siaga",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "TOBA Amankan Kontrak Jumbo, Pasok Sistem Kelistrikan Jawa-Bali",
+      "url": "https://emitennews.com/news/toba-amankan-kontrak-jumbo-pasok-sistem-kelistrikan-jawa-bali",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jakarta Siapkan Tarif Langganan Transportasi, Mulai Rp 200.000 Per Bulan",
+      "url": "https://megapolitan.kompas.com/read/2026/12/26/21403281/jakarta-siapkan-tarif-langganan-transportasi-mulai-rp-200000-per-bulan",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Arus Balik Natal Diprediksi Meningkat 27 Desember, Jasa Marga Siapkan Contraflow",
+      "url": "https://money.kompas.com/read/2026/12/26/211600926/arus-balik-natal-diprediksi-meningkat-27-desember-jasa-marga-siapkan",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Tuntas! CBRE Bayar Utang ke SKRN",
+      "url": "https://emitennews.com/news/tuntas-cbre-bayar-utang-ke-skrn",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "SBY Bicara soal Kekuasaan: Dapatkan dengan Jujur, Tidak Akali Konstitusi",
+      "url": "https://nasional.kompas.com/read/2026/12/26/20585381/sby-bicara-soal-kekuasaan-dapatkan-dengan-jujur-tidak-akali-konstitusi",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Presiden Prabowo Subianto Diskusi dengan 20 Akademisi Bidang Ekonomi di Hambalang",
+      "url": "https://nasional.kompas.com/read/2026/12/26/21371361/presiden-prabowo-subianto-diskusi-dengan-20-akademisi-bidang-ekonomi-di",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tidur dengan Kamar Terang Dikaitkan dengan Risiko Gagal Jantung",
+      "url": "https://lifestyle.kompas.com/read/2026/12/26/210200520/tidur-dengan-kamar-terang-dikaitkan-dengan-risiko-gagal-jantung",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Air Sungai Meluap, Ratusan Rumah Warga di Mukomuko Terdampak Banjir",
+      "url": "https://regional.kompas.com/read/2026/12/26/210008378/air-sungai-meluap-ratusan-rumah-warga-di-mukomuko-terdampak-banjir",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Dihantam Badai, Dua Kapal Nelayan di Mukomuko Bengkulu Karam, 7 Orang Selamat",
+      "url": "https://regional.kompas.com/read/2026/12/26/212924578/dihantam-badai-dua-kapal-nelayan-di-mukomuko-bengkulu-karam-7-orang-selamat",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Terdengar Dentuman, Sinkhole Sedalam 4 Meter Muncul di Gunungkidul",
+      "url": "https://yogyakarta.kompas.com/read/2026/12/26/213730778/terdengar-dentuman-sinkhole-sedalam-4-meter-muncul-di-gunungkidul",
+      "sektor": "Energi"
+    }
+  ]
+}
