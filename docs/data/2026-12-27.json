@@ -1,0 +1,273 @@
+{
+  "tanggal": "2026-12-27",
+  "dibuat_pada": "2026-12-27 22:01 WIB",
+  "jumlah_artikel": 40,
+  "saham_disebut": {
+    "ECII": [
+      "Keuangan (rating 5/7)"
+    ],
+    "LPIN": [
+      "Keuangan (rating 5/7)"
+    ],
+    "SRTG": [
+      "Keuangan (rating 5/7)"
+    ],
+    "GDST": [
+      "Keuangan (rating 5/7)"
+    ],
+    "SMRA": [
+      "Keuangan (rating 5/7)"
+    ],
+    "DGIK": [
+      "Keuangan (rating 5/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "BBRI": [
+      "Teknologi (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pengumuman aksi korporasi pengalihan saham treasuri (ECII), periode cum dividen akhir tahun dengan yield jumbo, serta lonjakan jumlah investor muda di tengah tantangan literasi keuangan.",
+      "alasan": "Sentimen positif datang dari momentum pembagian dividen akhir tahun dengan *yield* menarik (seperti LPIN dan SRTG) yang meningkatkan aktivitas transaksi di pasar, serta tingginya partisipasi investor ritel baru. Meskipun ada tantangan terkait risiko gagal bayar pinjol/paylater pada generasi muda, dinamika aksi korporasi dan likuiditas akhir tahun memberikan dorongan positif bagi sektor keuangan.",
+      "analisis_saham": "Terdapat beberapa saham spesifik yang disebutkan dalam berita, yaitu **ECII** (PT Electronic City Indonesia Tbk) yang mengalami lonjakan harga signifikan (nyaris ARA) akibat rencana pengalihan 119,45 juta saham treasuri, serta **LPIN** dan **SRTG** yang menawarkan *yield* dividen menarik (masing-masing 11,43% dan 8,33%) menjelang tanggal *cum* dividen akhir Desember 2026. Selain itu, **SMRA** mencatatkan aksi akumulasi senyap oleh investor institusi Sulisman Graha sebanyak 9,46 juta saham, dan **DGIK** mengalami perubahan struktur *free float* menyusul masuknya strategis asal Jepang, Tokyu Construction."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Pertumbuhan transaksi digital yang masif, termasuk QRIS dan layanan finansial, didorong oleh tingginya adopsi teknologi pembayaran di tengah tantangan literasi keuangan dan ancaman siber.",
+      "alasan": "Lonjakan volume pembayaran digital seperti QRIS yang tumbuh 38,03% (yoy) menunjukkan fundamental adopsi teknologi finansial yang sangat kuat di masyarakat. Hal ini memberikan sentimen positif bagi emiten di sektor teknologi dan telekomunikasi yang mendukung infrastruktur digital, meskipun ada catatan terkait pengamanan siber dan literasi keuangan.",
+      "analisis_saham": "BBRI disebutkan terkait layanan agen BRILink yang memperluas ekosistem layanan transaksi keuangan digital berbasis keagenan. Sentimen ini memberikan dampak positif bagi penguatan penetrasi digital perbankan dan ekonomi kerakyatan berbasis teknologi yang didukung oleh BBRI."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini tidak memiliki informasi spesifik terkait emiten atau komoditas sektor energi (migas dan batubara).",
+      "alasan": "Karena tidak ada berita makroekonomi maupun korporasi yang berkaitan langsung dengan sektor energi di Bursa Efek Indonesia, pergerakan indeks sektor ini akan cenderung bergerak secara teknikal dan netral.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Masuknya Tokyu Construction asal Jepang sebagai pemegang saham strategis DGIK membawa perubahan komposisi dengan *free float* turun menjadi 7,98%.",
+      "alasan": "Kehadiran investor strategis asing asal Jepang di sektor konstruksi memberikan sentimen positif terhadap kepercayaan investor terhadap fundamental emiten infrastruktur dan konstruksi domestik. Hal ini juga berpotensi membuka jalan bagi transfer teknologi dan proyek kolaborasi baru di masa mendatang.",
+      "analisis_saham": "Masuknya Tokyu Construction Co., Ltd. sebagai pemegang saham strategis di PT Nusa Konstruksi Enjiniring Tbk (DGIK) memperkuat struktur permodalan dan kredibilitas perseroan di mata industri, meskipun porsi *free float* menyusut menjadi 7,98%. Secara fundamental, aksi korporasi ini dinilai sebagai katalis positif untuk prospek jangka panjang emiten."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita hari ini didominasi oleh hasil pertandingan sepak bola, konser musik, peluncuran produk kecantikan, dan bencana alam lokal yang tidak berdampak langsung pada fundamental ekonomi makro nasional.",
+      "alasan": "Kumpulan berita yang ada sebagian besar bersifat sosial, hiburan, gaya hidup, dan peristiwa bencana alam regional yang cakupannya terbatas. Faktor-faktor ini tidak memiliki korelasi signifikan yang dapat menggerakkan indeks makroekonomi atau sentimen pasar saham secara keseluruhan di Bursa Efek Indonesia pada keesokan harinya.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Hasil Persib Vs PSIM 0-0, Maung Bandung Naik ke Peringkat Empat",
+      "url": "https://bola.kompas.com/read/2026/12/27/20581218/hasil-persib-vs-psim-0-0-maung-bandung-naik-ke-peringkat-empat",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Diduga Dipicu Korek Api Meledak, Gudang Plastik di Rancaekek Terbakar",
+      "url": "https://bandung.kompas.com/read/2026/12/27/211515578/diduga-dipicu-korek-api-meledak-gudang-plastik-di-rancaekek-terbakar",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Emiten Tomy Winata (ECII) Nyaris ARA Berulang Usai Umumkan Aksi Baru!",
+      "url": "https://emitennews.com/news/emiten-tomy-winata-ecii-nyaris-ara-berulang-usai-umumkan-aksi-baru",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "BBRI, BMRI, & 5 Saham Ini Cum Dividen di Akhir Tahun, Ada Yield Jumbo!",
+      "url": "https://emitennews.com/news/bbri-bmri-5-saham-ini-cum-dividen-di-akhir-tahun-ada-yield-jumbo",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Coretax 2027 dan Hak Wajib Pajak atas Kepastian Waktu",
+      "url": "https://emitennews.com/news/coretax-2027-dan-hak-wajib-pajak-atas-kepastian-waktu",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Aksi Borong Berlanjut, Sulisman Akumulasi Senyap 9,46 Juta Saham SMRA",
+      "url": "https://emitennews.com/news/aksi-borong-berlanjut-sulisman-akumulasi-senyap-946-juta-saham-smra",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "EUDR Berpeluang Beri Premi CPO Hingga USD108 per Ton",
+      "url": "https://emitennews.com/news/eudr-berpeluang-beri-premi-cpo-hingga-usd108-per-ton",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Free Float DGIK Melorot ke 7,98% Usai Jepang Masuk, Ini Kabar Baiknya",
+      "url": "https://emitennews.com/news/free-float-dgik-melorot-ke-798-usai-jepang-masuk-ini-kabar-baiknya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Generasi yang Berinvestasi Sambil Berutang",
+      "url": "https://emitennews.com/news/generasi-yang-berinvestasi-sambil-berutang",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Libur Natal, Prabowo Serap Masukan 20 Ekonom di Hambalang",
+      "url": "https://emitennews.com/news/libur-natal-prabowo-serap-masukan-20-ekonom-di-hambalang",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Jakarta Satukan Tarif MRT, LRT dan Transjakarta, Maksimal Rp10.000",
+      "url": "https://emitennews.com/news/jakarta-satukan-tarif-mrt-lrt-dan-transjakarta-maksimal-rp10000",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Indonesia Jangan Menjadi Pasar Uang Digital Dunia",
+      "url": "https://emitennews.com/news/indonesia-jangan-menjadi-pasar-uang-digital-dunia",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Momentum Koreksi, Pengendali Senyap Borong 1,76% Saham SMLE",
+      "url": "https://emitennews.com/news/momentum-koreksi-pengendali-smle-senyap-borong-176-saham-perusahaan",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kendaraan Keluar Jakarta Naik 16,7%, Arus Balik Mengintai",
+      "url": "https://emitennews.com/news/kendaraan-keluar-jakarta-naik-167-arus-balik-mengintai",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Dokter Ungkap 5 Kebiasaan yang Bisa Merusak Gigi, Termasuk Kebiasaan Minum Manis",
+      "url": "https://health.kompas.com/read/26L27212853868/dokter-ungkap-5-kebiasaan-yang-bisa-merusak-gigi-termasuk-kebiasaan-minum-manis",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Romantisme Ibu-Anak dari Bandung Nonton Konser BTS",
+      "url": "https://entertainment.kompas.com/read/2026/12/27/210105166/romantisme-ibu-anak-dari-bandung-nonton-konser-bts",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kenapa Ada Anak Kesulitan Belajar Matematika? Studi Ungkap Penyebabnya",
+      "url": "https://lifestyle.kompas.com/read/2026/12/27/205611820/kenapa-ada-anak-kesulitan-belajar-matematika-studi-ungkap-penyebabnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Destinasi Beauty Luxury Baru di Jakarta, Hadirkan Parfum Eksklusif hingga Skincare Premium",
+      "url": "https://lifestyle.kompas.com/read/2026/12/27/211500320/destinasi-beauty-luxury-baru-di-jakarta-hadirkan-parfum-eksklusif-hingga",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pemegang Obligasi WIKA Setuju Skema Baru, Rapat 30/12 Jadi Penentu",
+      "url": "https://emitennews.com/news/pemegang-obligasi-wika-setuju-skema-baru-rapat-3012-jadi-penentu",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pencairan Dividen Lima Emiten Menanti di Akhir Tahun, Ada UNVR–GEMS",
+      "url": "https://emitennews.com/news/pencairan-dividen-lima-emiten-menanti-di-akhir-tahun-ada-unvrgems",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tarif Transjabodetabek Naik Jadi Rp 10.000, Pemprov DKI Ungkap Biaya Riil per Penumpang",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21053091/tarif-transjabodetabek-naik-jadi-rp-10000-pemprov-dki-ungkap-biaya-riil",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "QRIS Menggila, Pembayaran Digital Tembus 6,47 Miliar Transaksi",
+      "url": "https://emitennews.com/news/qris-menggila-pembayaran-digital-tembus-647-miliar-transaksi",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "ROCK Ganti Direktur Utama, Mudono Gantikan Po Wiwiek Purnomo",
+      "url": "https://emitennews.com/news/rock-ganti-direktur-utama-mudono-gantikan-po-wiwiek-purnomo",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Tipu 79 Orang lewat Tiket Konser BTS, Perempuan Ini Diduga Pakai Rp 858 Juta untuk DP Rumah",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21134561/tipu-79-orang-lewat-tiket-konser-bts-perempuan-ini-diduga-pakai-rp-858",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "\"Harusnya Kita di Sana\" Cerita Renisa dan Mirna yang Cuma Bisa Dengar BTS dari Luar Stadion GBK",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21173311/harusnya-kita-di-sana-cerita-renisa-dan-mirna-yang-cuma-bisa-dengar-bts",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Gagal Dapat Tiket Konser BTS, ARMY Rela Bernyanyi dari Balik Pagar Stadion GBK",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/20521321/gagal-dapat-tiket-konser-bts-army-rela-bernyanyi-dari-balik-pagar-stadion",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Calo WNA Getok Tiket VIP BTS Rp 7 Juta, Penggemar: Gila Aja, Konser Udah Setengah Jalan",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21210331/calo-wna-getok-tiket-vip-bts-rp-7-juta-penggemar-gila-aja-konser-udah",
+      "sektor": "Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "3 Terlapor Diduga Tipu 118 Pembeli Tiket Konser BTS, Kerugian Capai Rp 1,52 Miliar",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21004571/3-terlapor-diduga-tipu-118-pembeli-tiket-konser-bts-kerugian-capai-rp-152",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Jelang Bubaran Konser BTS Hari Kedua, Ojol Berebut Penumpang di Kawasan GBK",
+      "url": "https://megapolitan.kompas.com/read/2026/12/27/21233571/jelang-bubaran-konser-bts-hari-kedua-ojol-berebut-penumpang-di-kawasan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Cerita Marissa Tak Sempat Selamatkan Neneknya saat Tanah Longsor Seret Rumah di Palopo",
+      "url": "https://regional.kompas.com/read/2026/12/27/205557978/cerita-marissa-tak-sempat-selamatkan-neneknya-saat-tanah-longsor-seret",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Ratusan Rumah di Parigi Moutong Terdampak Banjir, Perbaikan Tanggul Jadi Kebutuhan Mendesak",
+      "url": "https://regional.kompas.com/read/2026/12/27/210412778/ratusan-rumah-di-parigi-moutong-terdampak-banjir-perbaikan-tanggul-jadi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polisi Selidiki Kematian Bocah 9 Tahun Usai Diduga Dibully di Kediri",
+      "url": "https://surabaya.kompas.com/read/2026/12/27/214840978/polisi-selidiki-kematian-bocah-9-tahun-usai-diduga-dibully-di-kediri",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Ruang Kontrol CCTV Terdampak Kebakaran Gedung Lama DPR Papua, Data dan Arsip Dipastikan Aman",
+      "url": "https://regional.kompas.com/read/2026/12/27/205001878/ruang-kontrol-cctv-terdampak-kebakaran-gedung-lama-dpr-papua-data-dan-arsip",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Raup Cuan Jasa Penitipan Barang hingga Rias Wajah di Konser BTS",
+      "url": "https://www.cnnindonesia.com/hiburan/20261227212118-227-1443442/raup-cuan-jasa-penitipan-barang-hingga-rias-wajah-di-konser-bts",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Cerita Fitriani Kelola Empat Outlet BRILink Agen Bermodal Rp2 Juta",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227203347-625-1443434/cerita-fitriani-kelola-empat-outlet-brilink-agen-bermodal-rp2-juta",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Berdayakan UMKM, BRI Dukung Acuksae Bawa Wastra Nusantara ke AS",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227201349-625-1443430/berdayakan-umkm-bri-dukung-acuksae-bawa-wastra-nusantara-ke-as",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Flash Charging BYD Tersedia di KM 57 Tol Jakarta - Cikampek",
+      "url": "https://www.cnnindonesia.com/otomotif/20261227153325-603-1443351/flash-charging-byd-tersedia-di-km-57-tol-jakarta-cikampek",
+      "sektor": "Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Amran Tunjuk Eks Mendes Eko Putro Jadi Plt Setwapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261227204313-32-1443436/amran-tunjuk-eks-mendes-eko-putro-jadi-plt-setwapres",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Hasil Super League: Kolektivitas Melemah, Persib Ditahan PSIM",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227202034-142-1443431/hasil-super-league-kolektivitas-melemah-persib-ditahan-psim",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Klasemen Super League usai PSIM Tahan Persib: Maung Naik 1 Tangga",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227211816-142-1443440/klasemen-super-league-usai-psim-tahan-persib-maung-naik-1-tangga",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
