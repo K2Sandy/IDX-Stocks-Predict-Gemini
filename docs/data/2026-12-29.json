@@ -1,0 +1,288 @@
+{
+  "tanggal": "2026-12-29",
+  "dibuat_pada": "2026-12-29 23:13 WIB",
+  "jumlah_artikel": 45,
+  "saham_disebut": {
+    "MCOL": [
+      "Teknologi (rating 4/7)"
+    ],
+    "BBYB": [
+      "Teknologi (rating 4/7)"
+    ],
+    "PALM": [
+      "Energi (rating 4/7)"
+    ],
+    "HUMI": [
+      "Energi (rating 4/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "Tekanan makroekonomi, regulasi baru, dan pelemahan IHSG ke level 5.120 memicu sentimen negatif di pasar keuangan.",
+      "alasan": "Pergerakan IHSG yang anjlok tajam sebesar 1,03% mendekati akhir tahun 2026 serta sentimen pengetatan regulasi dan pelemahan daya beli masyarakat menciptakan tekanan sistemik terhadap likuiditas dan kepercayaan investor di sektor keuangan. Kondisi ini diperberat oleh isu reklasifikasi pasar Indonesia oleh MSCI yang menambah volatilitas pasar secara keseluruhan.",
+      "analisis_saham": "Meskipun terdapat beberapa emiten non-keuangan seperti BYAN, AADI, ITMG, PTBA, PALM, HUMI, CNMA, dan PMJS yang diberitakan melakukan aksi korporasi atau terkena sentimen sektoral masing-masing, tidak ada perusahaan atau kode saham dari sektor keuangan murni yang disebutkan secara spesifik dalam kumpulan berita hari ini."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Peluncuran inovasi AI dalam platform trading, restrukturisasi bisnis digital anak usaha MCOL, serta pergantian kepemimpinan baru di bank digital BBYB mewarnai dinamika sektor teknologi dan digital.",
+      "alasan": "Sentimen yang masuk ke sektor teknologi dan digital bersifat beragam dan bercampur dengan sektor lain seperti ritel dan perbankan digital. Meskipun ada inovasi teknologi seperti AI pada platform sekuritas (IPOT) dan aksi korporasi emiten, faktor eksternal seperti daya beli masyarakat dan berita umum membuat arah pergerakan indeks teknologi cenderung bervariasi tanpa tren makro yang dominan satu arah.",
+      "analisis_saham": "MCOL mendirikan perusahaan patungan di bidang pengolahan data dan infrastruktur teknologi (MPD), yang berpotensi memperkuat ekosistem digital dan operasional jangka panjang emiten tersebut. Sementara itu, BBYB mendapat kepemimpinan baru di bawah Dirut Christian Lesmana yang menyiapkan lima agenda utama menyongsong 2027 pasca restu OJK, memberikan katalis positif untuk perbaikan fundamental bank digital tersebut."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pelunasan obligasi oleh Bukit Makmur Mandiri Utama dan aksi korporasi emiten pendukung logistik energi HUMI menunjukkan likuiditas yang terjaga di sektor terkait.",
+      "alasan": "Berita terkait sektor energi dan pendukungnya hari ini didominasi oleh aksi korporasi yang bersifat spesifik emiten seperti pelunasan utang dan ekspansi armada, tanpa adanya sentimen makro yang secara serentak mendongkrak atau menekan seluruh emiten energi. Oleh karena itu, arah pergerakan sektor energi cenderung bervariasi (mixed) dengan sentimen netral secara keseluruhan.",
+      "analisis_saham": "PALM (PT Provident Investasi Bersama Tbk) dan HUMI (PT Humpuss Maritim Internasional Tbk) disebutkan dalam berita. Pelunasan obligasi oleh Provident memberikan sentimen positif karena menunjukkan kesehatan likuiditas, sementara pembelian kapal baru oleh anak usaha HUMI memperkuat fundamental ekspansi jangka panjang perusahaan di lini logistik energi."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Progres pembangunan infrastruktur jalan dan perluasan sektor pendukung logistik menunjukkan kemajuan positif menjelang awal tahun 2027.",
+      "alasan": "Berita mengenai percepatan penyelesaian proyek infrastruktur publik seperti pelebaran jalan Simpang Parung Bingung di Depok memberikan katalis positif bagi efisiensi logistik dan mobilitas. Hal ini memperkuat optimisme terhadap pertumbuhan sektor infrastruktur secara keseluruhan di awal tahun mendatang.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Berita makro hari ini didominasi oleh isu lokal perkotaan seperti wacana pembebasan tarif parkir ojol di Medan, peningkatan minat konser internasional di Jakarta, dan perpindahan peran legenda bulu tangkis Indonesia di Malaysia.",
+      "alasan": "Kumpulan berita yang ada lebih banyak membahas dinamika sosial, kebijakan daerah terkait ojol, dan hiburan (lifestyle/entertainment) ketimbang indikator makroekonomi utama seperti inflasi, suku bunga, atau data pertumbuhan PDB yang biasa menggerakkan IHSG secara signifikan. Oleh karena itu, sentimen secara keseluruhan tidak memberikan dorongan yang kuat bagi pergerakan indeks sektoral maupun makro secara makroekonomis.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "BYAN hingga AADI Berguguran, Efek Aturan Tambahan Setoran Tambang?",
+      "url": "https://emitennews.com/news/byan-hingga-aadi-berguguran-efek-aturan-tambahan-setoran-tambang",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Bukit Makmur dan Provident Lunasi Obligasi Rp300 Miliar",
+      "url": "https://emitennews.com/news/bukit-makmur-dan-provident-lunasi-obligasi-rp300-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dukung Anak Usaha, HUMI Beli Kapal Baru Senilai Rp129 Miliar",
+      "url": "https://emitennews.com/news/dukung-anak-usaha-humi-beli-kapal-baru-senilai-rp129-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Diburu Tenggat Free Float, CNMA Opsi Right Issue di Tengah Saham Lesu",
+      "url": "https://emitennews.com/news/diburu-tenggat-free-float-cnma-opsi-rights-issue-di-tengah-saham-lesu",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Catat! Ini Tanggal Penting Indeks Review MSCI di 2027",
+      "url": "https://emitennews.com/news/catat-ini-tanggal-penting-indeks-review-msci-di-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Di Balik Polemik Kopdes, Agrinas Sumbang 25% Penjualan PMJS",
+      "url": "https://emitennews.com/news/di-balik-polemik-kopdes-agrinas-sumbang-25-penjualan-pmjs",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "IHSG Anjlok 1,03% Jelang Tutup 2026, Sempat Tinggalkan Level 5.100",
+      "url": "https://emitennews.com/news/ihsg-anjlok-103-jelang-tutup-2026-sempat-tinggalkan-level-5100",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "IHSG Sesi I Jeblok 1,61%, Investor Asing Justru Berebut Saham-Saham RI",
+      "url": "https://emitennews.com/news/ihsg-sesi-i-jeblok-161-investor-asing-justru-berebut-saham-saham-ri",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "INAI inChart for inScript, Bikin Indikator Trading Tanpa Coding",
+      "url": "https://emitennews.com/news/inai-inchart-for-inscript-bikin-indikator-trading-tanpa-coding",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Lotte Chemical Titan (FPNI) Resmi Tutup Anak Usaha Berstatus Dormant",
+      "url": "https://emitennews.com/news/lotte-chemical-titan-fpni-resmi-tutup-anak-usaha-berstatus-dormant",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "INOV Jual Saham Urecel Rp260M, Tak Sejalan Bisnis Inti & Nihil Dividen",
+      "url": "https://emitennews.com/news/inov-jual-saham-urecel-rp260m-tak-sejalan-bisnis-inti-nihil-dividen",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "KISI Rilis Enam Waran Terstruktur Baru di Januari 2027",
+      "url": "https://emitennews.com/news/kisi-rilis-enam-waran-terstruktur-baru-di-januari-2027",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Masuki 2027, Emiten Hermanto Tanoko Optimistis Tumbuh Positif",
+      "url": "https://emitennews.com/news/masuki-2027-emiten-hermanto-tanoko-optimistis-tumbuh-positif",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "MEJA Mau Jadi Holding Company, Suntik 45% Saham TCP Via Rights Issue",
+      "url": "https://emitennews.com/news/meja-mau-jadi-holding-company-suntik-45-saham-tcp-via-rights-issue",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Perkuat Operasional, Anak Usaha MCOL Dirikan Perusahaan Olahan Data",
+      "url": "https://emitennews.com/news/perkuat-operasional-anak-usaha-mcol-dirikan-perusahaan-olahan-data",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Rights Issue Tuntas, FASW Justru Catat Free Float Turun",
+      "url": "https://emitennews.com/news/rights-issue-tuntas-fasw-justru-catat-free-float-turun",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Saham Tambang Rontok Imbas PMK 95/2026, IHSG Tertekan 1,78% ke 5.081",
+      "url": "https://emitennews.com/news/saham-tambang-rontok-imbas-pmk-952026-ihsg-tertekan-178-ke-5081",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Satgas PKH Pastikan Kuasai Kembali 7,06 Juta Hektare Kawasan Hutan",
+      "url": "https://emitennews.com/news/satgas-pkh-pastikan-kuasai-kembali-706-juta-hektare-kawasan-hutan",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Sejarah Baru Subsidi Perumahan Untuk Kelas Menengah, Mari Cek Infonya",
+      "url": "https://emitennews.com/news/sejarah-baru-subsidi-perumahan-untuk-kelas-menengah-mari-cek-infonya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Sepekan Usai Terbit, Sukuk Rp26 Triliun Hadapi Kenaikan BI Rate",
+      "url": "https://emitennews.com/news/sepekan-usai-terbit-sukuk-rp26-triliun-hadapi-kenaikan-bi-rate",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Begini Langkah CINEMA XXI (CNMA) Sikapi Lemahnya Daya Beli Masyarakat",
+      "url": "https://emitennews.com/news/sikapi-daya-beli-lemah-cinema-xxi-cnma-selektif-ekspansi-bioskop",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Songsong 2027, Dirut Baru Bank Neo (BBYB) Ini Siapkan 5 Agenda Utama",
+      "url": "https://emitennews.com/news/songsong-2027-dirut-baru-bank-neo-bbyb-ini-siapkan-5-agenda-utama",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Seluruh Sektor Seret IHSG Sesi I (29/12) Jeblok ke Bawah Level 5.100",
+      "url": "https://emitennews.com/news/seluruh-sektor-seret-ihsg-sesi-i-2912-jeblok-ke-bawah-level-5100",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Tambah Kapal, Emiten Tommy Soeharto (HUMI) Kejar Target USD174 Juta",
+      "url": "https://emitennews.com/news/tambah-kapal-emiten-tommy-soeharto-humi-kejar-target-usd174-juta",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Impor Bawang Putih Asal China Melebihi Kuota, Polisi Dalami 2 Importir",
+      "url": "https://megapolitan.kompas.com/read/2026/12/29/22135731/impor-bawang-putih-asal-china-melebihi-kuota-polisi-dalami-2-importir",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Sopir Ojol di Medan Minta Tarif Parkir Dibebaskan, Walkot: Kita Cari Mekanismenya",
+      "url": "https://medan.kompas.com/read/2026/12/29/221746378/sopir-ojol-di-medan-minta-tarif-parkir-dibebaskan-walkot-kita-cari",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hebohnya Daycare Bapak-bapak Penunggu Pasangan Konser: Tak Mau Kalah Teriakkan Fanchant BTS",
+      "url": "https://megapolitan.kompas.com/read/2026/12/29/22220571/hebohnya-daycare-bapak-bapak-penunggu-pasangan-konser-tak-mau-kalah",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Perjuangan ARMY Pulang Konser BTS di GBK: Susah Dapat Ojol, Jalan Kaki hingga Stasiun dan Halte",
+      "url": "https://megapolitan.kompas.com/read/2026/12/29/22462501/perjuangan-army-pulang-konser-bts-di-gbk-susah-dapat-ojol-jalan-kaki",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Progres 95 Persen, Simpang Parung Bingung Depok Ditargetkan Rampung Awal 2027",
+      "url": "https://megapolitan.kompas.com/read/2026/12/29/22382231/progres-95-persen-simpang-parung-bingung-depok-ditargetkan-rampung-awal",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Timsel Buka Pendaftaran Calon Anggota KPU-Bawaslu Mulai 31 Desember",
+      "url": "https://emitennews.com/news/timsel-buka-pendaftaran-calon-anggota-kpu-bawaslu-mulai-31-desember",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Bantu Warga Rayakan Natal, Freeport Kerahkan Bus dan Helikopter Kargo",
+      "url": "https://money.kompas.com/read/2026/12/29/223706426/bantu-warga-rayakan-natal-freeport-kerahkan-bus-dan-helikopter-kargo",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "SMGR Merger 7 Anak Usaha, Laba Diproyeksikan Bertambah Rp 98 Miliar",
+      "url": "https://money.kompas.com/read/2026/12/29/223144126/smgr-merger-7-anak-usaha-laba-diproyeksikan-bertambah-rp-98-miliar",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "TOBA Ungkap Transaksi SGD62,5 Juta oleh Dua Anak Usaha di Singapura",
+      "url": "https://emitennews.com/news/toba-ungkap-transaksi-sgd625-juta-oleh-dua-anak-usaha-di-singapura",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "VICI Jajaki Akuisisi Secret Garden, Perkuat Portofolio Merek Premium",
+      "url": "https://emitennews.com/news/vici-jajaki-akuisisi-secret-garden-perkuat-portofolio-merek-premium",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "WIKA Fix Angkat Kaki dari Bandara Hang Nadim, Saham Pindah ke API-IIAC",
+      "url": "https://emitennews.com/news/wika-fix-angkat-kaki-dari-bandara-hang-nadim-saham-pindah-ke-api-iiac",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Polresta Banyuwangi Ungkap Dugaan TPPO Modus Kerja Luar Negeri, Kerugian Korban Tembus Rp1 M",
+      "url": "https://regional.kompas.com/read/2026/12/29/220841678/polresta-banyuwangi-ungkap-dugaan-tppo-modus-kerja-luar-negeri-kerugian",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Cerita Nur Fidin, Pasrah dan Bimbang saat Kerusuhan Wamena Pecah",
+      "url": "https://regional.kompas.com/read/2026/12/29/221941378/cerita-nur-fidin-pasrah-dan-bimbang-saat-kerusuhan-wamena-pecah",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Kapal Penyeberangan Tenggelam di Sungai Kuantan Riau, 8 Penumpang Belum Ditemukan",
+      "url": "https://regional.kompas.com/read/2026/12/29/223335378/kapal-penyeberangan-tenggelam-di-sungai-kuantan-riau-8-penumpang-belum",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Hasil Tes Urine, Darah, dan Rambut Lima Taruna Akpol Negatif Narkoba",
+      "url": "https://regional.kompas.com/read/2026/12/29/223024378/hasil-tes-urine-darah-dan-rambut-lima-taruna-akpol-negatif-narkoba",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Sedang Panen Rambutan, Pasutri Lansia di Jepara Meninggal Dunia Tersambar Petir",
+      "url": "https://regional.kompas.com/read/2026/12/29/225302878/sedang-panen-rambutan-pasutri-lansia-di-jepara-meninggal-dunia-tersambar",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Pramono: Pesohor Dunia Ingin Tampil di Jakarta, Rebutan Pakai GBK-JIS",
+      "url": "https://www.cnnindonesia.com/nasional/20261229215830-20-1444252/pramono-pesohor-dunia-ingin-tampil-di-jakarta-rebutan-pakai-gbk-jis",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Legenda Indonesia Jadi Harapan Bulu Tangkis Malaysia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261229161624-170-1444122/legenda-indonesia-jadi-harapan-bulu-tangkis-malaysia",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pelatih Borneo Jawab Rumor Juan Villa Didekati Persija dan Persib",
+      "url": "https://www.cnnindonesia.com/olahraga/20261229221947-142-1444256/pelatih-borneo-jawab-rumor-juan-villa-didekati-persija-dan-persib",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Aaron Taylor-Johnson Masih Pulihkan Diri dari Trauma Main di Werwulf",
+      "url": "https://www.cnnindonesia.com/hiburan/20261229191524-220-1444198/aaron-taylor-johnson-masih-pulihkan-diri-dari-trauma-main-di-werwulf",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Hadapi Lonjakan Wisatawan Nataru, 1.000 Orang Serentak Bersihkan 6 Pantai Kulon Progo",
+      "url": "https://yogyakarta.kompas.com/read/2026/12/29/225048278/hadapi-lonjakan-wisatawan-nataru-1000-orang-serentak-bersihkan-6-pantai",
+      "sektor": "Keuangan, Energi"
+    }
+  ]
+}
