@@ -1,0 +1,300 @@
+{
+  "tanggal": "2026-12-30",
+  "dibuat_pada": "2026-12-30 22:46 WIB",
+  "jumlah_artikel": 47,
+  "saham_disebut": {
+    "DSSA": [
+      "Keuangan (rating 4/7)"
+    ],
+    "CDIA": [
+      "Energi (rating 4/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "TPIA": [
+      "Energi (rating 4/7)",
+      "Infrastruktur (rating 5/7)"
+    ],
+    "KIJA": [
+      "Infrastruktur (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penegakan hukum yang tegas oleh Bareskrim terhadap kasus manipulasi saham dan reksa dana memperkuat transparansi pasar modal.",
+      "alasan": "Di satu sisi, klaim BEI mengenai transparansi pasar meningkatkan kepercayaan investor jangka panjang. Namun, pengungkapan kasus hukum besar di sektor keuangan menciptakan sentimen campuran yang bersifat konsolidatif bagi pergerakan indeks sektor keuangan secara keseluruhan.",
+      "analisis_saham": "Bareskrim Polri menetapkan 18 tersangka dalam kasus manipulasi perdagangan saham PT Dian Swastatika Sentosa Tbk (DSSA) serta 3 tersangka dalam kasus PT Minna Padi Aset Manajemen (MPAM). Kasus hukum ini dapat memberikan tekanan jangka pendek pada volatilitas saham DSSA akibat sentimen negatif penegakan hukum, meskipun di sisi lain menunjukkan pembersihan pasar dari praktik manipulatif."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "BEI dan KSEI menggandeng Nasdaq untuk menerapkan sistem pengawasan transaksi berbasis AI guna mencegah praktik goreng saham dan meningkatkan integritas pasar.",
+      "alasan": "Penerapan teknologi kecerdasan buatan (AI) oleh bursa menunjukkan adopsi teknologi tinggi yang positif untuk infrastruktur pasar, namun berita ini bersifat makro/regulasi dan belum berdampak langsung secara finansial pada emiten di sektor teknologi itu sendiri. Sentimen ini lebih mengarah pada penguatan tata kelola pasar secara keseluruhan ketimbang kinerja operasional saham teknologi.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penguatan portofolio infrastruktur air oleh anak usaha CDIA melalui proyek revitalisasi dan pembangunan instalasi pengolahan air di Jakarta.",
+      "alasan": "Pemberitaan hari ini terkait sektor energi dan infrastruktur pendukungnya relatif terbatas dan tidak memberikan sentimen makro yang kuat secara langsung bagi keseluruhan emiten energi konvensional maupun terbarukan di BEI. Mayoritas berita didominasi oleh isu makroekonomi umum, ritel, serta aksi korporasi non-energi murni, sehingga arah pergerakan sektor ini cenderung netral.",
+      "analisis_saham": "Terdapat penyebutan emiten PT Chandra Daya Investasi Tbk (CDIA) dan PT Chandra Asri Pacific Tbk (TPIA). CDIA memperkuat portofolio infrastruktur air melalui proyek air bersih di Jakarta, yang memberikan sentimen positif bagi ekspansi bisnis non-petrokimianya, sementara TPIA mencatatkan transaksi saham besar oleh Prajogo Pangestu senilai Rp16,6 triliun yang mencerminkan keyakinan kuat investor jangka panjang terhadap fundamental perusahaan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penguatan sektor infrastruktur didorong oleh ekspansi proyek air bersih konsorsium CDIA dan langkah strategis divestasi aset energi Jababeka (KIJA).",
+      "alasan": "Sentimen positif mengalir ke sektor infrastruktur berkat dimulainya proyek strategis air bersih di Jakarta oleh anak usaha CDIA yang didukung pemerintah daerah, serta langkah restrukturisasi portofolio dan divestasi saham LNG oleh Jababeka (KIJA) yang mendatangkan profitabilitas. Meskipun ada catatan makro mengenai realisasi investasi nasional yang masih rendah, aktivitas korporasi yang proaktif di sektor ini memberikan dorongan optimisme bagi para investor.",
+      "analisis_saham": "PT Chandra Daya Investasi Tbk (CDIA) mendapatkan sentimen positif dari keikutsertaannya menggarap proyek vital air bersih di Jakarta (IPA Condet dan Semanan) yang memperkuat portofolio bisnis infrastrukturnya. Sementara itu, PT Kawasan Industri Jababeka Tbk (KIJA) mendapat sentimen positif karena rencana divestasi saham PT Likuid Nusantara Gas berpotensi mendatangkan laba penjualan investasi sekitar Rp22,76 miliar yang mengoptimalkan aset perseroan. Di sisi lain, PT Chandra Asri Pacific Tbk (TPIA) juga disorot melalui aksi korporasi Prajogo Pangestu yang memperkuat kepemilikan saham hingga 20% lewat kucuran kredit Bangkok Bank, mencerminkan kepercayaan jangka panjang investor besar."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kumpulan berita hari ini didominasi oleh topik kesehatan, persiapan perayaan Tahun Baru di Jakarta, dan berita olahraga sepak bola tanpa adanya indikator makroekonomi yang signifikan.",
+      "alasan": "Berita-berita yang tersedia bersifat non-finansial dan tidak berkaitan dengan kebijakan fiskal, moneter, data pertumbuhan ekonomi, atau sentimen pasar modal secara makro. Oleh karena itu, tidak ada katalis kuat yang dapat menggerakkan Indeks Harga Saham Gabungan (IHSG) maupun sektor umum secara keseluruhan.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "289 Lokasi Keramaian di Bali Jadi Fokus Pengamanan Malam Tahun Baru 2027, Badung Terbanyak",
+      "url": "https://denpasar.kompas.com/read/2026/12/30/222834378/289-lokasi-keramaian-di-bali-jadi-fokus-pengamanan-malam-tahun-baru-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pasar Laladon Bogor Bakal Disulap Jadi Pasar Tematik Sparepart Kendaraan, 75 Pedagang Sudah Isi Kios",
+      "url": "https://bandung.kompas.com/read/2026/12/30/215959278/pasar-laladon-bogor-bakal-disulap-jadi-pasar-tematik-sparepart-kendaraan-75",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Anak Usaha CDIA Garap Proyek Air Jakarta Kapasitas 1.200 Liter/Detik",
+      "url": "https://emitennews.com/news/anak-usaha-cdia-garap-proyek-air-jakarta-kapasitas-1200-literdetik",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bareskrim Tetapkan 18 Tersangka Manipulasi Saham DSSA, 3 Buron!",
+      "url": "https://emitennews.com/news/bareskrim-tetapkan-18-tersangka-manipulasi-saham-dssa-3-buron",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "BEI: Indonesia Pasar Paling Transparan di Dunia",
+      "url": "https://emitennews.com/news/bei-indonesia-pasar-paling-transparan-di-dunia",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Sebanyak 21 Orang Tersangka di Kasus MPAM dan DSSA, Siapa Saja?",
+      "url": "https://emitennews.com/news/21-orang-tersangka-di-kasus-mpam-dan-dssa-siapa",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Borong Saham TPIA Rp16,6T, Prajogo Pangestu Raih Kredit Bangkok Bank",
+      "url": "https://emitennews.com/news/borong-saham-tpia-rp166t-prajogo-pangestu-raih-kredit-bangkok-bank",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Bos Emiten Beras (HOKI) & Ritel (AMRT) Beberkan Kisruh Beras Nasional",
+      "url": "https://emitennews.com/news/bos-emiten-ritel-amrt-beras-hoki-beberkan-kisruh-beras-nasional",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Efek Batas Biaya Tambang 50% pada 4 Emiten Batu Bara",
+      "url": "https://emitennews.com/news/efek-batas-biaya-tambang-50-pada-4-emiten-batu-bara",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Fokus BEI Tahun 2027, Prioritaskan 3 Hal",
+      "url": "https://emitennews.com/news/fokus-bei-di-tahun-2027-prioritaskan-3-hal",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Gaet Nasdaq, BEI–KSEI Sosialisasikan AI Cegah Goreng Saham ke 92 Pihak",
+      "url": "https://emitennews.com/news/gaet-nasdaq-beiksei-sosialisasikan-ai-cegah-goreng-saham-ke-92-pihak",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "IHSG Sesi I (30/12) Berbalik Naik 0,52% ke 5.147, Asing Net Buy Rp263M",
+      "url": "https://emitennews.com/news/ihsg-sesi-i-3012-berbalik-naik-052-ke-5147-asing-net-buy-rp263m",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "IHSG Tutup 2026 Melesat, Big Banks Jadi Magnet Transaksi, BBNI Anjlok",
+      "url": "https://emitennews.com/news/ihsg-tutup-2026-melesat-big-banks-jadi-magnet-transaksi-bbni-anjlok",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Gandeng BP Tapera, BTN Siap Akselerasi Penyaluran FLPP 2027",
+      "url": "https://emitennews.com/news/gandeng-bp-tapera-btn-siap-akselerasi-penyaluran-flpp-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jababeka (KIJA) Lepas 59,99% Saham LNG, Bakal Raup Laba Rp22,76 Miliar",
+      "url": "https://emitennews.com/news/jababeka-kija-lepas-5999-saham-lng-bakal-raup-laba-rp2276-miliar",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Jaga Kepentingan Ekspor, Indonesia-AS Sepakati Batas Tarif Tambahan",
+      "url": "https://emitennews.com/news/jaga-kepentingan-ekspor-indonesia-as-sepakati-batas-tarif-tambahan",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Jejak Uang Skandal DSSA, dari Group Kapten Soju ke 11 Perusahaan BVI",
+      "url": "https://emitennews.com/news/jejak-uang-skandal-dssa-dari-group-kapten-soju-ke-11-perusahaan-bvi",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kajian Harga BBM Subsidi, di Antara Daya Beli dan Keuangan Negara",
+      "url": "https://emitennews.com/news/kajian-harga-bbm-subsidi-di-antara-daya-beli-dan-keuangan-negara",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Mantan Petinggi di 3 Bank Pelat Merah, POLA Tunjuk Sis Apik Jadi Dirut",
+      "url": "https://emitennews.com/news/mantan-petinggi-di-3-bank-pelat-merah-pola-tunjuk-sis-apik-jadi-dirut",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Minat Investasi Sampai Rp17.000 Triliun, Sayangnya Realisasi Hanya 10%",
+      "url": "https://emitennews.com/news/minat-investasi-sampai-rp17000-triliun-sayangnya-realisasi-hanya-10",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Muncul Transaksi Nego Bernilai Jumbo Rp16,6T di Saham Prajogo (TPIA)",
+      "url": "https://emitennews.com/news/muncul-transaksi-nego-bernilai-jumbo-rp166t-di-saham-prajogo-tpia",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "OJK Beri Ganti Rugi Rp1,43M Hasil Keuntungan Ilegal ke 2.832 Investor",
+      "url": "https://emitennews.com/news/ojk-beri-ganti-rugi-rp143m-hasil-keuntungan-ilegal-ke-2832-investor",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Perkuat Transparansi, OJK Rampungkan Sebagian Besar Agenda Reformasi",
+      "url": "https://emitennews.com/news/perkuat-transparansi-ojk-rampungkan-sebagia-besar-agenda-reformasi",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "PMTHMETD Rp15,24 Miliar Tuntas, HELI Gaspol Akuisisi Putra Elang",
+      "url": "https://emitennews.com/news/pmthmetd-rp1524-miliar-tuntas-heli-gaspol-akuisisi-putra-elang",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "OJK Klarifikasi Isu Prabowo akan Hadiri Pembukaan Perdagangan BEI 2027",
+      "url": "https://emitennews.com/news/prabowo-diisukan-hadir-pembukaan-perdagangan-bei-2027-ojk-klarifikasi",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Prajogo Guyur USD900 Juta ke TPIA, Kepemilikan Melonjak Jadi 20 Persen",
+      "url": "https://emitennews.com/news/prajogo-guyur-usd900-juta-ke-tpia-kepemilikan-melonjak-jadi-20-persen",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Sering Ingin Buang Air Kecil Setelah Minum Air? Ini Penyebabnya",
+      "url": "https://lifestyle.kompas.com/read/2026/12/30/220300420/sering-ingin-buang-air-kecil-setelah-minum-air-ini-penyebabnya",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Wagub Sumut Dorong Percepatan Izin Tambang Galian C, Minta Kepala Daerah Pangkas Waktu Layanan",
+      "url": "https://medan.kompas.com/read/2026/12/30/222200178/wagub-sumut-dorong-percepatan-izin-tambang-galian-c-minta-kepala-daerah",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Jadwal Operasional Transportasi Umum Jakarta Saat Malam Tahun Baru 2027",
+      "url": "https://megapolitan.kompas.com/read/2026/12/30/22192861/jadwal-operasional-transportasi-umum-jakarta-saat-malam-tahun-baru-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Langit Bundaran HI Bakal Bertabur Cahaya Ratusan Drone Saat Pergantian Tahun",
+      "url": "https://megapolitan.kompas.com/read/2026/12/30/22390611/langit-bundaran-hi-bakal-bertabur-cahaya-ratusan-drone-saat-pergantian",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Tak Sesuai Aturan, Polisi Tidur di Jalan Cinere Depok Bakal Dibongkar",
+      "url": "https://megapolitan.kompas.com/read/2026/12/30/22272251/tak-sesuai-aturan-polisi-tidur-di-jalan-cinere-depok-bakal-dibongkar",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Ramainya Tol Saat Nataru dan Beban di Balik Laba JSMR",
+      "url": "https://emitennews.com/news/ramainya-tol-saat-nataru-dan-beban-di-balik-laba-jsmr",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Rantai Ekonomi Daur Ulang Plastik: dari Pemulung hingga Industri",
+      "url": "https://money.kompas.com/read/2026/12/30/215740126/rantai-ekonomi-daur-ulang-plastik-dari-pemulung-hingga-industri",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Saham Drop, Laba SMBR Terpangkas 92 Persen",
+      "url": "https://emitennews.com/news/saham-drop-laba-smbr-terpangkas-92-persen",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Tewasnya Bos Showroom di Rumah Enji, Keluarga Bisa Ajukan Otopsi Ulang",
+      "url": "https://emitennews.com/news/tewasnya-bos-showroom-di-rumah-enji-keluarga-bisa-ajukan-otopsi-ulang",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kemensos Bakal Asesmen Kondisi 3 Warga Batam dalam Isu Suntik Mati, Buka Peluang Bantuan Usaha",
+      "url": "https://nasional.kompas.com/read/2026/12/30/22015391/kemensos-bakal-asesmen-kondisi-3-warga-batam-dalam-isu-suntik-mati-buka",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Toko Permen Favorit Warren Buffett Tutup, Ini Penyebabnya",
+      "url": "https://money.kompas.com/read/2026/12/30/220506826/toko-permen-favorit-warren-buffett-tutup-ini-penyebabnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Polda Metro Bantah Tak Respons Permintaan Otopsi Ulang Steven: Kami Punya Bukti Dokumentasi",
+      "url": "https://megapolitan.kompas.com/read/2026/12/30/22085531/polda-metro-bantah-tak-respons-permintaan-otopsi-ulang-steven-kami-punya",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pemkot Malang Bentuk Tim Percepatan Tangani Dampak Sampah Longsor di TPA Supit Urang",
+      "url": "https://regional.kompas.com/read/2026/12/30/222857078/pemkot-malang-bentuk-tim-percepatan-tangani-dampak-sampah-longsor-di-tpa",
+      "sektor": "Teknologi, Energi"
+    },
+    {
+      "judul": "Banjir Bandang Terjang 3 Kecamatan di Bima: Jalan Tergenang, Lahan Pertanian Terendam",
+      "url": "https://regional.kompas.com/read/2026/12/30/215712178/banjir-bandang-terjang-3-kecamatan-di-bima-jalan-tergenang-lahan-pertanian",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Pencarian Korban Kapal Tenggelam di Kuansing Riau, Ketua Tim Penyelam Nyaris Terjebak di Kabin",
+      "url": "https://regional.kompas.com/read/2026/12/30/223246978/pencarian-korban-kapal-tenggelam-di-kuansing-riau-ketua-tim-penyelam-nyaris",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Satgas PKH Amankan 14 WN China di Tambang Emas Ilegal Nabire",
+      "url": "https://www.cnnindonesia.com/nasional/20261230165704-12-1444547/satgas-pkh-amankan-14-wn-china-di-tambang-emas-ilegal-nabire",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Puncak Malam Tahun Baru di Bundaran HI, Jalan Sudirman-Thamrin Ditutup",
+      "url": "https://www.cnnindonesia.com/nasional/20261230133442-20-1444435/puncak-malam-tahun-baru-di-bundaran-hi-jalan-sudirman-thamrin-ditutup",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Seragam Gratis dan Beasiswa Program Munafri Menjangkau Siswa di Pulau",
+      "url": "https://www.cnnindonesia.com/nasional/20261230203511-25-1444650/seragam-gratis-dan-beasiswa-program-munafri-menjangkau-siswa-di-pulau",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Mendagri Tito Tegaskan Percepatan Pemulihan Bencana Sumatera pada 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261230205433-25-1444656/mendagri-tito-tegaskan-percepatan-pemulihan-bencana-sumatera-pada-2027",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Alexander Isak Bisa Akhiri Puasa Gol di Laga Aston Villa vs Liverpool?",
+      "url": "https://www.cnnindonesia.com/olahraga/20261230180205-142-1444577/alexander-isak-bisa-akhiri-puasa-gol-di-laga-aston-villa-vs-liverpool",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Sampah TPA Supiturang Malang Longsor ke Perkebunan Warga, Aliran Sungai Tertimbun",
+      "url": "https://surabaya.kompas.com/read/2026/12/30/220749178/sampah-tpa-supiturang-malang-longsor-ke-perkebunan-warga-aliran-sungai",
+      "sektor": "Energi"
+    }
+  ]
+}
