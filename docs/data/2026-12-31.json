@@ -1,0 +1,234 @@
+{
+  "tanggal": "2026-12-31",
+  "dibuat_pada": "2026-12-31 22:59 WIB",
+  "jumlah_artikel": 36,
+  "saham_disebut": {
+    "ASBI": [
+      "Keuangan (rating 5/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "OJK menyiapkan relaksasi aturan free float 15% dan intens melobi indeks global untuk menjaga kepercayaan investor di pasar modal.",
+      "alasan": "Kebijakan relaksasi *free float* dari OJK memberikan angin segar bagi emiten untuk memenuhi ketentuan tanpa tekanan berlebih, sementara upaya mempertahankan status Indonesia pada indeks global (MSCI/FTSE) menjaga sentimen positif dan aliran modal asing masuk ke sektor keuangan. Hal ini didukung pula oleh kepastian pengembalian dana kompensasi investor secara otomatis yang meningkatkan *trust* terhadap industri keuangan.",
+      "analisis_saham": "PT Asuransi Bintang Tbk (ASBI) mendapatkan suntikan pinjaman subordinasi sebesar Rp22,67 miliar dari pemegang saham utama untuk memperkuat likuiditas dan solvabilitas pasca dugaan *fraud*, yang dapat meredakan tekanan jangka pendek namun tetap menyisakan kehati-hatian investor terhadap fundamental perusahaan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "OJK menyiapkan relaksasi aturan free float 15% bagi emiten dan intensif melobi indeks global untuk menjaga posisi pasar modal Indonesia.",
+      "alasan": "Berita-berita hari ini lebih berfokus pada kebijakan makro regulator (OJK) seperti aturan relaksasi free float dan lobi indeks global, serta mekanisme kompensasi investor, yang bersifat administratif dan menyeluruh bagi seluruh pasar (lintas sektor). Tidak ada sentimen fundamental spesifik yang secara langsung mendongkrak atau menekan kinerja operasional atau valuasi emiten di Sektor Teknologi secara khusus.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Pengisian penuh jajaran direksi dan komisaris PT PLN (Persero) untuk memperkuat operasional dan transisi energi, serta tren global penurunan konsumsi energi fosil yang diiringi pertumbuhan energi terbarukan.",
+      "alasan": "Perombakan dan pengisian posisi penuh jajaran pengurus PT PLN (Persero) bertujuan memperkuat tata kelola dan transisi energi nasional, memberikan kepastian arah kebijakan jangka panjang tanpa memberikan sentimen lonjakan permintaan jangka pendek yang agresif. Selain itu, dinamika global terkait efisiensi energi dan pertumbuhan energi terbarukan memberikan sentimen yang cenderung berimbang bagi lanskap energi domestik.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Perombakan jajaran direksi dan komisaris PLN yang baru serta insiden infrastruktur akibat cuaca ekstrem mendominasi pemberitaan akhir tahun.",
+      "alasan": "Sentimen dari perombakan pengurus PT PLN (Persero) memberikan katalis positif bagi tata kelola BUMN ketenagalistrikan, namun di sisi lain tertutupi oleh berbagai gangguan infrastruktur akibat bencana alam (banjir dan pohon tumbang) menjelang libur tahun baru. Secara keseluruhan, efek ini saling menetralisir pergerakan indeks sektor infrastruktur pada perdagangan berikutnya.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Kondisi keamanan nasional yang kondusif menjelang Tahun Baru 2027 serta kesiapan infrastruktur logistik penyeberangan mendukung stabilitas makroekonomi domestik.",
+      "alasan": "Berita didominasi oleh laporan keamanan yang terkendali dari Kepolisian, perayaan liburan akhir tahun, serta langkah antisipatif sektor transportasi publik (PT ASDP Indonesia Ferry) dalam mengelola logistik. Faktor-faktor ini mencerminkan stabilitas sosial-ekonomi yang netral tanpa adanya guncangan makroekonomi yang signifikan yang dapat mengubah arah indeks secara drastis pada hari perdagangan berikutnya.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Pohon Tumbang di Cigendel, Jalur Bandung-Cirebon Buka Tutup",
+      "url": "https://bandung.kompas.com/read/2026/12/31/225331178/pohon-tumbang-di-cigendel-jalur-bandung-cirebon-buka-tutup",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Malam Tahun Baru di Purwakarta, Air Mancur Sri Baduga Diserbu Ribuan Penonton",
+      "url": "https://bandung.kompas.com/read/2026/12/31/223557178/malam-tahun-baru-di-purwakarta-air-mancur-sri-baduga-diserbu-ribuan-penonton",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kejar Free Float 15%, OJK Siapkan Relaksasi bagi Emiten Tahun Depan",
+      "url": "https://emitennews.com/news/kejar-free-float-15-ojk-siapkan-relaksasi-bagi-emiten-tahun-depan",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Lengkap Sudah Posisi Direksi dan Komisaris PLN, Ini Pejabatnya",
+      "url": "https://emitennews.com/news/lengkap-sudah-posisi-direksi-dan-komisaris-pln-ini-pejabatnya",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "OJK Klaim 20 Kali Lobi MSCI–FTSE, Agar Indonesia Tetap Secondary EM",
+      "url": "https://emitennews.com/news/ojk-klaim-20-kali-lobi-msciftse-agar-indonesia-tetap-secondary-em",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "OJK: Pengembalian Dana Kompensasi Dikirim Otomatis ke Investor",
+      "url": "https://emitennews.com/news/ojk-pengembalian-dana-kompensasi-dikirim-otomatis-ke-investor",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Pasca Dugaan Fraud, Pemegang Saham ASBI Suntik Pinjaman Rp22,67 Miliar",
+      "url": "https://emitennews.com/news/pasca-dugaan-fraud-pemegang-saham-asbi-suntik-pinjaman-rp2267-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pemerintah Rancang Natal Nasional 2026 di Istora, 8 Januari 2027",
+      "url": "https://emitennews.com/news/pemerintah-rancang-natal-nasional-2026-di-istora-8-januari-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Konsumsi Energi Jerman Turun 3 Persen, Energi Terbarukan Terus Tumbuh",
+      "url": "https://lestari.kompas.com/read/2026/12/31/222807586/konsumsi-energi-jerman-turun-3-persen-energi-terbarukan-terus-tumbuh",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Jelang Tahun Baru 2027, Banjir Terjang Desa di Kabupaten Tapanuli Utara",
+      "url": "https://medan.kompas.com/read/2026/12/31/225008578/jelang-tahun-baru-2027-banjir-terjang-desa-di-kabupaten-tapanuli-utara",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Viral Ojol Lawan Copet di Depan Stasiun Pasar Senen, Pelaku Ditangkap di Lebak Bulus",
+      "url": "https://megapolitan.kompas.com/read/2026/12/31/22475851/viral-ojol-lawan-copet-di-depan-stasiun-pasar-senen-pelaku-ditangkap-di",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Kota Tua hingga Central Park Jadi Fokus Pengamanan Malam Tahun Baru 2027 di Jakbar",
+      "url": "https://megapolitan.kompas.com/read/2026/12/31/22202361/kota-tua-hingga-central-park-jadi-fokus-pengamanan-malam-tahun-baru-2027",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Sinarmas hingga BCA Sekuritas Kena Sanksi OJK, Denda Capai Rp 20,88 Miliar",
+      "url": "https://money.kompas.com/read/2026/12/31/222817926/sinarmas-hingga-bca-sekuritas-kena-sanksi-ojk-denda-capai-rp-2088-miliar",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Thareq Habibie Didampingi Sang Istri Saat Meninggal, Jimly Singgung Kisah Habibie-Ainun",
+      "url": "https://nasional.kompas.com/read/2026/12/31/22321661/thareq-habibie-didampingi-sang-istri-saat-meninggal-jimly-singgung-kisah",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Tak Ada Pesta Kembang Api di Padang Saat Tahun Baru 2027, Warga Diajak Introspeksi",
+      "url": "https://regional.kompas.com/read/2026/12/31/221535778/tak-ada-pesta-kembang-api-di-padang-saat-tahun-baru-2027-warga-diajak",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kasus Jukir \"Banjelan\" yang Ejek Pengendara Mobil di Solo Berakhir Damai, Pelapor: Kasihan",
+      "url": "https://regional.kompas.com/read/2026/12/31/221648478/kasus-jukir-banjelan-yang-ejek-pengendara-mobil-di-solo-berakhir-damai",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Curi Blower AC Dapur MBG di Demak, Tersangka Mengaku untuk Biaya Persalinan Istri",
+      "url": "https://regional.kompas.com/read/2026/12/31/221931978/curi-blower-ac-dapur-mbg-di-demak-tersangka-mengaku-untuk-biaya-persalinan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pupuk Iskandar Muda Krueng Geukuh Produksi 1 Juta Ton, Meningkat dari Tahun Sebelumnya",
+      "url": "https://regional.kompas.com/read/2026/12/31/222341478/pupuk-iskandar-muda-krueng-geukuh-produksi-1-juta-ton-meningkat-dari-tahun",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Mulai 1 Januari 2027, Parkir Mobil di 4 Ruas Jalan Solo Naik Jadi Rp 4.000",
+      "url": "https://regional.kompas.com/read/2026/12/31/223350778/mulai-1-januari-2027-parkir-mobil-di-4-ruas-jalan-solo-naik-jadi-rp-4000",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Banjir Bandang Terjang Parigi Moutong, Gubernur Sulteng Sebut 16 Orang Masih Dicari",
+      "url": "https://regional.kompas.com/read/2026/12/31/224558078/banjir-bandang-terjang-parigi-moutong-gubernur-sulteng-sebut-16-orang-masih",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Lintasan Alternatif Ditutup, ASDP Siapkan Kantong Parkir untuk Antisipasi Antrean di Ketapang",
+      "url": "https://surabaya.kompas.com/read/2026/12/31/221507378/lintasan-alternatif-ditutup-asdp-siapkan-kantong-parkir-untuk-antisipasi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jelang Sidang Tuntutan, Kedatangan 4 ABH Kasus Silva Dijaga Ketat Brimob",
+      "url": "https://surabaya.kompas.com/read/2026/12/31/222005878/jelang-sidang-tuntutan-kedatangan-4-abh-kasus-silva-dijaga-ketat-brimob",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Dituntut 20 Tahun Penjara, 3 ABH Kasus Silva Dipapah Menuju Mobil Tahanan",
+      "url": "https://surabaya.kompas.com/read/2026/12/31/224315778/dituntut-20-tahun-penjara-3-abh-kasus-silva-dipapah-menuju-mobil-tahanan",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "H-1 Tahun Baru Kemenko Perekonomian Rapat Bareng Kemenkeu, Bahas Apa?",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261231204447-532-1445061/h-1-tahun-baru-kemenko-perekonomian-rapat-bareng-kemenkeu-bahas-apa",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Kebakaran Kilang LPG di Karawang, Diduga Dipicu Kebocoran Pipa",
+      "url": "https://www.cnnindonesia.com/nasional/20261231201100-20-1445051/kebakaran-kilang-lpg-di-karawang-diduga-dipicu-kebocoran-pipa",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rute Baru Gorontalo-Surabaya, Lion Group Ungkap Tiga Keuntungan Utama",
+      "url": "https://emitennews.com/news/rute-baru-gorontalo-surabaya-lion-group-ungkap-tiga-keuntungan-utama",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kapolri: Kamtibmas Aceh hingga Papua Jelang Tahun Baru 2027 Kondusif",
+      "url": "https://www.cnnindonesia.com/nasional/20261231210957-12-1445068/kapolri-kamtibmas-aceh-hingga-papua-jelang-tahun-baru-2027-kondusif",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Sales vs Target Lampaui Ekspektasi, CNKO Proyeksi Laba Naik Dua Digit",
+      "url": "https://emitennews.com/news/sales-vs-target-lampaui-ekspektasi-cnko-proyeksi-laba-naik-dua-digit",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Skenario IHSG 2027 Versi Mirae, Waspadai Risiko MSCI-Rupiah",
+      "url": "https://emitennews.com/news/skenario-ihsg-2027-versi-mirae-waspadai-risiko-msci-rupiah",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "4 Terdakwa Pembunuhan Berencana Silva Dituntut 20 Tahun Penjara",
+      "url": "https://www.cnnindonesia.com/nasional/20261231213634-12-1445069/4-terdakwa-pembunuhan-berencana-silva-dituntut-20-tahun-penjara",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "4 Terdakwa Pembunuhan Silva Diduga Pingsan Usai Dituntut 20 Tahun Bui",
+      "url": "https://www.cnnindonesia.com/nasional/20261231222802-12-1445076/4-terdakwa-pembunuhan-silva-diduga-pingsan-usai-dituntut-20-tahun-bui",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Cerita Warga Luar DKI Ramaikan Bundaran HI Rayakan Malam Tahun Baru",
+      "url": "https://www.cnnindonesia.com/nasional/20261231215841-20-1445072/cerita-warga-luar-dki-ramaikan-bundaran-hi-rayakan-malam-tahun-baru",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Resolusi Timnas Indonesia di 2027: Ranking 100, 8 Besar Piala Asia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261231221008-142-1445074/resolusi-timnas-indonesia-di-2027-ranking-100-8-besar-piala-asia",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Persebaya Menatap Usia Satu Abad di 2027 dengan Nanar dan Gelisah",
+      "url": "https://www.cnnindonesia.com/olahraga/20261231214026-142-1445070/persebaya-menatap-usia-satu-abad-di-2027-dengan-nanar-dan-gelisah",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "FIFA World Cup Ingatkan Momen Bersejarah 2026: Indonesia Juara",
+      "url": "https://www.cnnindonesia.com/olahraga/20261231223238-142-1445077/fifa-world-cup-ingatkan-momen-bersejarah-2026-indonesia-juara",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Perjalanan Hidup! Loper Koran di Terminal hingga Jadi Dirut BUMN",
+      "url": "https://emitennews.com/news/perjalanan-hidup-loper-koran-di-terminal-hingga-jadi-dirut-bumn",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    }
+  ]
+}
