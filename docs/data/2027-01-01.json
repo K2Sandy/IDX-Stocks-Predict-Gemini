@@ -1,0 +1,315 @@
+{
+  "tanggal": "2027-01-01",
+  "dibuat_pada": "2027-01-01 23:18 WIB",
+  "jumlah_artikel": 51,
+  "saham_disebut": {
+    "BBTN": [
+      "Keuangan (rating 6/7)"
+    ],
+    "WIFI": [
+      "Teknologi (rating 5/7)"
+    ],
+    "TLKM": [
+      "Infrastruktur (rating 6/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "PT Bank Tabungan Negara (Persero) Tbk (BBTN) menyiapkan akad perdana KPR subsidi bagi masyarakat berpenghasilan tanggung pada Januari 2027 untuk memperluas pasar pembiayaan perumahan.",
+      "alasan": "Kebijakan ekspansi kredit pemilikan rumah (KPR) bersubsidi oleh emiten perbankan besar memberikan katalis positif bagi pertumbuhan penyaluran kredit di awal tahun. Sentimen ini memperkuat optimisme terhadap kinerja sektor keuangan, khususnya perbankan yang fokus pada segmen konsumer dan KPR.",
+      "analisis_saham": "PT Bank Tabungan Negara (Persero) Tbk (BBTN) mendapatkan katalis positif yang kuat menyusul persiapan akad perdana KPR bersubsidi bagi 2.000 debitur kelas menengah pada Januari 2027. Program ini diproyeksikan menjadi katalis pertumbuhan bisnis perseroan sekaligus membuka pasar pembiayaan baru yang mendukung kinerja fundamental saham BBTN di awal tahun."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penguatan komitmen emiten telekomunikasi dan infrastruktur digital seperti WIFI dalam memenuhi kewajiban finansial korporasinya memberikan kepercayaan positif di sektor teknologi.",
+      "alasan": "Pembayaran kewajiban bunga obligasi dan sukuk oleh emiten sektor teknologi/infrastruktur digital (WIFI) menunjukkan likuiditas dan kesehatan fundamental yang baik, di tengah sentimen makro global terkait industri semikonduktor. Hal ini menjaga kepercayaan investor terhadap stabilitas pendanaan perusahaan di sektor teknologi.",
+      "analisis_saham": "PT Solusi Sinergi Digital Tbk (WIFI) berhasil menuntaskan pembayaran bunga Obligasi dan imbalan Sukuk sebesar Rp61,62 miliar tepat waktu. Langkah ini berdampak positif bagi pergerakan saham WIFI karena mencerminkan likuiditas yang sehat dan komitmen tinggi terhadap pemegang obligasi."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Penerbitan aturan baru OJK terkait keuangan berkelanjutan (POJK 28/2026) akan berlaku pada tahun 2027 bagi sektor jasa keuangan.",
+      "alasan": "Kumpulan berita hari ini lebih banyak membahas makro secara umum, aturan bursa (free float), korporasi non-energi (sawit, kertas, emas), dan tidak memuat sentimen langsung yang spesifik menggerakkan komoditas energi atau saham-saham energi di BEI secara signifikan. Oleh karena itu, arah pergerakan sektor energi dinilai netral.",
+      "analisis_saham": "Tidak ada saham spesifik dari sektor energi yang disebutkan dalam kumpulan berita hari ini. Berita hanya membahas saham dari sektor lain seperti TLDN (sawit), ARCI (emas/tambang mineral, bukan energi), dan INKP (pulp & paper)."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 6,
+      "key_sentiment": "Penggabungan entitas usaha TelkomGroup (TLKM) dan normalisasi operasional transportasi pascagempa menunjukkan resiliensi sektor infrastruktur.",
+      "alasan": "Aksi korporasi berupa restrukturisasi dan efisiensi portofolio yang dilakukan oleh emiten besar seperti TLKM memberikan sentimen positif terhadap penguatan fundamental sektor infrastruktur secara keseluruhan. Selain itu, cepatnya pemulihan infrastruktur transportasi setelah bencana turut menjaga keyakinan investor terhadap kelangsungan operasional sektor ini.",
+      "analisis_saham": "TLKM melakukan penggabungan (peleburan) dua entitas anak usahanya, yakni Telkom Akses dan Telkominfra, menjadi satu entitas di bawah Telkom Akses sebagai bagian dari strategi penyederhanaan portofolio (streamlining). Langkah konsolidasi ini dinilai positif karena dapat meningkatkan efisiensi operasional dan memperkuat kinerja fundamental jangka panjang perusahaan."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 4,
+      "key_sentiment": "Lonjakan pengguna LRT Jabodebek dan persiapan tarif integrasi mencerminkan dinamika sektor transportasi publik di awal tahun 2027.",
+      "alasan": "Berita makro hari ini didominasi oleh isu sektoral yang beragam seperti transportasi publik, pariwisata regional, dan peristiwa lokal, tanpa adanya kebijakan moneter atau fiskal nasional yang berdampak masif dan serentak pada Indeks Harga Saham Gabungan (IHSG). Sentimen yang ada bersifat campuran, sehingga pergerakan pasar secara umum cenderung bergerak mendatar (netral).",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Man United Siap Tikung PSG untuk Rekrut Bek Muda Perancis Mohamed Sylla",
+      "url": "https://bola.kompas.com/read/2027/01/01/21394648/man-united-siap-tikung-psg-untuk-rekrut-bek-muda-perancis-mohamed-sylla",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Ada 18,1 Juta Orang Bepergian saat Nataru, Angkutan KA si Paling Sibuk",
+      "url": "https://emitennews.com/news/ada-181-juta-orang-bepergian-saat-nataru-angkutan-ka-si-paling-sibuk",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Awali 2027, Soho Global Tabur Dividen Interim Yield Atraktif",
+      "url": "https://emitennews.com/news/awali-2027-soho-global-tabur-dividen-interim-yield-atraktif",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Buruan! Kuota Awal 50 Ribu Unit, BTN Buka KPR Subsidi Kelas Menengah",
+      "url": "https://emitennews.com/news/buruan-kuota-awal-50-ribu-unit-btn-buka-kpr-subsidi-kelas-menengah",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Bursa Turki Ikuti IHSG di Penutupan Perdagangan Akhir Tahun 2026",
+      "url": "https://emitennews.com/news/bursa-turki-ikuti-ihsg-di-penutupan-perdagangan-akhir-tahun-2026",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "BEI Perketat Aturan Free Float 15%, Ini Masa Transisinya",
+      "url": "https://emitennews.com/news/bei-perketat-aturan-free-float-15-ini-masa-transisinya",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "CBDK Tambah Modal Tiga Anak Usaha, Kepemilikan Tetap",
+      "url": "https://emitennews.com/news/cbdk-tambah-modal-tiga-anak-usaha-kepemilikan-tetap",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Dua Aturan Baru OJK Soal Keuangan Berkelanjutan, Berlaku 2027",
+      "url": "https://emitennews.com/news/dua-aturan-baru-ojk-soal-keuangan-berkelanjutan-berlaku-2027",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Dari Dana IPO, Emiten Sawit TLDN Tambah Modal Rp65,28M ke Anak Usaha",
+      "url": "https://emitennews.com/news/dari-dana-ipo-emiten-sawit-tldn-tambah-modal-rp6528m-ke-anak-usaha",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dua Pejabat COCO Undur Diri, Direksi dan Komisaris Bakal Dirombak",
+      "url": "https://emitennews.com/news/dua-pejabat-coco-undur-diri-direksi-dan-komisaris-bakal-dirombak",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Efektif, Telkom Gabung Dua Entitas Usaha",
+      "url": "https://emitennews.com/news/efektif-telkom-gabung-dua-entitas-usaha",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Emiten Peter Sondakh (ARCI) Jajakan Surat Utang, Tunggu Restu RUPLSB",
+      "url": "https://emitennews.com/news/emiten-peter-sondakh-arci-mau-terbitkan-surat-utang-restu-di-ruplsb",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Dampak Ekonomi Konser BTS : Rp2,5 Triliun dan Indonesia Aman",
+      "url": "https://emitennews.com/news/dampak-ekonomi-konser-bts-rp25-triliun-dan-indonesia-aman",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Garudafood (GOOD) Mau Lepas Saham KEJU, Ditampung Entitas Prancis",
+      "url": "https://emitennews.com/news/garudafood-good-mau-lepas-saham-keju-ditampung-entitas-prancis",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Gempa Sempat Hentikan KA, Operasi Berangsur Normal",
+      "url": "https://emitennews.com/news/gempa-sempat-hentikan-ka-operasi-berangsur-normal",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "INKP Andalkan Kas Lunasi Utang, Tekan Kebutuhan Refinancing",
+      "url": "https://emitennews.com/news/inkp-andalkan-kas-lunasi-utang-tekan-kebutuhan-refinancing",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Harga Acuan Emas Awal 2027 Naik, Dua Faktor Ini Pemicunya",
+      "url": "https://emitennews.com/news/harga-acuan-emas-awal-2027-naik-dua-faktor-ini-pemicunya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Lindungi Konsumen, Kemendag Perkuat Pengawasan Barang Impor",
+      "url": "https://emitennews.com/news/lindungi-konsumen-kemendag-perkuat-pengawasan-barang-impor",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "MSCI Naikkan ESG Rating Pertamina Patra Niaga ke AA",
+      "url": "https://emitennews.com/news/msci-naikkan-esg-rating-pertamina-patra-niaga-ke-aa",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "OJK Denda Lima Sekuritas Rp20,88 Miliar, 17 Orang Ikut Disanksi",
+      "url": "https://emitennews.com/news/ojk-denda-lima-sekuritas-rp2088-miliar-17-orang-ikut-disanksi",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Pemerintah Cairkan Kompensasi Rp33,29T ke Pertamina, Total 2026 Segini",
+      "url": "https://emitennews.com/news/pemerintah-cairkan-kompensasi-rp3329t-ke-pertamina-total-2026-segini",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Pemerintah Siapkan KPR Bunga Tetap 6% untuk Rumah Pertama",
+      "url": "https://emitennews.com/news/pemerintah-siapkan-kpr-bunga-tetap-6-untuk-rumah-pertama",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Perdana Ekspor Batu Bara via Danantara, PTBA Resmi Gunakan Sistem NADI",
+      "url": "https://emitennews.com/news/perdana-ekspor-batu-bara-via-danantara-ptba-resmi-gunakan-sistem-nadi",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Prasidha (PSDN) Patok Penjualan Kopi Rp274,54 Miliar pada 2027",
+      "url": "https://emitennews.com/news/prasidha-psdn-patok-penjualan-kopi-rp27454-miliar-pada-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Regenerasi Armada, PSAT Jual Kapal Bulk Carrier Seharga USD9,95 Juta",
+      "url": "https://emitennews.com/news/regenerasi-armada-psat-jual-kapal-bulk-carrier-seharga-usd995-juta",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "5 Tanda Obat Kolesterol Belum Bekerja Optimal Menurut Dokter",
+      "url": "https://health.kompas.com/read/27A01223200668/5-tanda-obat-kolesterol-belum-bekerja-optimal-menurut-dokter",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Terasa Berputar Saat Berguling atau Menoleh, Bisa Jadi karena BPPV",
+      "url": "https://health.kompas.com/read/27A01214600968/terasa-berputar-saat-berguling-atau-menoleh-bisa-jadi-karena-bppv",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Refleksi Awal 2027: Menggugat Janji IKN sebagai Smart Forest City",
+      "url": "https://ikn.kompas.com/read/2027/01/01/222908087/refleksi-awal-2027-menggugat-janji-ikn-sebagai-smart-forest-city",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "3 Hal yang Bikin Tidur Bareng Pasangan Tak Nyenyak",
+      "url": "https://lifestyle.kompas.com/read/2027/01/01/220700920/3-hal-yang-bikin-tidur-bareng-pasangan-tak-nyenyak",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Pengguna LRT Jabodebek Melonjak Saat Malam Tahun Baru 2027, Stasiun Dukuh Atas Teramai",
+      "url": "https://megapolitan.kompas.com/read/2027/01/01/22210541/pengguna-lrt-jabodebek-melonjak-saat-malam-tahun-baru-2027-stasiun-dukuh",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Jelang Penerapan Tarif Integrasi, Sopir Mikrotrans Panen Pertanyaan dari Warga Soal Pembayaran",
+      "url": "https://megapolitan.kompas.com/read/2027/01/01/22573101/jelang-penerapan-tarif-integrasi-sopir-mikrotrans-panen-pertanyaan-dari",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Harga Minyak Dunia Tembus 90 Dollar AS, Ini Pemicu Kenaikannya",
+      "url": "https://money.kompas.com/read/2027/01/01/211710026/harga-minyak-dunia-tembus-90-dollar-as-ini-pemicu-kenaikannya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "SOHO Tabur Dividen Rp520 Miliar Awal 2027, Intip Jadwalnya",
+      "url": "https://emitennews.com/news/soho-tabur-dividen-rp520-miliar-di-awal-tahun-2027-intip-jadwalnya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Saham MBSS Cetak ARA Usai Kabarkan Bangun 92 Tongkang Rp750,32 Miliar",
+      "url": "https://emitennews.com/news/saham-mbss-cetak-ara-usai-kabarkan-bangun-92-tongkang-rp75032-miliar",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Pemerintah Buka KPR Subsidi untuk Kelas Menengah, DP Mulai 1 Persen",
+      "url": "https://money.kompas.com/read/2027/01/01/213644826/pemerintah-buka-kpr-subsidi-untuk-kelas-menengah-dp-mulai-1-persen",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "WIFI Lunasi Bunga Obligasi dan Imbalan Sukuk Rp61,62 Miliar",
+      "url": "https://emitennews.com/news/wifi-lunasi-bunga-obligasi-dan-imbalan-sukuk-rp6162-miliar",
+      "sektor": "Keuangan, Teknologi, Energi"
+    },
+    {
+      "judul": "Segelas Teh, Semangkuk Mi, Sepenggal Cerita Sarapan Pertama 2027 di Monas",
+      "url": "https://megapolitan.kompas.com/read/2027/01/01/22042341/segelas-teh-semangkuk-mi-sepenggal-cerita-sarapan-pertama-2027-di-monas",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "SBY Memasak Nasi Goreng Sambil Berdoa untuk Negara di 2027",
+      "url": "https://nasional.kompas.com/read/2027/01/01/21490331/sby-memasak-nasi-goreng-sambil-berdoa-untuk-negara-di-2027",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pemuda Tewas Terjatuh dari Jembatan Emas Pangkalpinang, Awalnya Duduk di Pagar",
+      "url": "https://regional.kompas.com/read/2027/01/01/230233778/pemuda-tewas-terjatuh-dari-jembatan-emas-pangkalpinang-awalnya-duduk-di",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "3 Rumah di Pasuruan Rusak Imbas Hujan Deras dan Angin Kencang, Pasutri Tertimpa Genteng",
+      "url": "https://surabaya.kompas.com/read/2027/01/01/223253978/3-rumah-di-pasuruan-rusak-imbas-hujan-deras-dan-angin-kencang-pasutri",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Banjir Diprediksi Masuk Kota Pamekasan Sabtu Dini Hari, Warga Diminta Waspada",
+      "url": "https://surabaya.kompas.com/read/2027/01/01/230959378/banjir-diprediksi-masuk-kota-pamekasan-sabtu-dini-hari-warga-diminta",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Tahun Baru 2027, Tol Cipali Dipadati 51.000 Kendaraan, Arah Cirebon Mendominasi",
+      "url": "https://regional.kompas.com/read/2027/01/01/212711278/tahun-baru-2027-tol-cipali-dipadati-51000-kendaraan-arah-cirebon",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Banjir Rendam Graha Paciran Lamongan, Warga Keluhkan Kondisi Berulang",
+      "url": "https://surabaya.kompas.com/read/2027/01/01/211726778/banjir-rendam-graha-paciran-lamongan-warga-keluhkan-kondisi-berulang",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Dihantui Kabar Banjir, Pengusaha Vila di Kota Batu Waswas Wisatawan Batalkan Bookingan",
+      "url": "https://surabaya.kompas.com/read/2027/01/01/221754478/dihantui-kabar-banjir-pengusaha-vila-di-kota-batu-waswas-wisatawan-batalkan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Kebakaran Gedung DPR Papua: 4 Saksi Diperiksa, Polisi Jadwalkan Panggil Operator Ruang Server",
+      "url": "https://regional.kompas.com/read/2027/01/01/214825778/kebakaran-gedung-dpr-papua-4-saksi-diperiksa-polisi-jadwalkan-panggil",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
+      "url": "https://www.cnnindonesia.com/hiburan/20270101144634-234-1445210/woody-allen-buka-suara-soal-tuduhan-menikahi-anak-angkat-sendiri",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Tzuyu Konfirmasi Keluar dari JYP, tapi Tetap Bersama TWICE",
+      "url": "https://www.cnnindonesia.com/hiburan/20270101162716-227-1445244/tzuyu-konfirmasi-keluar-dari-jyp-tapi-tetap-bersama-twice",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
+      "url": "https://www.cnnindonesia.com/nasional/20270101220242-20-1445317/pencarian-korban-banjir-parigi-dihentikan-sementara-imbas-cuaca-buruk",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Presiden Taiwan Tegaskan Chip Negaranya Bukan Buatan China",
+      "url": "https://www.cnnindonesia.com/internasional/20270101144136-113-1445209/presiden-taiwan-tegaskan-chip-negaranya-bukan-buatan-china",
+      "sektor": "Keuangan, Teknologi, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Baggott Starter Lagi, Millwall Tumpas Wolves di Tahun Baru 2027",
+      "url": "https://www.cnnindonesia.com/olahraga/20270101215141-142-1445316/baggott-starter-lagi-millwall-tumpas-wolves-di-tahun-baru-2027",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Hector Souto Masuk Nominasi Pelatih Terbaik Tim Nasional 2026",
+      "url": "https://www.cnnindonesia.com/olahraga/20270101223209-142-1445319/hector-souto-masuk-nominasi-pelatih-terbaik-tim-nasional-2026",
+      "sektor": "Umum/Makro"
+    }
+  ]
+}
