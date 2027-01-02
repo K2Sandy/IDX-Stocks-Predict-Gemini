@@ -1,0 +1,282 @@
+{
+  "tanggal": "2027-01-02",
+  "dibuat_pada": "2027-01-02 22:03 WIB",
+  "jumlah_artikel": 45,
+  "saham_disebut": {
+    "PTBA": [
+      "Energi (rating 5/7)"
+    ],
+    "ADHI": [
+      "Infrastruktur (rating 2/7)"
+    ]
+  },
+  "sektor": [
+    {
+      "nama": "Keuangan",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Ketahanan digital perbankan nasional diuji oleh gelombang serangan siber global berbalut AI di tengah optimisme pertumbuhan ekonomi kuartal I-2027 sebesar 5%.",
+      "alasan": "Sektor keuangan mendapatkan sentimen positif dari proyeksi pertumbuhan ekonomi nasional yang solid pada awal 2027 yang ditopang konsumsi domestik serta momentum Ramadan dan Idulfitri. Kendati demikian, emiten perbankan perlu mewaspadai risiko operasional terkait uji ketahanan siber global yang memerlukan mitigasi risiko yang kuat untuk menjaga kepercayaan nasabah.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Teknologi",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Ancaman serangan siber global berbasis AI pada akhir tahun menguji ketahanan digital sektor perbankan dan keuangan.",
+      "alasan": "Berita menyoroti risiko keamanan siber yang meningkat selama libur akhir tahun, yang dapat memicu kekhawatiran terhadap keandalan infrastruktur digital dan teknologi sistem keuangan. Hal ini menciptakan sentimen cenderung negatif bagi saham-saham di sektor teknologi dan penunjang keamanan digital karena potensi risiko operasional.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan."
+    },
+    {
+      "nama": "Energi",
+      "status": "ok",
+      "prediksi": 5,
+      "key_sentiment": "Penerapan sistem National Data & Intelligence (NADI) oleh PT Bukit Asam Tbk (PTBA) memperkuat transparansi dan daya saing ekspor batu bara Indonesia di pasar global.",
+      "alasan": "Inisiatif digitalisasi dan penguatan tata kelola ekspor komoditas strategis melalui sistem NADI memberikan sentimen positif bagi peningkatan efisiensi dan kredibilitas emiten pertambangan batu bara di kancah global. Hal ini berpotensi mendongkrak kepercayaan investor terhadap saham-saham di sektor energi, khususnya sub-sektor batu bara.",
+      "analisis_saham": "PT Bukit Asam Tbk (PTBA) mendapatkan sentimen positif langsung menyusul dimulainya sistem National Data & Intelligence (NADI) pada komoditas batu bara yang ditandai dengan First Coal Shipment Ceremony di Tarahan Port. Langkah ini dipandang dapat memperkuat transparansi, akuntabilitas, dan daya saing ekspor PTBA di pasar global, yang berpotensi menjadi katalis positif bagi pergerakan harga sahamnya."
+    },
+    {
+      "nama": "Infrastruktur",
+      "status": "ok",
+      "prediksi": 2,
+      "key_sentiment": "BEI menyoroti kondisi keuangan PT Adhi Karya (Persero) Tbk (ADHI) akibat gagal bayar bunga obligasi yang mencerminkan tekanan likuiditas di sektor infrastruktur.",
+      "alasan": "Sentimen negatif mendominasi sektor infrastruktur menyusul sorotan tajam dari Bursa Efek Indonesia (BEI) terhadap masalah likuiditas dan gagal bayar kupon obligasi yang dialami oleh emiten karya besar seperti Adhi Karya. Hal ini dapat menurunkan tingkat kepercayaan investor terhadap kemampuan restrukturisasi utang dan kelayakan finansial emiten konstruksi secara keseluruhan. Walaupun terdapat berita pariwisata lokal terkait Jembatan Merah Jatiluhur, dampaknya secara makroekonomi dan finansial terhadap indeks sektor infrastruktur tergolong sangat minim dibandingkan isu fundamental keuangan emiten.",
+      "analisis_saham": "PT Adhi Karya (Persero) Tbk (ADHI) berada dalam tekanan berat setelah Bursa Efek Indonesia (BEI) menguliti prospek usahanya menyusul kasus gagal bayar bunga ke-18 pada Obligasi Berkelanjutan III Tahap III Edisi 2022 Seri B dan C senilai Rp60,82 miliar. Kondisi ini mencerminkan risiko likuiditas yang tinggi dan berpotensi memicu sentimen jual (bearish) terhadap pergerakan harga saham ADHI di pasar."
+    },
+    {
+      "nama": "Umum/Makro",
+      "status": "ok",
+      "prediksi": 3,
+      "key_sentiment": "Serangan militer AS dan Israel ke Iran memicu penutupan wilayah udara dan gangguan penerbangan global, menambah ketidakpastian geopolitik.",
+      "alasan": "Eskalasi konflik di Timur Tengah dapat mendongkrak harga minyak mentah dunia, menaikkan biaya logistik, serta memicu tekanan inflasi global dan pelemahan nilai tukar rupiah yang berdampak negatif secara makro terhadap pasar saham Indonesia. Selain itu, sentimen penerapan tarif integrasi transportasi di Jakarta menunjukkan adanya penyesuaian operasional domestik yang masih dalam fase transisi.",
+      "analisis_saham": "Tidak ada saham spesifik yang disebutkan dalam kumpulan berita makro ini."
+    }
+  ],
+  "artikel": [
+    {
+      "judul": "Disebut Swiss-nya Purwakarta, Jembatan Merah Bendungan Jatiluhur Dipenuhi Warga yang Berfoto",
+      "url": "https://bandung.kompas.com/read/2027/01/02/213329678/disebut-swiss-nya-purwakarta-jembatan-merah-bendungan-jatiluhur-dipenuhi",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Hasil Brighton Vs Man United 4-2: Setan Merah Babak Belur, Tren Positif Berakhir",
+      "url": "https://bola.kompas.com/read/2027/01/02/21312998/hasil-brighton-vs-man-united-4-2-setan-merah-babak-belur-tren-positif-berakhir",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Bandara Dubai Batalkan 118 Penerbangan, Jeddah 60",
+      "url": "https://emitennews.com/news/bandara-dubai-batalkan-118-penerbangan-jeddah-60",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Badai Siber Akhir Tahun dan Ujian Ketahanan Bank Nasional",
+      "url": "https://emitennews.com/news/badai-siber-akhir-tahun-dan-ujian-ketahanan-bank-nasional",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "BEI Sorot Jurus Pamungkas Adhi Karya Keluar dari Lubang Jarum",
+      "url": "https://emitennews.com/news/bei-sorot-jurus-pamungkas-adhi-karya-keluar-dari-lubang-jarum",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Berstatus HSC, Emiten Grup Bakrie Back to Back Tekor",
+      "url": "https://emitennews.com/news/berstatus-hsc-emiten-grup-bakrie-back-to-back-tekor",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Buyback Rp2,25 Triliun Tuntas, Beda Nasib Tiga Saham Grup Salim",
+      "url": "https://emitennews.com/news/buyback-rp225-triliun-tuntas-beda-nasib-tiga-saham-grup-salim",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "China Balas Trump Mobilnya Dilarang Masuk AS 15 Tahun",
+      "url": "https://emitennews.com/news/china-balas-trump-mobilnya-dilarang-masuk-as-15-tahun",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Kuartal I 2027, Ekonomi RI Ditaksir Tumbuh 5%",
+      "url": "https://emitennews.com/news/ekonomi-ri-diramal-tumbuh-5-pada-kuartal-i-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Ekspor Batu Bara Berbasis NADI, Saham PTBA Menggeliat",
+      "url": "https://emitennews.com/news/ekspor-batu-bara-berbasis-nadi-saham-ptba-menggeliat",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    },
+    {
+      "judul": "Rating Emil Audero Usai Rayo Vallecano Kalah 1-2 dari Atletico Madrid",
+      "url": "https://bola.kompas.com/read/2027/01/02/22014258/rating-emil-audero-usai-rayo-vallecano-kalah-1-2-dari-atletico-madrid",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Reaksi Bryan Mbeumo Usai Man United Disikat Brighton 2-4",
+      "url": "https://bola.kompas.com/read/2027/01/02/22013558/reaksi-bryan-mbeumo-usai-man-united-disikat-brighton-2-4",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Ekspor Sawit RI ke Eropa 2027 Diproyeksi Tembus 2,04 Juta Ton",
+      "url": "https://emitennews.com/news/ekspor-sawit-ri-ke-eropa-2027-diproyeksi-tembus-204-juta-ton",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Investor Harus Tahu! ini Jadwal Index Review FTSE Russell 2027",
+      "url": "https://emitennews.com/news/investor-harus-tahu-ini-jadwal-index-review-ftse-russell-di-2027",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Investor Ritel di Saham Singapura Naik Tiga Kali Lipat, Ini Sektornya",
+      "url": "https://emitennews.com/news/investor-ritel-di-saham-singapura-naik-tiga-kali-lipat-ini-sektornya",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Jadwal RDG BI Selama 2027, Jangan Ketinggalan Intip Agendanya",
+      "url": "https://emitennews.com/news/jadwal-rdg-bank-indonesia-bi-selama-2027-ini-agendanya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Libur Nataru, Investor Diminta Waspadai ini",
+      "url": "https://emitennews.com/news/libur-nataru-investor-diminta-waspada-perihal-ini",
+      "sektor": "Keuangan, Teknologi"
+    },
+    {
+      "judul": "Penerbangan ke Timur Tengah Banyak Dibatalkan Pasca Serangan AS",
+      "url": "https://emitennews.com/news/penerbangan-ke-timur-tengah-banyak-dibatalkan-pasca-serangan-as",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "POOL Beber Bukti Pemulihan Penyebab Suspensi, Mohon Audiensi ke BEI",
+      "url": "https://emitennews.com/news/pool-beber-bukti-pemulihan-penyebab-suspensi-mohon-audiensi-ke-bei",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Ramadan dan Lebaran Kuartal I 2027, Lirik Sektor ini",
+      "url": "https://emitennews.com/news/ramadan-dan-lebaran-di-kuartal-i-2027-sektor-ini-dilirik",
+      "sektor": "Keuangan, Teknologi, Infrastruktur"
+    },
+    {
+      "judul": "Susah Menelan Obat? Ini 3 Cara agar Pil Tidak Tersangkut di Tenggorokan",
+      "url": "https://health.kompas.com/read/27A02212820668/susah-menelan-obat-ini-3-cara-agar-pil-tidak-tersangkut-di-tenggorokan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Produser Film King Shah Rukh Khan Minta Maaf soal Adegan Durga Puja",
+      "url": "https://entertainment.kompas.com/read/2027/01/02/211124466/produser-film-king-shah-rukh-khan-minta-maaf-soal-adegan-durga-puja",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Rupiah Menatap 2027",
+      "url": "https://emitennews.com/news/rupiah-menatap-2027",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Seperempat SBN di Tangan BI, Jaring Pengaman atau Dominasi Fiskal?",
+      "url": "https://emitennews.com/news/seperempat-sbn-di-tangan-bi-jaring-pengaman-atau-dominasi-fiskal",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "Menlu Iran Yakin Mojtaba Khamenei Masih Hidup, Akan Segera Muncul",
+      "url": "https://internasional.kompas.com/read/2027/01/02/215414970/menlu-iran-yakin-mojtaba-khamenei-masih-hidup-akan-segera-muncul",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Israel Akui Terlalu Dini Sebut Pemimpin Tertinggi Iran Mojtaba Meninggal",
+      "url": "https://internasional.kompas.com/read/2027/01/02/212055870/israel-akui-terlalu-dini-sebut-pemimpin-tertinggi-iran-mojtaba",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "Trump Terancam Pemakzulan Pasca Kembali Serang Iran dan Kuba",
+      "url": "https://emitennews.com/news/trump-terancam-pemakzulan-pasca-kembali-serang-iran-dan-kuba",
+      "sektor": "Keuangan, Energi"
+    },
+    {
+      "judul": "WEGE Caplok 10% Saham WEGESP Rp6,3 Miliar, Lanjut Merger!",
+      "url": "https://emitennews.com/news/wege-caplok-10-saham-wegesp-senilai-rp63m-lanjut-merger",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Ekshumasi Jenazah Bos Showroom yang Tewas di Rumah Enji Dilakukan Besok",
+      "url": "https://megapolitan.kompas.com/read/2027/01/02/21332281/ekshumasi-jenazah-bos-showroom-yang-tewas-di-rumah-enji-dilakukan-besok",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Cerita Lansia Bantu Bayar Tarif Mikrotrans untuk 4 Penumpang yang Gagal Tap In",
+      "url": "https://megapolitan.kompas.com/read/2027/01/02/21071691/cerita-lansia-bantu-bayar-tarif-mikrotrans-untuk-4-penumpang-yang-gagal",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Polisi Telusuri Kasus Dua Pria Bercelurit Rampas HP Warga di Cikarang Barat Bekasi",
+      "url": "https://megapolitan.kompas.com/read/2027/01/02/21474891/polisi-telusuri-kasus-dua-pria-bercelurit-rampas-hp-warga-di-cikarang",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "AS-Israel vs Iran, Kemlu: Indonesia Minta DK PBB Ambil Tindakan Cegah Konflik Meluas",
+      "url": "https://nasional.kompas.com/read/2027/01/02/21482011/as-israel-vs-iran-kemlu-indonesia-minta-dk-pbb-ambil-tindakan-cegah-konflik",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Korlantas Polri: 400.000 Kendaraan Belum Kembali ke Jakarta",
+      "url": "https://nasional.kompas.com/read/2027/01/02/21340271/korlantas-polri-400000-kendaraan-belum-kembali-ke-jakarta",
+      "sektor": "Infrastruktur"
+    },
+    {
+      "judul": "Hujan Deras Picu Banjir di Pringsewu, Polisi Evakuasi Kendaraan Mogok",
+      "url": "https://regional.kompas.com/read/2027/01/02/215355178/hujan-deras-picu-banjir-di-pringsewu-polisi-evakuasi-kendaraan-mogok",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "7 Gawang Kabel PJU di Lampu Merah Mambo Jakut Dicuri, Polisi Sempat Pergoki 4 Orang",
+      "url": "https://megapolitan.kompas.com/read/2027/01/02/21565541/7-gawang-kabel-pju-di-lampu-merah-mambo-jakut-dicuri-polisi-sempat",
+      "sektor": "Energi"
+    },
+    {
+      "judul": "Imbas Banjir di Parigi Moutong, 19 Rumah Rusak Berat hingga Hanyut",
+      "url": "https://regional.kompas.com/read/2027/01/02/214928878/imbas-banjir-di-parigi-moutong-19-rumah-rusak-berat-hingga-hanyut",
+      "sektor": "Keuangan, Infrastruktur"
+    },
+    {
+      "judul": "Cerita Gilbert Lamar Kekasih saat Kunto Aji Tampil di URUP 2027, Cincin Dibeli Tahun Lalu",
+      "url": "https://lifestyle.kompas.com/read/2027/01/02/213000920/cerita-gilbert-lamar-kekasih-saat-kunto-aji-tampil-di-urup-2027-cincin",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Lampu Kamar Bisa Ganggu Kualitas Tidur, Ahli Ungkap Waktu Terbaik Mematiikannya",
+      "url": "https://lifestyle.kompas.com/read/2027/01/02/210300920/lampu-kamar-bisa-ganggu-kualitas-tidur-ahli-ungkap-waktu-terbaik",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Serangan Baru AS ke Iran Ganggu Penerbangan Global",
+      "url": "https://www.cnnindonesia.com/ekonomi/20270102200450-92-1445533/serangan-baru-as-ke-iran-ganggu-penerbangan-global",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "AS Klaim Iran Bisa Punya Senjata Kimia dalam Hitungan Pekan",
+      "url": "https://www.cnnindonesia.com/internasional/20270102142031-120-1445467/as-klaim-iran-bisa-punya-senjata-kimia-dalam-hitungan-pekan",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Tiga Pendaki Ilegal Gunung Semeru Dikabarkan Hilang Kontak",
+      "url": "https://www.cnnindonesia.com/nasional/20270102201827-20-1445534/tiga-pendaki-ilegal-gunung-semeru-dikabarkan-hilang-kontak",
+      "sektor": "Energi, Infrastruktur"
+    },
+    {
+      "judul": "IShowSpeed Tiba di Indonesia, Mulai Live Streaming Minggu Pagi",
+      "url": "https://www.cnnindonesia.com/hiburan/20270102211157-234-1445542/ishowspeed-tiba-di-indonesia-mulai-live-streaming-minggu-pagi",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "Dirut Persib Beri Saran untuk Liga Malaysia: Tarik 50 Orang Terkaya",
+      "url": "https://www.cnnindonesia.com/olahraga/20270102175010-142-1445515/dirut-persib-beri-saran-untuk-liga-malaysia-tarik-50-orang-terkaya",
+      "sektor": "Keuangan"
+    },
+    {
+      "judul": "Hasil Liga Inggris: MU Kumat Lagi, Digebuk Brighton 4 Gol",
+      "url": "https://www.cnnindonesia.com/olahraga/20270102202443-142-1445536/hasil-liga-inggris-mu-kumat-lagi-digebuk-brighton-4-gol",
+      "sektor": "Umum/Makro"
+    },
+    {
+      "judul": "BULOG Gerak Cepat Bantu Korban Banjir Bandang di Sulawesi Tenggara",
+      "url": "https://www.cnnindonesia.com/nasional/20270102210533-293-1445540/bulog-gerak-cepat-bantu-korban-banjir-bandang-di-sulawesi-tenggara",
+      "sektor": "Keuangan, Energi, Infrastruktur"
+    }
+  ]
+}
